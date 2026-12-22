@@ -9,8 +9,9 @@ Official GitHub Pages developer website for **Manuel Sintos** (`@manueel21`), sh
 
 - `index.html` — Personal developer homepage & Bin Web Server showcase
 - `app-icon.png` — Application icon and site favicon
-- `bin-web-server-banner.jpg` — Feature showcase banner
-- `bin-web-server-poster.jpg` — Mobile feature overview poster
+- `bin-web-server-banner.jpg` — Feature showcase banner (real app UI)
+- `bin-web-server-poster.jpg` — Mobile feature overview poster (real app UI)
+- `screen-webserver.jpg`, `screen-mysql.jpg`, `screen-ftp.jpg`, `screen-cloud.jpg` — Real Android app UI screenshots across all 4 server tabs
 
 ## Adding Root Prerequisite Files Later
 

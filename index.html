@@ -571,6 +571,55 @@
       color: var(--text-secondary);
     }
 
+    /* Real App Screenshots Gallery */
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .screen-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 12px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .screen-card:hover {
+      border-color: var(--green-border);
+      transform: translateY(-3px);
+    }
+
+    .screen-frame {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #0e1116;
+      margin-bottom: 12px;
+    }
+
+    .screen-frame img {
+      width: 100%;
+      height: auto;
+    }
+
+    .screen-caption {
+      padding: 2px 4px 4px;
+    }
+
+    .screen-caption h3 {
+      margin: 0 0 3px;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+    }
+
+    .screen-caption p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
     /* About & Architecture Split */
     .split-grid {
       display: grid;
@@ -717,7 +766,8 @@
         grid-template-columns: 1fr;
       }
 
-      .feature-grid {
+      .feature-grid,
+      .screens-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -732,7 +782,8 @@
         display: none;
       }
 
-      .feature-grid {
+      .feature-grid,
+      .screens-grid {
         grid-template-columns: 1fr;
       }
 
@@ -766,7 +817,7 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#apps">Apps</a>
-        <a href="#features">Capabilities</a>
+        <a href="#screenshots">Screenshots</a>
         <a href="#about">About</a>
         <a href="#support">Support</a>
       </nav>
@@ -873,7 +924,7 @@
 
         <div class="app-showcase">
           <div class="app-banner-wrap">
-            <img src="./bin-web-server-banner.jpg" alt="Bin Web Server promotional showcase showing PHP 8.5, MariaDB, Trusted Local HTTPS, FTP/FTPS, Web File Explorer, and Cloudflare Tunnel on Android" />
+            <img src="./bin-web-server-banner.jpg?v=2" alt="Bin Web Server promotional showcase showing the real Android app UI with PHP 8.5, MariaDB, Trusted Local HTTPS, FTP/FTPS, Web File Explorer, and Cloudflare Tunnel" />
           </div>
           <div class="app-meta-bar">
             <div class="app-id-block">
@@ -943,11 +994,66 @@
       </div>
     </section>
 
+    <!-- Real App Interface Screenshots -->
+    <section id="screenshots" class="section-divider">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Real App Interface</span>
+          <h2>All 4 Server Tabs at Your Fingertips</h2>
+          <p>
+            Clean Material 3 controls for PHP, MariaDB, FTP/Web Explorer, and Cloudflare Tunnel—captured directly from Bin Web Server on Android.
+          </p>
+        </div>
+
+        <div class="screens-grid">
+          <figure class="screen-card" style="margin: 0;">
+            <div class="screen-frame">
+              <img src="./screen-webserver.jpg" alt="Bin Web Server — Web Server tab showing PHP 8.5.13 + WebSocket Server controls and HTTP/HTTPS links" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">
+              <h3>Web Server</h3>
+              <p>PHP 8.5.13, WebSockets &amp; Local HTTPS</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" style="margin: 0;">
+            <div class="screen-frame">
+              <img src="./screen-mysql.jpg" alt="Bin Web Server — MySQL tab showing MariaDB 13.1 Server controls and phpMyAdmin links" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">
+              <h3>MySQL (MariaDB 13.1)</h3>
+              <p>Port 3306 database &amp; phpMyAdmin</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" style="margin: 0;">
+            <div class="screen-frame">
+              <img src="./screen-ftp.jpg" alt="Bin Web Server — FTP tab showing FTP/FTPS and Web Storage Explorer controls" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">
+              <h3>FTP &amp; Web Storage</h3>
+              <p>FTP/FTPS &amp; Browser File Explorer</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" style="margin: 0;">
+            <div class="screen-frame">
+              <img src="./screen-cloud.jpg" alt="Bin Web Server — Cloud tab showing Cloudflare Quick Tunnel public access controls" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">
+              <h3>Cloud Tunnel</h3>
+              <p>Opt-in Cloudflare public HTTPS URL</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- About Me & Engineering Principles -->
     <section id="about" class="section-divider">
       <div class="container split-grid">
         <div class="poster-frame">
-          <img src="./bin-web-server-poster.jpg" alt="Bin Web Server mobile overview poster: Code, Host, Share right from your phone" />
+          <img src="./bin-web-server-poster.jpg?v=2" alt="Bin Web Server mobile overview poster showing the real Android app UI: Code, Host, Share right from your phone" />
         </div>
 
         <div>
