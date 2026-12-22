@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloudflare Custom Tunnel Setup Guide - Bin Web Server | Manuel Sintos</title>
+  <meta name="description" content="Step-by-step visual tutorial with annotated screenshots showing exactly where to click to set up a free $0/month Cloudflare Custom Tunnel for Bin Web Server on Android." />
+  <meta name="author" content="Manuel Sintos" />
+  <meta name="theme-color" content="#0e1116" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Cloudflare Custom Tunnel Setup Guide - Bin Web Server" />
+  <meta property="og:description" content="Set up once in 5 minutes ($0/month) with annotated click-by-click screenshots, then launch your Android PHP Web Server and FTP File Explorer worldwide in 1 tap forever." />
+  <meta property="og:url" content="https://manueel21.github.io/cloud-tunnel-guide/" />
+  <meta property="og:image" content="https://manueel21.github.io/cloud-tunnel-guide/img/step5-app-custom-tunnel.png" />
+
+  <link rel="icon" type="image/png" href="../app-icon.png" />
+
+  <style>
+    :root {
+      --bg: #0e1116;
+      --bg-elevated: #12161c;
+      --card: #171c23;
+      --card-alt: #1f2630;
+      --code-bg: #0a0d12;
+      --border: #2a313d;
+      --border-strong: #374151;
+      --green: #26c26d;
+      --green-btn: #16b978;
+      --green-btn-hover: #13a268;
+      --green-soft: rgba(38, 194, 109, 0.14);
+      --green-border: rgba(38, 194, 109, 0.35);
+      --green-text: #4ade80;
+      --teal: #2dd4bf;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.13);
+      --accent-border: rgba(96, 165, 250, 0.34);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.13);
+      --amber-border: rgba(245, 158, 11, 0.36);
+      --amber-text: #fbbf24;
+      --text: #eceff4;
+      --text-secondary: #c2cbd6;
+      --text-muted: #8c97a7;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+      --glow: radial-gradient(circle at 50% 0%, rgba(22, 185, 120, 0.16), transparent 62%);
+      --nav-bg: rgba(14, 17, 22, 0.82);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f3f6fa;
+      --bg-elevated: #ffffff;
+      --card: #ffffff;
+      --card-alt: #eef2f7;
+      --code-bg: #f6f8fb;
+      --border: #d8e0ea;
+      --border-strong: #bcc7d6;
+      --green: #0b7d46;
+      --green-btn: #0f8e58;
+      --green-btn-hover: #0b7648;
+      --green-soft: #d9f7e6;
+      --green-border: #86dfae;
+      --green-text: #0b6b3a;
+      --teal: #0f766e;
+      --accent: #1d63d8;
+      --accent-soft: #e0edff;
+      --accent-border: #93c5fd;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --amber-border: #fcd34d;
+      --amber-text: #92400e;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #5b677a;
+      --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+      --glow: radial-gradient(circle at 50% 0%, rgba(15, 142, 88, 0.11), transparent 60%);
+      --nav-bg: rgba(243, 246, 250, 0.86);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--glow);
+      background-repeat: no-repeat;
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    code, .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .guide-container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Navigation - aligned with manueel21.github.io/index.html */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .brand-handle {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--green-text);
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green-text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--green-border);
+      color: var(--text);
+    }
+
+    /* Buttons - aligned with index.html */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--green-btn);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(22, 185, 120, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--green-btn-hover);
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--green-border);
+      background: var(--card-alt);
+    }
+
+    .btn-blue {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .btn-blue:hover {
+      border-color: var(--accent);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      border-radius: 10px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 36px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px rgba(38, 194, 109, 0.2);
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.13;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      max-width: 820px;
+    }
+
+    .hero h1 .accent {
+      background: linear-gradient(120deg, var(--green-text), var(--teal));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      margin: 0 0 24px;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 66ch;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .pill.green {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .pill.blue {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .pill.amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber-text);
+    }
+
+    /* Section Chrome */
+    .section-divider {
+      border-top: 1px solid var(--border);
+      padding: 46px 0;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green-text);
+      margin-bottom: 8px;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* Comparison Cards */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .feature-card.recommended {
+      border-color: var(--green-border);
+      background: linear-gradient(135deg, var(--card) 0%, var(--card-alt) 100%);
+    }
+
+    .feature-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .feature-head-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-icon.neutral {
+      background: var(--card-alt);
+      border-color: var(--border);
+      color: var(--text-secondary);
+    }
+
+    .feature-card h3 {
+      margin: 0;
+      font-size: 1.06rem;
+      letter-spacing: -0.015em;
+    }
+
+    .compare-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .compare-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .compare-list svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .icon-ok { color: var(--green-text); }
+    .icon-warn { color: var(--amber-text); }
+
+    /* Sticky Progress Tracker */
+    .progress-bar-card {
+      position: sticky;
+      top: 76px;
+      z-index: 30;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 15px 18px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .progress-count {
+      color: var(--green-text);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--code-bg);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--green-btn), var(--teal));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .step-jumps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 11px;
+    }
+
+    .step-jump {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      transition: all 0.15s ease;
+    }
+
+    .step-jump:hover {
+      color: var(--text);
+      border-color: var(--green-border);
+    }
+
+    .step-jump.done {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    /* Step Cards */
+    .steps-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      transition: border-color 0.2s ease;
+      scroll-margin-top: 195px;
+    }
+
+    .step-card.completed {
+      border-color: var(--green-border);
+    }
+
+    .step-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .step-title-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .step-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-card.completed .step-num {
+      background: var(--green-btn);
+      color: #ffffff;
+      border-color: var(--green-btn);
+    }
+
+    .step-title-group h3 {
+      margin: 0 0 3px;
+      font-size: 1.24rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .step-meta {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .done-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--card-alt);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .done-toggle:hover {
+      border-color: var(--green-border);
+      color: var(--text);
+    }
+
+    .step-card.completed .done-toggle {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .step-body {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .step-body p {
+      margin: 0 0 12px;
+    }
+
+    .action-list {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .action-list li strong {
+      color: var(--text);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Visual Sub-step Container */
+    .substep-block {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin: 16px 0;
+    }
+
+    .substep-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .substep-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .substep-tag.green {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .substep-head h4 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    /* Console-Card Styled Screenshot Figure (matches index.html console-card!) */
+    .console-card {
+      margin: 16px 0 4px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: border-color 0.18s ease;
+    }
+
+    .console-card:hover {
+      border-color: var(--green-border);
+    }
+
+    .console-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 16px;
+      background: var(--card-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .console-dots {
+      display: flex;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .console-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border-strong);
+    }
+
+    .console-dots span:first-child { background: #f25c54; }
+    .console-dots span:nth-child(2) { background: #f2b94b; }
+    .console-dots span:nth-child(3) { background: #26c26d; }
+
+    .console-title {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+      text-align: center;
+    }
+
+    .zoom-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--green-text);
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .shot-img-wrap {
+      cursor: zoom-in;
+      background: var(--code-bg);
+    }
+
+    .shot-img-wrap img {
+      width: 100%;
+      height: auto;
+    }
+
+    .shot-caption {
+      padding: 12px 16px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .shot-caption strong {
+      color: var(--text);
+    }
+
+    /* Callouts */
+    .callout {
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 16px 0 4px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      border: 1px solid var(--border);
+      background: var(--card-alt);
+      color: var(--text-secondary);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .callout.green {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+    }
+
+    .callout.amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+    }
+
+    .callout.blue {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    /* Domain Path Switcher */
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      background: var(--code-bg);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin: 14px 0 18px;
+    }
+
+    .seg-btn {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+
+    .seg-btn.active {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .path-panel {
+      display: none;
+    }
+
+    .path-panel.active {
+      display: block;
+    }
+
+    /* Interactive Route Helper */
+    .domain-input-box {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin: 18px 0;
+    }
+
+    .domain-input-box label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .domain-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--text);
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .domain-input:focus {
+      border-color: var(--green);
+    }
+
+    .route-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .route-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .route-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .route-kv {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.82rem;
+    }
+
+    .route-kv .k {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .route-kv .v {
+      color: var(--green-text);
+      font-weight: 600;
+      word-break: break-all;
+      text-align: right;
+    }
+
+    .copy-mini {
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .copy-mini:hover {
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .route-preview-url {
+      font-size: 0.8rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 8px 11px;
+      border-radius: 10px;
+      word-break: break-all;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    details.faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      transition: border-color 0.15s ease;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--green-border);
+    }
+
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      color: var(--green-text);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item p {
+      margin: 10px 0 0;
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(6, 9, 13, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      max-width: 1120px;
+      width: 100%;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      object-fit: contain;
+      background: #0e1116;
+    }
+
+    .lightbox-caption {
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      text-align: center;
+      max-width: 820px;
+      line-height: 1.5;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 16px;
+      right: 18px;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.9);
+      color: #ffffff;
+      font-size: 1.35rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close:hover {
+      border-color: var(--green-text);
+      color: var(--green-text);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--green-btn);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 250;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer - aligned with index.html */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 42px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--green-text);
+    }
+
+    /* Responsive */
+    @media (max-width: 780px) {
+      .compare-grid,
+      .route-grid,
+      .segmented {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 38px 0 28px;
+      }
+
+      .step-card {
+        padding: 20px 16px;
+      }
+
+      .substep-block {
+        padding: 14px;
+      }
+
+      .step-header {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .done-toggle {
+        align-self: flex-start;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links,
+      .brand-handle,
+      .console-title {
+        display: none;
+      }
+
+      .progress-bar-card {
+        top: 72px;
+        padding: 12px 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../" class="brand" aria-label="Manuel Sintos Home">
+        <img
+          src="../app-icon.png"
+          alt="Bin Web Server icon"
+          class="brand-icon"
+          onerror="this.style.display='none'"
+        />
+        <span>Manuel Sintos</span>
+        <span class="brand-handle">Cloud Tunnel Guide</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Home</a>
+        <a href="../#apps">Bin Web Server</a>
+        <a href="#step-1" class="active">Setup Steps</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="guide-container">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Bin Web Server &bull; Official Custom Tunnel Walkthrough
+          </div>
+          <h1>
+            Set Up Cloudflare <span class="accent">Custom Tunnel</span> Once,<br />
+            Run Worldwide in 1 Click Forever.
+          </h1>
+          <p class="hero-lead">
+            Follow 9 annotated screenshots showing exactly where to click — no PC, no terminal commands, and no coding required. Configure once for <strong>$0/month</strong> and get permanent HTTPS links for your Android PHP Web Server and FTP Web Explorer with zero <code>429</code> limits.
+          </p>
+          <div class="hero-cta">
+            <a href="#step-1" class="btn btn-primary">Start Step 1</a>
+            <a href="../#apps" class="btn btn-secondary">Back to Bin Web Server</a>
+          </div>
+          <div class="skill-pills" aria-label="Guide highlights">
+            <span class="pill green">$0/month Cloudflare Free</span>
+            <span class="pill">9 Annotated Screenshots</span>
+            <span class="pill">No PC or Terminal</span>
+            <span class="pill">PHP (:8080) &amp; FTP Web (:8082)</span>
+            <span class="pill">Zero 429 Rate Limits</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Tunnel vs Custom Tunnel Comparison -->
+    <section class="section-divider">
+      <div class="container">
+        <div class="guide-container">
+          <div class="section-head">
+            <span class="section-tag">Choose Your Mode</span>
+            <h2>Quick Tunnel vs. Custom Tunnel</h2>
+            <p>Bin Web Server supports both modes in the Cloud tab. Pick whichever fits how you share your local server.</p>
+          </div>
+
+          <div class="compare-grid">
+            <article class="feature-card">
+              <div class="feature-head-row">
+                <div class="feature-head-left">
+                  <div class="feature-icon neutral" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </div>
+                  <h3>Quick Tunnel</h3>
+                </div>
+                <span class="pill">Zero Setup</span>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <svg class="icon-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>1-click instant public link with no account or domain</span>
+                </li>
+                <li>
+                  <svg class="icon-warn" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Random <code>*.trycloudflare.com</code> URL changes each restart</span>
+                </li>
+                <li>
+                  <svg class="icon-warn" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Exposes 1 server at a time (Web <em>or</em> FTP)</span>
+                </li>
+                <li>
+                  <svg class="icon-warn" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Subject to Cloudflare <code>429</code> rate limits &amp; DNS propagation lag</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="feature-card recommended">
+              <div class="feature-head-row">
+                <div class="feature-head-left">
+                  <div class="feature-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                  </div>
+                  <h3>Custom Tunnel (This Guide)</h3>
+                </div>
+                <span class="pill green">Recommended</span>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <svg class="icon-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Set up once (5 min)</strong> &rarr; then <strong>1-click online forever</strong></span>
+                </li>
+                <li>
+                  <svg class="icon-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Permanent HTTPS links that never change</span>
+                </li>
+                <li>
+                  <svg class="icon-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Expose <strong>PHP Web Server + FTP Web</strong> simultaneously</span>
+                </li>
+                <li>
+                  <svg class="icon-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Zero 429 rate limits</strong> &amp; instant DNS — <strong>$0/month</strong></span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Step-by-Step Visual Walkthrough -->
+    <section class="section-divider">
+      <div class="container">
+        <div class="guide-container">
+          <div class="section-head">
+            <span class="section-tag">Visual Walkthrough</span>
+            <h2>5 Simple Steps (Click Where the Arrows Point)</h2>
+            <p>Check off each step as you go — your progress saves automatically in this browser. Tap any screenshot to zoom in full-screen.</p>
+          </div>
+
+          <!-- Sticky Progress Bar -->
+          <div class="progress-bar-card" aria-label="Setup progress">
+            <div class="progress-top">
+              <span>Setup Checklist</span>
+              <span class="progress-count" id="progressText">0 of 5 steps done</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="step-jumps">
+              <a class="step-jump" data-jump="1" href="#step-1">1. Cloudflare Free</a>
+              <a class="step-jump" data-jump="2" href="#step-2">2. Free Domain + NS</a>
+              <a class="step-jump" data-jump="3" href="#step-3">3. Copy Token</a>
+              <a class="step-jump" data-jump="4" href="#step-4">4. Add Web &amp; FTP Routes</a>
+              <a class="step-jump" data-jump="5" href="#step-5">5. Paste &amp; 1-Click Start</a>
+            </div>
+          </div>
+
+          <div class="steps-stack">
+
+            <!-- ==================== STEP 1 ==================== -->
+            <article class="step-card" id="step-1" data-step="1">
+              <div class="step-header">
+                <div class="step-title-group">
+                  <div class="step-num">1</div>
+                  <div>
+                    <h3>Open Cloudflare &amp; Activate Free Zero Trust</h3>
+                    <div class="step-meta">Takes ~1 minute &bull; Strictly $0/month Free Plan</div>
+                  </div>
+                </div>
+                <button class="done-toggle" type="button" data-toggle="1">Mark done</button>
+              </div>
+              <div class="step-body">
+                <p>
+                  Cloudflare provides unlimited encrypted tunnel traffic, automatic SSL/HTTPS certificates, and free DNS hosting for <strong>$0/month</strong>.
+                </p>
+                <ol class="action-list">
+                  <li>Open the <strong>Cloudflare Dashboard</strong> and sign in (or create a free account).</li>
+                  <li>In the left sidebar, click <strong>Zero Trust</strong> (<strong>Badge 1</strong> below) and select the <strong>Free ($0/month)</strong> plan if prompted.</li>
+                  <li>Notice the 3 highlighted sidebar entries below — you will use <strong>Domains</strong> in Step 2 and <strong>Networking &rarr; Tunnels</strong> in Step 3.</li>
+                </ol>
+
+                <figure class="console-card">
+                  <div class="console-bar">
+                    <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <span class="console-title mono">dash.cloudflare.com</span>
+                    <span class="zoom-hint">Tap to zoom</span>
+                  </div>
+                  <div class="shot-img-wrap" data-zoom="./img/step1-cloudflare-nav.png" data-caption="Step 1: Where to click in Cloudflare's left sidebar — Zero Trust ($0 Free), Domains, and Networking -> Tunnels.">
+                    <img src="./img/step1-cloudflare-nav.png" alt="Cloudflare sidebar highlighting Zero Trust, Domains, and Networking -> Tunnels" loading="eager" />
+                  </div>
+                  <figcaption class="shot-caption">
+                    <strong>Where to click in Cloudflare:</strong> Everything you need lives in the left sidebar — <strong>Zero Trust</strong>, <strong>Domains</strong>, and <strong>Networking &rarr; Tunnels</strong>.
+                  </figcaption>
+                </figure>
+
+                <div class="btn-row">
+                  <a class="btn btn-primary btn-sm" href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">
+                    Open Cloudflare Dashboard
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a class="btn btn-secondary btn-sm" href="https://one.dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">
+                    Open Zero Trust Directly
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== STEP 2 ==================== -->
+            <article class="step-card" id="step-2" data-step="2">
+              <div class="step-header">
+                <div class="step-title-group">
+                  <div class="step-num">2</div>
+                  <div>
+                    <h3>Get a $0 Free Domain &amp; Connect It to Cloudflare</h3>
+                    <div class="step-meta">Takes ~2 minutes &bull; Gives your tunnel a permanent public address</div>
+                  </div>
+                </div>
+                <button class="done-toggle" type="button" data-toggle="2">Mark done</button>
+              </div>
+              <div class="step-body">
+                <p>
+                  Cloudflare Custom Tunnels need one domain managed by Cloudflare DNS so they can issue links like <code>https://web.myserver.dpdns.org</code>. Pick your option below:
+                </p>
+
+                <div class="segmented" role="tablist" aria-label="Domain choice">
+                  <button class="seg-btn active" type="button" data-path="free">I want a $0 Free Domain (.dpdns.org)</button>
+                  <button class="seg-btn" type="button" data-path="owned">I already own a Domain (.com / .dev)</button>
+                </div>
+
+                <!-- PATH A: $0 FREE DIGITALPLAT DOMAIN -->
+                <div class="path-panel active" id="path-free">
+
+                  <!-- Sub-step 2A -->
+                  <div class="substep-block">
+                    <div class="substep-head">
+                      <span class="substep-tag">Step 2A</span>
+                      <h4>Create Your Free DigitalPlat Account</h4>
+                    </div>
+                    <p>
+                      Open <strong>DigitalPlat One (Register)</strong> and click <strong>Continue with GitHub</strong> (recommended because GitHub also verifies your free domain slot). <em>Make sure you are on Register — not Login — on your first visit.</em>
+                    </p>
+                    <figure class="console-card">
+                      <div class="console-bar">
+                        <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="console-title mono">dashboard.digitalplat.org/auth/register</span>
+                        <span class="zoom-hint">Tap to zoom</span>
+                      </div>
+                      <div class="shot-img-wrap" data-zoom="./img/step2a-digitalplat-register.png" data-caption="Step 2A: Click Continue with GitHub on DigitalPlat Register to create your free account.">
+                        <img src="./img/step2a-digitalplat-register.png" alt="DigitalPlat One registration screen highlighting Continue with GitHub" loading="lazy" />
+                      </div>
+                      <figcaption class="shot-caption">
+                        <strong>Click 1 Continue with GitHub</strong> (or Google / Email on the Register page).
+                      </figcaption>
+                    </figure>
+                    <div class="btn-row">
+                      <a class="btn btn-primary btn-sm" href="https://dashboard.digitalplat.org/auth/register" target="_blank" rel="noopener noreferrer">
+                        Open DigitalPlat Register
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Sub-step 2B -->
+                  <div class="substep-block">
+                    <div class="substep-head">
+                      <span class="substep-tag">Step 2B</span>
+                      <h4>Verify With GitHub &amp; Claim Your Free <code>.dpdns.org</code> Domain</h4>
+                    </div>
+                    <ol class="action-list">
+                      <li>Search for any available name ending in <code>.dpdns.org</code> (for example, <code>myserver.dpdns.org</code>).</li>
+                      <li>Click <strong>1 Verify account</strong> &rarr; <strong>Verify with GitHub</strong> to unlock your free domain slot ($0).</li>
+                      <li>Select <strong>2 External nameservers</strong> (or <strong>Configure later</strong>), pick <strong>3 Free domain slot (1 available)</strong>, and click <strong>Register</strong>.</li>
+                    </ol>
+                    <figure class="console-card">
+                      <div class="console-bar">
+                        <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="console-title mono">dashboard.digitalplat.org/registration</span>
+                        <span class="zoom-hint">Tap to zoom</span>
+                      </div>
+                      <div class="shot-img-wrap" data-zoom="./img/step2b-digitalplat-domain.png" data-caption="Step 2B: Verify account via GitHub, choose External nameservers or Configure later, then pick your $0 Free domain slot.">
+                        <img src="./img/step2b-digitalplat-domain.png" alt="DigitalPlat free domain registration dialog highlighting Verify account, External nameservers, and Free domain slot" loading="lazy" />
+                      </div>
+                      <figcaption class="shot-caption">
+                        <strong>Click in order:</strong> 1 Verify account (GitHub) &rarr; 2 External nameservers (or Configure later) &rarr; 3 Free domain slot ($0).
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  <!-- Sub-step 2C -->
+                  <div class="substep-block">
+                    <div class="substep-head">
+                      <span class="substep-tag">Step 2C</span>
+                      <h4>Add the Domain to Cloudflare &amp; Copy Your 2 Nameservers</h4>
+                    </div>
+                    <ol class="action-list">
+                      <li>In <strong>Cloudflare Dashboard &rarr; Domains &rarr; Add a domain</strong>, enter your new domain (e.g., <code>myserver.dpdns.org</code>).</li>
+                      <li>Strictly choose the <strong>Free ($0/month)</strong> plan and proceed to the nameservers page.</li>
+                      <li>Click the <strong>Copy</strong> icon on <strong>1 your 1st Cloudflare Nameserver</strong> and <strong>2 your 2nd Cloudflare Nameserver</strong>.</li>
+                    </ol>
+                    <figure class="console-card">
+                      <div class="console-bar">
+                        <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="console-title mono">dash.cloudflare.com / nameserver-directions</span>
+                        <span class="zoom-hint">Tap to zoom</span>
+                      </div>
+                      <div class="shot-img-wrap" data-zoom="./img/step2c-cloudflare-ns.png" data-caption="Step 2C: Confirm the Free plan badge, then click Copy on both assigned Cloudflare nameservers.">
+                        <img src="./img/step2c-cloudflare-ns.png" alt="Cloudflare nameserver directions page highlighting the free plan pill and both copy buttons" loading="lazy" />
+                      </div>
+                      <figcaption class="shot-caption">
+                        <strong>Copy both nameservers shown on your own screen</strong> (Cloudflare assigns different nameservers to each account).
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  <!-- Sub-step 2D -->
+                  <div class="substep-block">
+                    <div class="substep-head">
+                      <span class="substep-tag green">Step 2D</span>
+                      <h4>Paste Both Nameservers in DigitalPlat &amp; Save</h4>
+                    </div>
+                    <ol class="action-list">
+                      <li>Open <strong>DigitalPlat &rarr; Domains &rarr; your domain &rarr; Nameservers tab</strong>.</li>
+                      <li>Paste your 1st Cloudflare nameserver into <strong>1 NAME SERVER 1</strong> and your 2nd into <strong>2 NAME SERVER 2</strong>.</li>
+                      <li>Click the blue <strong>3 Update nameservers</strong> button.</li>
+                      <li>Back in Cloudflare, click <strong>Check nameservers now</strong>. Cloudflare automatically activates DNS and free SSL within <strong>2&ndash;10 minutes</strong>.</li>
+                    </ol>
+                    <figure class="console-card">
+                      <div class="console-bar">
+                        <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="console-title mono">dashboard.digitalplat.org / nameservers</span>
+                        <span class="zoom-hint">Tap to zoom</span>
+                      </div>
+                      <div class="shot-img-wrap" data-zoom="./img/step2d-digitalplat-save-ns.png" data-caption="Step 2D: Paste Cloudflare NS 1 and NS 2, then click Update nameservers.">
+                        <img src="./img/step2d-digitalplat-save-ns.png" alt="DigitalPlat Nameservers tab highlighting NAME SERVER 1, NAME SERVER 2, and Update nameservers button" loading="lazy" />
+                      </div>
+                      <figcaption class="shot-caption">
+                        <strong>Paste 1 NS 1 &amp; 2 NS 2</strong>, then tap <strong>3 Update nameservers</strong>. Do not click "Use DigitalPlat DNS".
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  <div class="callout amber">
+                    <strong>Free Renewal Note:</strong> <code>.dpdns.org</code> domains are free for 1 year and renew for <strong>$0</strong> before expiry in your DigitalPlat dashboard. Subdomains like <code>github.io</code> or <code>duckdns.org</code> cannot be added to Cloudflare because they do not allow changing nameservers.
+                  </div>
+                </div>
+
+                <!-- PATH B: ALREADY OWN A DOMAIN -->
+                <div class="path-panel" id="path-owned">
+                  <ol class="action-list">
+                    <li>Open <strong>Cloudflare Dashboard &rarr; Domains &rarr; Add a domain</strong> and enter your domain (e.g., <code>yourdomain.com</code>).</li>
+                    <li>Select the <strong>Free ($0/month)</strong> plan and proceed to the nameservers screen shown below.</li>
+                    <li>Copy both assigned Cloudflare nameservers, save them in your registrar's Custom Nameservers settings (Namecheap, GoDaddy, Porkbun, etc.), and click <strong>Check nameservers now</strong> in Cloudflare.</li>
+                  </ol>
+                  <figure class="console-card">
+                    <div class="console-bar">
+                      <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                      <span class="console-title mono">dash.cloudflare.com / nameserver-directions</span>
+                      <span class="zoom-hint">Tap to zoom</span>
+                    </div>
+                    <div class="shot-img-wrap" data-zoom="./img/step2c-cloudflare-ns.png" data-caption="Copy your 2 assigned Cloudflare nameservers and replace your registrar's nameservers with them.">
+                      <img src="./img/step2c-cloudflare-ns.png" alt="Cloudflare nameservers assignment page" loading="lazy" />
+                    </div>
+                    <figcaption class="shot-caption">
+                      <strong>Copy both assigned nameservers</strong> and paste them into your registrar's Custom Nameservers panel.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== STEP 3 ==================== -->
+            <article class="step-card" id="step-3" data-step="3">
+              <div class="step-header">
+                <div class="step-title-group">
+                  <div class="step-num">3</div>
+                  <div>
+                    <h3>Create Your Tunnel &amp; Copy the Token</h3>
+                    <div class="step-meta">Takes ~1 minute &bull; Do not install anything on a PC</div>
+                  </div>
+                </div>
+                <button class="done-toggle" type="button" data-toggle="3">Mark done</button>
+              </div>
+              <div class="step-body">
+                <ol class="action-list">
+                  <li>In Cloudflare's left sidebar, click <strong>1 Networking &rarr; Tunnels</strong> &rarr; <strong>Create a tunnel</strong> &rarr; select <strong>Cloudflared</strong>.</li>
+                  <li>Name your tunnel <code>bin-web-server</code> and click <strong>Save tunnel</strong>.</li>
+                  <li>On the <strong>Install and Run</strong> page below, <strong>skip Steps 1&ndash;3</strong> (no PC required). Simply click the <strong>2 Copy</strong> icon next to the <code>cloudflared.exe service install eyJhIjoi...</code> command box.</li>
+                </ol>
+
+                <figure class="console-card">
+                  <div class="console-bar">
+                    <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <span class="console-title mono">dash.cloudflare.com / tunnels / create</span>
+                    <span class="zoom-hint">Tap to zoom</span>
+                  </div>
+                  <div class="shot-img-wrap" data-zoom="./img/step3-cloudflare-token.png" data-caption="Step 3: Go to Networking -> Tunnels, create a Cloudflared tunnel, then skip Steps 1-3 and click Copy on the command box.">
+                    <img src="./img/step3-cloudflare-token.png" alt="Cloudflare Tunnel Install and Run screen highlighting Networking -> Tunnels and the Copy icon next to the tunnel token" loading="lazy" />
+                  </div>
+                  <figcaption class="shot-caption">
+                    <strong>Just click 2 Copy.</strong> You do not need to trim or edit the text — Bin Web Server automatically extracts only the <code>eyJ...</code> token when you tap Paste.
+                  </figcaption>
+                </figure>
+
+                <div class="callout blue">
+                  <strong>Security Reminder:</strong> Treat your tunnel token like a password and never share it publicly. Bin Web Server saves it privately on your Android device only and redacts it from logs.
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== STEP 4 ==================== -->
+            <article class="step-card" id="step-4" data-step="4">
+              <div class="step-header">
+                <div class="step-title-group">
+                  <div class="step-num">4</div>
+                  <div>
+                    <h3>Add Your Public Web &amp; FTP Links (Routes)</h3>
+                    <div class="step-meta">Takes ~1 minute &bull; Connects your domain to your phone's local ports</div>
+                  </div>
+                </div>
+                <button class="done-toggle" type="button" data-toggle="4">Mark done</button>
+              </div>
+              <div class="step-body">
+
+                <!-- Sub-step 4A -->
+                <div class="substep-block">
+                  <div class="substep-head">
+                    <span class="substep-tag">Step 4A</span>
+                    <h4>Open the Routes Tab &amp; Click "+ Add route"</h4>
+                  </div>
+                  <p>
+                    Open your tunnel (<code>bin-web-server</code>), select the <strong>1 Routes</strong> tab, then click the blue <strong>2 + Add route</strong> button and choose <strong>Published application</strong>.
+                  </p>
+                  <figure class="console-card">
+                    <div class="console-bar">
+                      <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                      <span class="console-title mono">dash.cloudflare.com / tunnels / bin-web-server / routes</span>
+                      <span class="zoom-hint">Tap to zoom</span>
+                    </div>
+                    <div class="shot-img-wrap" data-zoom="./img/step4a-cloudflare-add-route.png" data-caption="Step 4A: Click the Routes tab, then click + Add route -> Published application.">
+                      <img src="./img/step4a-cloudflare-add-route.png" alt="Cloudflare Tunnel Routes tab highlighting Routes tab and + Add route button" loading="lazy" />
+                    </div>
+                    <figcaption class="shot-caption">
+                      <strong>Click 1 Routes &rarr; 2 + Add route &rarr; Published application.</strong>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Interactive Copy Box -->
+                <div class="domain-input-box">
+                  <label for="userDomain">Type your domain below to generate your exact copy-paste route values</label>
+                  <input
+                    id="userDomain"
+                    class="domain-input"
+                    type="text"
+                    placeholder="myserver.dpdns.org"
+                    value="myserver.dpdns.org"
+                    autocomplete="off"
+                    spellcheck="false"
+                  />
+
+                  <div class="route-grid">
+                    <!-- Route 1 -->
+                    <div class="route-card">
+                      <div class="route-card-head">
+                        <span>Route 1: PHP Web Server</span>
+                        <span class="pill green" style="font-size: 0.7rem; padding: 2px 8px;">Port 8080</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Subdomain</span>
+                        <span class="v mono">web</span>
+                        <button class="copy-mini" type="button" data-copy="web">Copy</button>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Domain</span>
+                        <span class="v mono" data-domain-display>myserver.dpdns.org</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Type</span>
+                        <span class="v mono">HTTP</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Service URL</span>
+                        <span class="v mono">127.0.0.1:8080</span>
+                        <button class="copy-mini" type="button" data-copy="127.0.0.1:8080">Copy</button>
+                      </div>
+                      <div class="route-preview-url mono" id="webPreviewUrl">https://web.myserver.dpdns.org</div>
+                    </div>
+
+                    <!-- Route 2 -->
+                    <div class="route-card">
+                      <div class="route-card-head">
+                        <span>Route 2: FTP Web Explorer</span>
+                        <span class="pill blue" style="font-size: 0.7rem; padding: 2px 8px;">Port 8082</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Subdomain</span>
+                        <span class="v mono">ftp</span>
+                        <button class="copy-mini" type="button" data-copy="ftp">Copy</button>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Domain</span>
+                        <span class="v mono" data-domain-display>myserver.dpdns.org</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Type</span>
+                        <span class="v mono">HTTP</span>
+                      </div>
+                      <div class="route-kv">
+                        <span class="k">Service URL</span>
+                        <span class="v mono">127.0.0.1:8082</span>
+                        <button class="copy-mini" type="button" data-copy="127.0.0.1:8082">Copy</button>
+                      </div>
+                      <div class="route-preview-url mono" id="ftpPreviewUrl">https://ftp.myserver.dpdns.org</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Sub-step 4B -->
+                <div class="substep-block">
+                  <div class="substep-head">
+                    <span class="substep-tag green">Step 4B</span>
+                    <h4>Verify Your Saved Routes Look Like This</h4>
+                  </div>
+                  <p>
+                    After saving Route 1 (and optional Route 2 for FTP Web File Explorer), your Cloudflare <strong>Routes</strong> page should match the screenshot below — you are finished with Cloudflare.
+                  </p>
+                  <figure class="console-card">
+                    <div class="console-bar">
+                      <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                      <span class="console-title mono">dash.cloudflare.com / tunnels / bin-web-server / routes</span>
+                      <span class="zoom-hint">Tap to zoom</span>
+                    </div>
+                    <div class="shot-img-wrap" data-zoom="./img/step4b-cloudflare-routes-done.png" data-caption="Step 4B: Completed Routes table showing Route 1 (http://127.0.0.1:8080) and Route 2 (http://127.0.0.1:8082).">
+                      <img src="./img/step4b-cloudflare-routes-done.png" alt="Cloudflare Tunnel Routes page showing both saved routes for web (:8080) and ftp (:8082)" loading="lazy" />
+                    </div>
+                    <figcaption class="shot-caption">
+                      <strong>Verify both local targets:</strong> Row 1 points to <code>http://127.0.0.1:8080</code> (PHP Web Server) and Row 2 points to <code>http://127.0.0.1:8082</code> (FTP Web Explorer). Cloudflare automatically secures both with <strong>HTTPS</strong>.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+
+            <!-- ==================== STEP 5 ==================== -->
+            <article class="step-card" id="step-5" data-step="5">
+              <div class="step-header">
+                <div class="step-title-group">
+                  <div class="step-num">5</div>
+                  <div>
+                    <h3>Paste Once in Bin Web Server &rarr; 1-Click Forever</h3>
+                    <div class="step-meta">Takes ~30 seconds &bull; Never open Cloudflare again</div>
+                  </div>
+                </div>
+                <button class="done-toggle" type="button" data-toggle="5">Mark done</button>
+              </div>
+              <div class="step-body">
+                <ol class="action-list">
+                  <li>Start your <strong>PHP Web Server</strong> in the <strong>Web Server</strong> tab (and start <strong>FTP Server</strong> in the <strong>FTP</strong> tab if you want the FTP web URL online too).</li>
+                  <li>Open the <strong>Cloud</strong> tab and follow the 5 numbered taps below:
+                    <strong>1 Switch to Custom Tunnel</strong> &rarr; <strong>2 Tap Paste</strong> &rarr; <strong>3 Tap Save Tunnel Token</strong> &rarr; <strong>4 Tap Start Custom Tunnel</strong> &rarr; <strong>5 Copy / Open / QR / Share</strong> your permanent public HTTPS links.
+                  </li>
+                </ol>
+
+                <figure class="console-card">
+                  <div class="console-bar">
+                    <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <span class="console-title mono">Bin Web Server (Android App) &rarr; Cloud Tab</span>
+                    <span class="zoom-hint">Tap to zoom</span>
+                  </div>
+                  <div class="shot-img-wrap" data-zoom="./img/step5-app-custom-tunnel.png" data-caption="Step 5 inside Bin Web Server: Custom Tunnel -> Paste -> Save Tunnel Token -> Start Custom Tunnel -> Share your permanent HTTPS links worldwide.">
+                    <img src="./img/step5-app-custom-tunnel.png" alt="Bin Web Server Android app Cloud tab showing steps 1 to 5 for Custom Tunnel setup and live Public Online URLs" loading="lazy" />
+                  </div>
+                  <figcaption class="shot-caption">
+                    <strong>Done — 1-click forever.</strong> Every time you reopen Bin Web Server, your token remains saved locally. Just tap <strong>Start Custom Tunnel</strong> and both permanent HTTPS links go live worldwide in seconds.
+                  </figcaption>
+                </figure>
+
+                <div class="callout green">
+                  <strong>You are live worldwide.</strong> Anyone can now open your <code>https://web.yourdomain...</code> (PHP website) and <code>https://ftp.yourdomain...</code> (Web File Explorer) links with valid Cloudflare HTTPS, instant DNS, and zero <code>429</code> rate limits.
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Troubleshooting FAQ -->
+    <section class="section-divider" id="faq">
+      <div class="container">
+        <div class="guide-container">
+          <div class="section-head">
+            <span class="section-tag">Troubleshooting</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick fixes for the most common first-time setup issues.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>I see "ERR_SSL_VERSION_OR_CIPHER_MISMATCH" right after setting up a brand-new domain</summary>
+              <p>
+                Totally normal for the first few minutes. After your nameservers activate, Cloudflare needs <strong>2&ndash;10 minutes</strong> to issue your free Universal HTTPS certificate. Wait a couple of minutes and tap <strong>Retry</strong> — it loads with a verified padlock automatically.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>My link loads "502 Bad Gateway"</summary>
+              <p>
+                Cloudflare reached your phone successfully, but the local server for that route is not running yet. Remember <strong>PHP Web Server</strong> (<code>:8080</code>) and <strong>FTP Server</strong> (<code>:8082</code>) start separately — open the <strong>Web Server</strong> or <strong>FTP</strong> tab and make sure it shows <strong>ONLINE</strong> (with Web File Explorer enabled in FTP settings).
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>The Domain dropdown in Cloudflare Routes is empty</summary>
+              <p>
+                Complete <strong>Step 2</strong> first so at least one domain (such as a free <code>.dpdns.org</code> domain) is added under <strong>Cloudflare &rarr; Domains</strong>.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is a free .dpdns.org domain permanent or does it expire?</summary>
+              <p>
+                Your URL stays <strong>fixed/permanent</strong> (unlike Quick Tunnel, which generates a new random address on every restart). DigitalPlat issues free <code>.dpdns.org</code> domains in <strong>1-year terms</strong> so abandoned domains can be recycled — log into DigitalPlat once a year before expiry to renew it for <strong>$0</strong>.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I still use 1-Click Quick Tunnel without a domain?</summary>
+              <p>
+                Yes. Switch the toggle in the <strong>Cloud</strong> tab back to <strong>Quick Tunnel</strong> anytime for a zero-setup <code>*.trycloudflare.com</code> link. Only one tunnel mode runs at a time.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../#apps">Bin Web Server</a>
+        <a href="../#screenshots">Screenshots</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Dashboard</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed tutorial screenshot">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close zoomed image">&times;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById("themeToggle");
+      const icon = document.getElementById("themeIcon");
+      const yearEl = document.getElementById("year");
+      const toastEl = document.getElementById("toast");
+
+      if (yearEl) {
+        yearEl.textContent = String(Math.max(2026, new Date().getFullYear()));
+      }
+
+      // Sync theme seamlessly with manueel21.github.io/index.html ("ms-theme")
+      const sunSvg = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+      const moonSvg = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        if (icon) {
+          icon.innerHTML = theme === "dark" ? sunSvg : moonSvg;
+        }
+        try {
+          localStorage.setItem("ms-theme", theme);
+        } catch (e) {}
+      }
+
+      let savedTheme = null;
+      try {
+        savedTheme = localStorage.getItem("ms-theme");
+      } catch (e) {}
+
+      applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark");
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(next);
+        });
+      }
+
+      // Toast helper
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 1800);
+      }
+
+      // Copy buttons
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const text = btn.getAttribute("data-copy");
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copied: " + text);
+            }).catch(function () {
+              fallbackCopy(text);
+            });
+          } else {
+            fallbackCopy(text);
+          }
+        });
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("Copied: " + text);
+        } catch (e) {
+          showToast("Copy: " + text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Domain path switcher (Free vs Owned)
+      document.querySelectorAll(".seg-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const target = btn.getAttribute("data-path");
+          document.querySelectorAll(".seg-btn").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          document.getElementById("path-free").classList.toggle("active", target === "free");
+          document.getElementById("path-owned").classList.toggle("active", target === "owned");
+        });
+      });
+
+      // Interactive domain preview in Step 4
+      const domainInput = document.getElementById("userDomain");
+      const webPreview = document.getElementById("webPreviewUrl");
+      const ftpPreview = document.getElementById("ftpPreviewUrl");
+      const domainDisplays = document.querySelectorAll("[data-domain-display]");
+
+      function updateDomainPreview() {
+        let clean = (domainInput.value || "")
+          .trim()
+          .toLowerCase()
+          .replace(/^https?:\/\//, "")
+          .replace(/\/.*$/, "")
+          .replace(/[^a-z0-9.-]/g, "");
+        if (!clean) clean = "myserver.dpdns.org";
+        domainDisplays.forEach(function (el) {
+          el.textContent = clean;
+        });
+        webPreview.textContent = "https://web." + clean;
+        ftpPreview.textContent = "https://ftp." + clean;
+      }
+
+      domainInput.addEventListener("input", updateDomainPreview);
+      updateDomainPreview();
+
+      // Interactive 5-step progress checklist
+      const STORAGE_KEY = "bws-cloud-guide-steps-v1";
+      let completedSteps = {};
+      try {
+        completedSteps = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {};
+      } catch (e) {
+        completedSteps = {};
+      }
+
+      const totalSteps = 5;
+      const progressFill = document.getElementById("progressFill");
+      const progressText = document.getElementById("progressText");
+
+      function renderProgress() {
+        let count = 0;
+        for (let i = 1; i <= totalSteps; i++) {
+          const isDone = Boolean(completedSteps[String(i)]);
+          if (isDone) count++;
+          const card = document.querySelector('.step-card[data-step="' + i + '"]');
+          const btn = document.querySelector('.done-toggle[data-toggle="' + i + '"]');
+          const jump = document.querySelector('.step-jump[data-jump="' + i + '"]');
+          if (card) card.classList.toggle("completed", isDone);
+          if (btn) btn.textContent = isDone ? "Completed" : "Mark done";
+          if (jump) jump.classList.toggle("done", isDone);
+        }
+        const pct = Math.round((count / totalSteps) * 100);
+        progressFill.style.width = pct + "%";
+        progressText.textContent =
+          count === totalSteps
+            ? "All 5 steps complete — ready for 1-click!"
+            : count + " of " + totalSteps + " steps done";
+      }
+
+      document.querySelectorAll(".done-toggle").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const id = btn.getAttribute("data-toggle");
+          completedSteps[id] = !completedSteps[id];
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(completedSteps));
+          } catch (e) {}
+          renderProgress();
+        });
+      });
+
+      renderProgress();
+
+      // Fullscreen Image Lightbox
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxCaption = document.getElementById("lightboxCaption");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      function openLightbox(src, caption) {
+        lightboxImg.src = src;
+        lightboxImg.alt = caption || "Tutorial screenshot";
+        lightboxCaption.textContent = caption || "";
+        lightbox.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightboxImg.src = "";
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll("[data-zoom]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          openLightbox(el.getAttribute("data-zoom"), el.getAttribute("data-caption"));
+        });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && lightbox.classList.contains("open")) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
