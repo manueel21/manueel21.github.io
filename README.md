@@ -15,9 +15,9 @@ Official GitHub Pages developer website for **Manuel Sintos** (`@manueel21`), sh
 - `bin-web-server-poster.jpg` — Mobile feature overview poster (real app UI)
 - `screen-webserver.jpg`, `screen-mysql.jpg`, `screen-ftp.jpg`, `screen-cloud.jpg` — Real Android app UI screenshots across all 4 server tabs
 
-## Adding Root Prerequisite Files Later
+## Root Verification & Legal Files
 
-Because this repository is named `manueel21.github.io`, any file placed in the repository root is served directly at the root URL:
+Because this repository is named `manueel21.github.io`, these files are served directly at the root URL:
 
-- `app-ads.txt` → `https://manueel21.github.io/app-ads.txt`
-- `privacy-policy.html` → `https://manueel21.github.io/privacy-policy.html`
+- `app-ads.txt` → `https://manueel21.github.io/app-ads.txt` (Google AdMob publisher authorization)
+- `privacy-policy.html` → `https://manueel21.github.io/privacy-policy.html` (Google Play Privacy Policy URL)
