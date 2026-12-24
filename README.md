@@ -13,6 +13,7 @@ Official GitHub Pages developer website for **Manuel Sintos** (`@manueel21`), sh
 - `app-icon.png` — Application icon and site favicon
 - `bin-web-server-banner.jpg` — Feature showcase banner (real app UI)
 - `bin-web-server-poster.jpg` — Mobile feature overview poster (real app UI)
+- `screen-editor.png`, `screen-editor-light.png` — Real Android app UI screenshots of the Native Code Editor with Syntax Highlighting (One Dark Pro & One Light themes)
 - `screen-webserver.jpg`, `screen-mysql.jpg`, `screen-ftp.jpg`, `screen-cloud.jpg` — Real Android app UI screenshots across all 4 server tabs
 
 ## Root Verification & Legal Files

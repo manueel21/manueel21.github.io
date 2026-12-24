@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Manuel Sintos - Independent Android Developer</title>
-  <meta name="description" content="Official developer website of Manuel Sintos - creator of Bin Web Server, an all-in-one local PHP, MariaDB, WebSocket, HTTPS, FTP, built-in Web Browser, and Cloudflare Tunnel stack for Android." />
+  <meta name="description" content="Official developer website of Manuel Sintos - creator of Bin Web Server, an all-in-one local PHP, MariaDB, WebSocket, HTTPS, FTP, Native Code Editor with syntax highlighting, built-in Web Browser, and Cloudflare Tunnel stack for Android." />
   <meta name="author" content="Manuel Sintos" />
   <meta name="google-site-verification" content="pnh2DeSYHgGUdhDvuQw-9AvTXUB5lN-eJJ4u0qz38u4" />
   <meta name="theme-color" content="#0e1116" />
@@ -12,7 +12,7 @@
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Manuel Sintos - Independent Android Developer" />
-  <meta property="og:description" content="Creator of Bin Web Server - turn your Android phone into a full local PHP 8.5, MariaDB, HTTPS, WebSocket, and FTP web server with a built-in in-app Web Browser and no root required." />
+  <meta property="og:description" content="Creator of Bin Web Server - turn your Android phone into a full local PHP 8.5, MariaDB, HTTPS, WebSocket, and FTP web server with a Native Code Editor with syntax highlighting, built-in Web Browser, and no root required." />
   <meta property="og:url" content="https://manueel21.github.io/" />
   <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=3" />
 
@@ -415,6 +415,10 @@
       padding: 68px 0;
     }
 
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
     .section-divider {
       border-top: 1px solid var(--border);
     }
@@ -634,6 +638,204 @@
       margin-bottom: 2px;
     }
 
+    /* Native Code Editor Showcase */
+    .editor-showcase-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 38px;
+      align-items: center;
+    }
+
+    .editor-lead {
+      margin: 0 0 20px;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .lang-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .lang-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .lang-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .editor-preview-card {
+      background: var(--card);
+      border: 1px solid var(--green-border);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .editor-preview-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .editor-preview-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .editor-theme-switch {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 10px;
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      gap: 3px;
+    }
+
+    .editor-theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .editor-theme-btn:hover {
+      color: var(--text);
+    }
+
+    .editor-theme-btn.active {
+      background: var(--green-btn);
+      color: #ffffff;
+    }
+
+    .editor-phone-frame {
+      max-width: 370px;
+      margin: 0 auto;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #161618;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+      cursor: zoom-in;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .editor-phone-frame:hover {
+      transform: translateY(-2px);
+      border-color: var(--green-border);
+    }
+
+    .editor-phone-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .editor-preview-caption {
+      margin: 12px 2px 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .editor-zoom-link {
+      color: var(--green-text);
+      font-weight: 600;
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .editor-zoom-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Lightbox Modal */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(8, 10, 14, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: min(520px, 92vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lightbox-content img {
+      max-height: 82vh;
+      width: auto;
+      border-radius: 16px;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .lightbox-close {
+      align-self: flex-end;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 6px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover {
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
     /* Real App Screenshots Gallery */
     .screens-grid {
       display: grid;
@@ -826,7 +1028,8 @@
       .hero-grid,
       .split-grid,
       .support-grid,
-      .feature-card-featured {
+      .feature-card-featured,
+      .editor-showcase-grid {
         grid-template-columns: 1fr;
       }
 
@@ -881,6 +1084,7 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#apps">Apps</a>
+        <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
         <a href="./cloud-tunnel-guide/">Cloud Guide</a>
         <a href="#about">About</a>
@@ -912,11 +1116,11 @@
             I build full-stack server tools for Android.
           </h1>
           <p class="hero-lead">
-            I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP, MariaDB, trusted local HTTPS, WebSockets, FTP, a built-in Web Browser, and remote tunneling to Android without requiring root access.
+            I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP, MariaDB, trusted local HTTPS, WebSockets, FTP, a native syntax-highlighted Code Editor, a built-in Web Browser, and remote tunneling to Android without requiring root access.
           </p>
           <div class="hero-cta">
             <a href="#apps" class="btn btn-primary">Explore Bin Web Server</a>
-            <a href="#screenshots" class="btn btn-secondary">View Real App UI</a>
+            <a href="#editor" class="btn btn-secondary">See Native Code Editor</a>
           </div>
           <div class="skill-pills" aria-label="Core technologies">
             <span class="pill">Android &amp; Kotlin</span>
@@ -924,7 +1128,7 @@
             <span class="pill">PHP 8.5</span>
             <span class="pill">MariaDB &amp; phpMyAdmin</span>
             <span class="pill">TLS 1.3 / mDNS</span>
-            <span class="pill">Ktor &amp; WebSockets</span>
+            <span class="pill">Native Code Editor</span>
             <span class="pill">Built-in Web Browser</span>
           </div>
         </div>
@@ -956,7 +1160,7 @@
             <div class="profile-row">
               <div class="profile-row-left">
                 <span class="profile-row-label">Bundled Stack</span>
-                <span class="profile-row-val mono">PHP 8.5 · MariaDB · FTP · Browser · Tunnel</span>
+                <span class="profile-row-val mono">PHP 8.5 · MariaDB · Editor · FTP · Browser · Tunnel</span>
               </div>
             </div>
 
@@ -991,7 +1195,7 @@
               <img src="./app-icon.png" alt="Bin Web Server App Icon" />
               <div>
                 <h3>Bin Web Server - Android Server Stack</h3>
-                <p>Android 8.0+ (arm64-v8a &amp; x86_64) &bull; No Root Required &bull; Built-in Web Browser &bull; Wi-Fi &amp; Hotspot Ready</p>
+                <p>Android 8.0+ (arm64-v8a &amp; x86_64) &bull; No Root Required &bull; Native Code Editor &bull; Built-in Web Browser &bull; Wi-Fi &amp; Hotspot Ready</p>
               </div>
             </div>
             <div class="edition-chips" aria-label="Available editions">
@@ -1086,6 +1290,77 @@
       </div>
     </section>
 
+    <!-- Native Code Editor with Syntax Highlighting -->
+    <section id="editor" class="section-divider">
+      <div class="container editor-showcase-grid">
+        <div>
+          <span class="section-tag">Native Code Editor</span>
+          <h2 style="margin: 0 0 12px; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -0.025em; line-height: 1.2;">
+            Native Code Editor with Syntax Highlighting
+          </h2>
+          <p class="editor-lead">
+            Write and edit your web project files right inside Bin Web Server's Files tab with a fast, full-screen native Android code editor. Powered by a viewport-virtualized <code>O(n)</code> syntax tokenizer, it highlights embedded PHP, HTML, CSS, JavaScript, and JSON smoothly at 60 FPS - even on large multi-hundred-KB files.
+          </p>
+
+          <div class="lang-chips" aria-label="Supported syntax highlighting languages">
+            <span class="lang-chip"><span class="lang-dot" style="background: #e06c75;"></span>PHP (Embedded HTML/CSS/JS)</span>
+            <span class="lang-chip"><span class="lang-dot" style="background: #d19a66;"></span>HTML</span>
+            <span class="lang-chip"><span class="lang-dot" style="background: #61afef;"></span>CSS</span>
+            <span class="lang-chip"><span class="lang-dot" style="background: #e5c07b;"></span>JavaScript</span>
+            <span class="lang-chip"><span class="lang-dot" style="background: #98c379;"></span>JSON</span>
+            <span class="lang-chip"><span class="lang-dot" style="background: #8c97a7;"></span>Plain Text</span>
+          </div>
+
+          <ul class="browser-highlights" aria-label="Native Code Editor capabilities">
+            <li>
+              <strong>One Dark Pro &amp; One Light Themes</strong>
+              Crisp IDE color palettes with instant Dark/Light switching directly from the editor overflow menu.
+            </li>
+            <li>
+              <strong>Line Numbers &amp; Indent Guides</strong>
+              Pinned left line-number gutter, active line highlight, vertical indent guides, and smart Enter auto-indent.
+            </li>
+            <li>
+              <strong>Find &amp; Replace + Go to Line</strong>
+              Case-sensitive search (<code>Aa</code>) with live match counter, single or Replace All, and instant line jump.
+            </li>
+            <li>
+              <strong>Mobile Coding Toolbar &amp; Undo/Redo</strong>
+              Bounded Undo/Redo history, quick-symbol keyboard bar (<code>Tab</code>, <code>$</code>, <code>{}</code>, <code>-&gt;</code>, <code>=&gt;</code>), Word Wrap, and <code>10sp–24sp</code> font sizing.
+            </li>
+          </ul>
+        </div>
+
+        <figure class="editor-preview-card" style="margin: 0;">
+          <div class="editor-preview-bar">
+            <span class="editor-preview-meta mono">
+              <span class="status-dot" aria-hidden="true"></span>
+              index.php &middot; Real App UI
+            </span>
+            <div class="editor-theme-switch" role="group" aria-label="Preview editor color theme">
+              <button id="editorDarkBtn" class="editor-theme-btn active" type="button" aria-pressed="true">One Dark</button>
+              <button id="editorLightBtn" class="editor-theme-btn" type="button" aria-pressed="false">One Light</button>
+            </div>
+          </div>
+
+          <div id="editorPhoneFrame" class="editor-phone-frame" role="button" tabindex="0" aria-label="Open full-size Native Code Editor screenshot">
+            <img
+              id="editorPreviewImg"
+              src="./screen-editor.png"
+              alt="Bin Web Server Native Code Editor in One Dark theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar"
+              width="1080"
+              height="2065"
+            />
+          </div>
+
+          <figcaption class="editor-preview-caption">
+            <span id="editorPreviewCaption">One Dark Pro theme &bull; PHP + HTML + CSS highlighting</span>
+            <button id="editorZoomBtn" class="editor-zoom-link" type="button">View full size &nearr;</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
     <!-- Real App Interface Screenshots -->
     <section id="screenshots" class="section-divider">
       <div class="container">
@@ -1165,7 +1440,7 @@
 
             <div class="principle-item">
               <h3>Modern Native Android Architecture</h3>
-              <p>Crafted with Kotlin, Jetpack Compose Material 3, a built-in Chromium WebView browser, Ktor embedded servers, and carefully packaged native libraries compiled for modern Android versions.</p>
+              <p>Crafted with Kotlin, Jetpack Compose Material 3, a native virtualized syntax-highlighted code editor, a built-in Chromium WebView browser, Ktor embedded servers, and carefully packaged native libraries compiled for modern Android versions.</p>
             </div>
 
             <div class="principle-item">
@@ -1233,6 +1508,7 @@
       <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
       <div class="footer-links">
         <a href="#apps">Bin Web Server</a>
+        <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
         <a href="./cloud-tunnel-guide/">Cloud Tunnel Guide</a>
         <a href="./privacy-policy.html">Privacy Policy</a>
@@ -1241,6 +1517,14 @@
       </div>
     </div>
   </footer>
+
+  <!-- Full-size Screenshot Lightbox -->
+  <div id="editorLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full-size Native Code Editor preview">
+    <div class="lightbox-content">
+      <button id="editorLightboxClose" class="lightbox-close" type="button">Close &times;</button>
+      <img id="editorLightboxImg" src="./screen-editor.png" alt="Full-size Bin Web Server Native Code Editor screenshot" />
+    </div>
+  </div>
 
   <script>
     (function () {
@@ -1283,6 +1567,96 @@
           applyTheme(next);
         });
       }
+
+      // Native Code Editor theme preview switcher (One Dark / One Light) + lightbox
+      const editorImg = document.getElementById("editorPreviewImg");
+      const editorCaption = document.getElementById("editorPreviewCaption");
+      const editorDarkBtn = document.getElementById("editorDarkBtn");
+      const editorLightBtn = document.getElementById("editorLightBtn");
+      const editorPhoneFrame = document.getElementById("editorPhoneFrame");
+      const editorZoomBtn = document.getElementById("editorZoomBtn");
+      const editorLightbox = document.getElementById("editorLightbox");
+      const editorLightboxImg = document.getElementById("editorLightboxImg");
+      const editorLightboxClose = document.getElementById("editorLightboxClose");
+
+      function setEditorPreviewTheme(mode) {
+        if (!editorImg) return;
+        const isLight = mode === "light";
+        const src = isLight ? "./screen-editor-light.png" : "./screen-editor.png";
+        editorImg.src = src;
+        editorImg.alt = isLight
+          ? "Bin Web Server Native Code Editor in One Light theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar"
+          : "Bin Web Server Native Code Editor in One Dark theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar";
+        if (editorPhoneFrame) {
+          editorPhoneFrame.style.background = isLight ? "#ffffff" : "#161618";
+        }
+        if (editorCaption) {
+          editorCaption.textContent = isLight
+            ? "One Light theme \u2022 PHP + HTML + CSS highlighting"
+            : "One Dark Pro theme \u2022 PHP + HTML + CSS highlighting";
+        }
+        if (editorDarkBtn && editorLightBtn) {
+          editorDarkBtn.classList.toggle("active", !isLight);
+          editorDarkBtn.setAttribute("aria-pressed", String(!isLight));
+          editorLightBtn.classList.toggle("active", isLight);
+          editorLightBtn.setAttribute("aria-pressed", String(isLight));
+        }
+        if (editorLightboxImg) {
+          editorLightboxImg.src = src;
+          editorLightboxImg.alt = editorImg.alt;
+        }
+      }
+
+      if (editorDarkBtn) {
+        editorDarkBtn.addEventListener("click", function () {
+          setEditorPreviewTheme("dark");
+        });
+      }
+      if (editorLightBtn) {
+        editorLightBtn.addEventListener("click", function () {
+          setEditorPreviewTheme("light");
+        });
+      }
+
+      function openLightbox() {
+        if (!editorLightbox || !editorLightboxImg || !editorImg) return;
+        editorLightboxImg.src = editorImg.src;
+        editorLightboxImg.alt = editorImg.alt;
+        editorLightbox.classList.add("open");
+      }
+
+      function closeLightbox() {
+        if (!editorLightbox) return;
+        editorLightbox.classList.remove("open");
+      }
+
+      if (editorPhoneFrame) {
+        editorPhoneFrame.addEventListener("click", openLightbox);
+        editorPhoneFrame.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLightbox();
+          }
+        });
+      }
+      if (editorZoomBtn) {
+        editorZoomBtn.addEventListener("click", openLightbox);
+      }
+      if (editorLightboxClose) {
+        editorLightboxClose.addEventListener("click", closeLightbox);
+      }
+      if (editorLightbox) {
+        editorLightbox.addEventListener("click", function (e) {
+          if (e.target === editorLightbox) {
+            closeLightbox();
+          }
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeLightbox();
+        }
+      });
     })();
   </script>
 </body>
