@@ -1,4 +1,4 @@
-# Manuel Sintos — Developer Website
+# Manuel Sintos - Developer Website
 
 Official GitHub Pages developer website for **Manuel Sintos** (`@manueel21`), showcasing **Bin Web Server** for Android.
 
