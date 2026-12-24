@@ -134,6 +134,8 @@
       font-weight: 700;
       font-size: 1rem;
       letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand-icon {
@@ -239,6 +241,350 @@
       padding: 8px 14px;
       font-size: 0.85rem;
       border-radius: 10px;
+    }
+
+    .nav-play-btn {
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(22, 185, 120, 0.22);
+    }
+
+    /* Download Android App Design Card */
+    .download-section {
+      padding: 56px 0;
+    }
+
+    .download-card {
+      position: relative;
+      background:
+        radial-gradient(circle at 92% 12%, rgba(38, 194, 109, 0.16), transparent 46%),
+        radial-gradient(circle at 6% 96%, rgba(45, 212, 191, 0.11), transparent 44%),
+        var(--card);
+      border: 1px solid var(--green-border);
+      border-radius: 26px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    html[data-theme="light"] .download-card {
+      background:
+        radial-gradient(circle at 92% 12%, rgba(15, 142, 88, 0.11), transparent 48%),
+        radial-gradient(circle at 6% 96%, rgba(15, 118, 110, 0.07), transparent 44%),
+        var(--card);
+    }
+
+    .download-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent));
+      opacity: 0.9;
+    }
+
+    .download-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
+      background-size: 24px 24px;
+      opacity: 0.16;
+      pointer-events: none;
+      mask-image: linear-gradient(135deg, transparent 15%, rgba(0, 0, 0, 0.9) 100%);
+      -webkit-mask-image: linear-gradient(135deg, transparent 15%, rgba(0, 0, 0, 0.9) 100%);
+    }
+
+    .download-card-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.24fr 0.76fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .download-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .download-app-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .download-app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      border: 1px solid var(--green-border);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+      flex-shrink: 0;
+    }
+
+    .download-app-head h2 {
+      margin: 0 0 3px;
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+
+    .download-subtitle {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .download-desc {
+      margin: 0 0 20px;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      max-width: 58ch;
+    }
+
+    .download-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .download-spec-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .download-spec-chip svg {
+      color: var(--green-text);
+      flex-shrink: 0;
+    }
+
+    .download-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .play-store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      padding: 11px 20px 11px 16px;
+      border-radius: 14px;
+      background: #0b0f14;
+      color: #ffffff;
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(22, 185, 120, 0.14);
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    html[data-theme="light"] .play-store-btn {
+      background: #0f172a;
+      border-color: #0f172a;
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
+    }
+
+    .play-store-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--green);
+      background: #101822;
+      box-shadow: 0 16px 34px rgba(22, 185, 120, 0.28);
+    }
+
+    html[data-theme="light"] .play-store-btn:hover {
+      background: #1e293b;
+      border-color: var(--green-btn);
+      box-shadow: 0 16px 32px rgba(15, 142, 88, 0.22);
+    }
+
+    .play-store-btn-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      text-align: left;
+    }
+
+    .play-store-kicker {
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 2px;
+    }
+
+    .play-store-label {
+      font-size: 1.18rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .play-store-arrow {
+      margin-left: 4px;
+      color: #4ade80;
+      transition: transform 0.18s ease;
+    }
+
+    .play-store-btn:hover .play-store-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    .copy-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .copy-link-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--green-border);
+      background: var(--card-alt);
+    }
+
+    .copy-link-btn.copied {
+      border-color: var(--green-border);
+      background: var(--green-soft);
+      color: var(--green-text);
+    }
+
+    /* Right QR & Release Metadata Panel */
+    .download-qr-panel {
+      background: var(--code-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+    }
+
+    .download-qr-head {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+    }
+
+    .download-qr-verified {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      color: var(--green-text);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .download-pkg-tag {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .download-qr-link {
+      display: inline-flex;
+      padding: 10px;
+      border-radius: 16px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.24);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .download-qr-link:hover {
+      transform: scale(1.03);
+      box-shadow: 0 16px 32px rgba(22, 185, 120, 0.24);
+    }
+
+    .download-qr-svg {
+      width: 144px;
+      height: 144px;
+      display: block;
+      shape-rendering: crispEdges;
+    }
+
+    .download-qr-caption {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      max-width: 26ch;
+    }
+
+    .download-stats {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .download-stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 6px;
+    }
+
+    .download-stat-label {
+      display: block;
+      font-size: 0.67rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .download-stat-val {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2px;
     }
 
     /* Hero */
@@ -1026,11 +1372,16 @@
     /* Responsive */
     @media (max-width: 960px) {
       .hero-grid,
+      .download-card-grid,
       .split-grid,
       .support-grid,
       .feature-card-featured,
       .editor-showcase-grid {
         grid-template-columns: 1fr;
+      }
+
+      .download-card {
+        padding: 28px;
       }
 
       .feature-grid,
@@ -1047,6 +1398,37 @@
       .nav-links,
       .brand-handle {
         display: none;
+      }
+
+      .nav-play-btn {
+        padding: 7px 11px;
+        font-size: 0.8rem;
+      }
+
+      .download-qr-head {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .download-card {
+        padding: 22px 18px;
+        border-radius: 22px;
+      }
+
+      .download-app-head {
+        align-items: flex-start;
+      }
+
+      .download-app-icon {
+        width: 54px;
+        height: 54px;
+        border-radius: 14px;
+      }
+
+      .play-store-btn,
+      .copy-link-btn {
+        width: 100%;
+        justify-content: center;
       }
 
       .feature-grid,
@@ -1083,6 +1465,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary">
+        <a href="#download">Download</a>
         <a href="#apps">Apps</a>
         <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
@@ -1092,6 +1475,12 @@
       </nav>
 
       <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-play-btn" aria-label="Download Bin Web Server on Google Play">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.15c0-.517.224-.998.61-1.336zm1.584-.803l11.21 6.38-2.81 2.81L5.194 1.01zm12.46 7.092l2.987 1.7c1.08.615 1.08 2.18 0 2.794l-2.987 1.7-3.09-3.097 3.09-3.097zM13.594 13.8l2.81 2.81-11.21 6.38L13.594 13.8z"/>
+          </svg>
+          <span>Google Play</span>
+        </a>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
           <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
@@ -1119,8 +1508,13 @@
             I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP, MariaDB, trusted local HTTPS, WebSockets, FTP, a native syntax-highlighted Code Editor, a built-in Web Browser, and remote tunneling to Android without requiring root access.
           </p>
           <div class="hero-cta">
-            <a href="#apps" class="btn btn-primary">Explore Bin Web Server</a>
-            <a href="#editor" class="btn btn-secondary">See Native Code Editor</a>
+            <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.15c0-.517.224-.998.61-1.336zm1.584-.803l11.21 6.38-2.81 2.81L5.194 1.01zm12.46 7.092l2.987 1.7c1.08.615 1.08 2.18 0 2.794l-2.987 1.7-3.09-3.097 3.09-3.097zM13.594 13.8l2.81 2.81-11.21 6.38L13.594 13.8z"/>
+              </svg>
+              Download on Google Play
+            </a>
+            <a href="#apps" class="btn btn-secondary">Explore Bin Web Server</a>
           </div>
           <div class="skill-pills" aria-label="Core technologies">
             <span class="pill">Android &amp; Kotlin</span>
@@ -1154,7 +1548,7 @@
                 <span class="profile-row-label">Flagship Project</span>
                 <span class="profile-row-val">Bin Web Server (Free &amp; Pro)</span>
               </div>
-              <span class="badge-online mono">API 26–35</span>
+              <span class="badge-online mono">API 26–36</span>
             </div>
 
             <div class="profile-row">
@@ -1172,6 +1566,140 @@
             </div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- Download the Android App Design Card -->
+    <section id="download" class="section-divider download-section" aria-labelledby="download-card-heading">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-card-grid">
+            <div>
+              <div class="download-eyebrow">
+                <span class="status-dot" aria-hidden="true"></span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.523 15.341a.97.97 0 0 1-.97-.97.97.97 0 0 1 .97-.97.97.97 0 0 1 .97.97.97.97 0 0 1-.97.97m-11.046 0a.97.97 0 0 1-.97-.97.97.97 0 0 1 .97-.97.97.97 0 0 1 .97.97.97.97 0 0 1-.97.97m11.39-5.825l1.94-3.36a.403.403 0 0 0-.148-.55.403.403 0 0 0-.55.148l-1.964 3.402A11.88 11.88 0 0 0 12 8.05c-1.886 0-3.658.404-5.145 1.106L4.89 5.754a.403.403 0 0 0-.55-.148.403.403 0 0 0-.148.55l1.94 3.36C2.852 11.298.665 14.636.33 18.6h23.34c-.335-3.964-2.522-7.302-5.803-9.084"/>
+                </svg>
+                Official Android App &middot; Google Play
+              </div>
+
+              <div class="download-app-head">
+                <img src="./app-icon.png" alt="Bin Web Server Android app icon" class="download-app-icon" />
+                <div>
+                  <h2 id="download-card-heading">Download the Android App</h2>
+                  <p class="download-subtitle">Bin Web Server &middot; Local Server Stack &amp; Code Editor</p>
+                </div>
+              </div>
+
+              <p class="download-desc">
+                Install <strong>Bin Web Server</strong> directly from Google Play to run PHP 8.5, MariaDB, phpMyAdmin, trusted local HTTPS, FTP/FTPS, a syntax-highlighted Native Code Editor, and a Built-in Offline Web Browser right on your Android device.
+              </p>
+
+              <div class="download-specs" aria-label="App highlights">
+                <span class="download-spec-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Android 8.0+ (API 26–36)
+                </span>
+                <span class="download-spec-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  No Root Required
+                </span>
+                <span class="download-spec-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Free + One-Time Pro
+                </span>
+                <span class="download-spec-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Offline &amp; LAN Ready
+                </span>
+              </div>
+
+              <div class="download-actions">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.localserver.phpws"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="play-store-btn"
+                  aria-label="Get Bin Web Server on Google Play"
+                >
+                  <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4" d="M3.61 1.814A1.75 1.75 0 0 0 3 3.15v17.7c0 .518.224.999.61 1.336l.096.085L13.793 12 3.706 1.73l-.096.084z"/>
+                    <path fill="#34A853" d="M17.163 15.37L13.793 12l3.37-3.37.076.043 3.99 2.268c1.14.648 1.14 1.708 0 2.356l-3.99 2.268-.076.043z"/>
+                    <path fill="#FBBC04" d="M17.239 15.327L13.793 12 3.61 22.186c.377.4.998.45 1.703.05l11.926-6.909z"/>
+                    <path fill="#EA4335" d="M17.239 8.673L5.313 1.764c-.705-.4-1.326-.35-1.703.05L13.793 12l3.446-3.327z"/>
+                  </svg>
+                  <span class="play-store-btn-text">
+                    <span class="play-store-kicker">Get it on</span>
+                    <span class="play-store-label">Google Play</span>
+                  </span>
+                  <svg class="play-store-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+
+                <button
+                  id="copyPlayLinkBtn"
+                  type="button"
+                  class="copy-link-btn"
+                  data-url="https://play.google.com/store/apps/details?id=com.localserver.phpws"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copyPlayLinkText">Copy Play Link</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="download-qr-panel">
+              <div class="download-qr-head">
+                <span class="download-qr-verified">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                  Scan to Install
+                </span>
+                <span class="download-pkg-tag mono">com.localserver.phpws</span>
+              </div>
+
+              <a
+                href="https://play.google.com/store/apps/details?id=com.localserver.phpws"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="download-qr-link"
+                title="Open Bin Web Server on Google Play"
+                aria-label="QR code linking to Bin Web Server on Google Play"
+              >
+                <svg class="download-qr-svg" viewBox="-3 -3 43 43" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code for https://play.google.com/store/apps/details?id=com.localserver.phpws">
+                  <rect x="-3" y="-3" width="43" height="43" fill="#ffffff"/>
+                  <path fill="#0e1116" d="M0,0h7v1h-7zM8,0h4v1h-4zM13,0h3v1h-3zM18,0h2v1h-2zM24,0h1v1h-1zM27,0h2v1h-2zM30,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM14,1h2v1h-2zM17,1h2v1h-2zM20,1h2v1h-2zM30,1h1v1h-1zM36,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM15,2h7v1h-7zM26,2h1v1h-1zM28,2h1v1h-1zM30,2h1v1h-1zM32,2h3v1h-3zM36,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h2v1h-2zM14,3h1v1h-1zM19,3h2v1h-2zM23,3h6v1h-6zM30,3h1v1h-1zM32,3h3v1h-3zM36,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM16,4h1v1h-1zM18,4h1v1h-1zM21,4h3v1h-3zM25,4h4v1h-4zM30,4h1v1h-1zM32,4h3v1h-3zM36,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h5v1h-5zM15,5h1v1h-1zM18,5h5v1h-5zM28,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM30,6h7v1h-7zM8,7h2v1h-2zM12,7h7v1h-7zM22,7h1v1h-1zM24,7h1v1h-1zM0,8h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h4v1h-4zM15,8h1v1h-1zM18,8h2v1h-2zM22,8h2v1h-2zM27,8h7v1h-7zM36,8h1v1h-1zM1,9h2v1h-2zM4,9h2v1h-2zM8,9h2v1h-2zM11,9h4v1h-4zM16,9h2v1h-2zM19,9h2v1h-2zM23,9h1v1h-1zM25,9h4v1h-4zM32,9h2v1h-2zM35,9h1v1h-1zM0,10h1v1h-1zM2,10h1v1h-1zM6,10h2v1h-2zM10,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h2v1h-2zM23,10h5v1h-5zM29,10h1v1h-1zM33,10h2v1h-2zM0,11h1v1h-1zM2,11h1v1h-1zM5,11h1v1h-1zM7,11h2v1h-2zM11,11h1v1h-1zM17,11h2v1h-2zM21,11h2v1h-2zM24,11h1v1h-1zM26,11h2v1h-2zM29,11h1v1h-1zM31,11h5v1h-5zM0,12h2v1h-2zM3,12h2v1h-2zM6,12h1v1h-1zM10,12h2v1h-2zM15,12h3v1h-3zM19,12h1v1h-1zM21,12h2v1h-2zM24,12h1v1h-1zM29,12h2v1h-2zM33,12h4v1h-4zM0,13h1v1h-1zM2,13h2v1h-2zM5,13h1v1h-1zM7,13h3v1h-3zM12,13h7v1h-7zM23,13h6v1h-6zM32,13h2v1h-2zM0,14h2v1h-2zM3,14h2v1h-2zM6,14h1v1h-1zM8,14h1v1h-1zM10,14h3v1h-3zM15,14h2v1h-2zM18,14h1v1h-1zM21,14h4v1h-4zM26,14h2v1h-2zM30,14h5v1h-5zM3,15h2v1h-2zM8,15h1v1h-1zM11,15h1v1h-1zM15,15h1v1h-1zM21,15h1v1h-1zM23,15h2v1h-2zM26,15h1v1h-1zM30,15h3v1h-3zM34,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM9,16h3v1h-3zM13,16h1v1h-1zM15,16h2v1h-2zM19,16h2v1h-2zM23,16h1v1h-1zM29,16h3v1h-3zM33,16h2v1h-2zM0,17h1v1h-1zM3,17h2v1h-2zM7,17h8v1h-8zM18,17h2v1h-2zM21,17h3v1h-3zM27,17h2v1h-2zM32,17h4v1h-4zM0,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM13,18h3v1h-3zM17,18h3v1h-3zM23,18h1v1h-1zM26,18h2v1h-2zM30,18h1v1h-1zM32,18h1v1h-1zM34,18h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM9,19h1v1h-1zM11,19h2v1h-2zM14,19h4v1h-4zM19,19h3v1h-3zM23,19h1v1h-1zM28,19h2v1h-2zM31,19h2v1h-2zM34,19h2v1h-2zM1,20h3v1h-3zM6,20h1v1h-1zM9,20h5v1h-5zM17,20h1v1h-1zM21,20h2v1h-2zM24,20h1v1h-1zM29,20h3v1h-3zM34,20h1v1h-1zM0,21h1v1h-1zM3,21h1v1h-1zM7,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM14,21h3v1h-3zM18,21h1v1h-1zM21,21h3v1h-3zM25,21h4v1h-4zM31,21h2v1h-2zM0,22h1v1h-1zM2,22h5v1h-5zM10,22h1v1h-1zM14,22h2v1h-2zM17,22h1v1h-1zM20,22h1v1h-1zM23,22h3v1h-3zM27,22h3v1h-3zM31,22h4v1h-4zM0,23h2v1h-2zM3,23h1v1h-1zM5,23h1v1h-1zM7,23h2v1h-2zM10,23h1v1h-1zM12,23h7v1h-7zM22,23h1v1h-1zM24,23h1v1h-1zM30,23h3v1h-3zM34,23h1v1h-1zM36,23h1v1h-1zM1,24h3v1h-3zM5,24h4v1h-4zM11,24h1v1h-1zM14,24h2v1h-2zM18,24h2v1h-2zM22,24h2v1h-2zM26,24h6v1h-6zM33,24h3v1h-3zM0,25h2v1h-2zM7,25h1v1h-1zM10,25h1v1h-1zM12,25h3v1h-3zM16,25h1v1h-1zM19,25h2v1h-2zM23,25h1v1h-1zM25,25h4v1h-4zM31,25h2v1h-2zM3,26h2v1h-2zM6,26h3v1h-3zM10,26h5v1h-5zM16,26h3v1h-3zM20,26h1v1h-1zM22,26h2v1h-2zM26,26h4v1h-4zM31,26h1v1h-1zM3,27h1v1h-1zM7,27h1v1h-1zM10,27h1v1h-1zM12,27h2v1h-2zM17,27h2v1h-2zM21,27h3v1h-3zM26,27h2v1h-2zM31,27h2v1h-2zM34,27h1v1h-1zM36,27h1v1h-1zM0,28h3v1h-3zM4,28h5v1h-5zM10,28h2v1h-2zM13,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM19,28h6v1h-6zM26,28h7v1h-7zM34,28h1v1h-1zM36,28h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM13,29h5v1h-5zM23,29h1v1h-1zM26,29h1v1h-1zM28,29h1v1h-1zM32,29h1v1h-1zM35,29h1v1h-1zM0,30h7v1h-7zM8,30h1v1h-1zM12,30h1v1h-1zM15,30h1v1h-1zM18,30h1v1h-1zM20,30h7v1h-7zM28,30h1v1h-1zM30,30h1v1h-1zM32,30h1v1h-1zM35,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM9,31h2v1h-2zM12,31h1v1h-1zM15,31h2v1h-2zM19,31h3v1h-3zM27,31h2v1h-2zM32,31h3v1h-3zM36,31h1v1h-1zM0,32h1v1h-1zM2,32h3v1h-3zM6,32h1v1h-1zM8,32h1v1h-1zM10,32h3v1h-3zM16,32h1v1h-1zM20,32h1v1h-1zM24,32h1v1h-1zM28,32h7v1h-7zM36,32h1v1h-1zM0,33h1v1h-1zM2,33h3v1h-3zM6,33h1v1h-1zM10,33h2v1h-2zM14,33h1v1h-1zM18,33h2v1h-2zM22,33h2v1h-2zM27,33h1v1h-1zM29,33h3v1h-3zM33,33h2v1h-2zM36,33h1v1h-1zM0,34h1v1h-1zM2,34h3v1h-3zM6,34h1v1h-1zM9,34h1v1h-1zM13,34h3v1h-3zM17,34h3v1h-3zM21,34h1v1h-1zM23,34h1v1h-1zM25,34h3v1h-3zM30,34h1v1h-1zM0,35h1v1h-1zM6,35h1v1h-1zM9,35h1v1h-1zM12,35h1v1h-1zM15,35h3v1h-3zM19,35h3v1h-3zM23,35h1v1h-1zM27,35h1v1h-1zM29,35h1v1h-1zM32,35h1v1h-1zM34,35h2v1h-2zM0,36h7v1h-7zM8,36h1v1h-1zM10,36h2v1h-2zM13,36h2v1h-2zM17,36h1v1h-1zM20,36h2v1h-2zM24,36h1v1h-1zM27,36h1v1h-1zM29,36h3v1h-3zM34,36h3v1h-3z"/>
+                </svg>
+              </a>
+
+              <p class="download-qr-caption">
+                Point your Android camera at the QR code to open Google Play directly.
+              </p>
+
+              <div class="download-stats" aria-label="Release summary">
+                <div class="download-stat">
+                  <span class="download-stat-label">Min OS</span>
+                  <span class="download-stat-val">Android 8+</span>
+                </div>
+                <div class="download-stat">
+                  <span class="download-stat-label">Access</span>
+                  <span class="download-stat-val">No Root</span>
+                </div>
+                <div class="download-stat">
+                  <span class="download-stat-label">Edition</span>
+                  <span class="download-stat-val">Free &amp; Pro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1201,6 +1729,9 @@
             <div class="edition-chips" aria-label="Available editions">
               <span class="edition-chip">Bin Web Server Free</span>
               <span class="edition-chip pro">Bin Web Server Pro</span>
+              <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Get on Google Play &nearr;
+              </a>
             </div>
           </div>
         </div>
@@ -1468,8 +1999,8 @@
               For bug reports, technical questions, or feature requests regarding Bin Web Server, you can reach me via the developer contact details listed on the official Google Play Store app listing.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px;">
-              <a class="btn btn-primary" href="#apps">
-                Explore Bin Web Server
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer">
+                Open Google Play Listing &nearr;
               </a>
               <a class="btn btn-secondary" href="#screenshots">
                 View App Screenshots
@@ -1489,8 +2020,8 @@
                 <span class="kv-val mono"><a href="https://manueel21.github.io/">manueel21.github.io</a></span>
               </li>
               <li>
-                <span class="kv-key">Platform</span>
-                <span class="kv-val">Android (Google Play)</span>
+                <span class="kv-key">Google Play</span>
+                <span class="kv-val"><a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer">Bin Web Server (Android)</a></span>
               </li>
               <li>
                 <span class="kv-key">Privacy Policy</span>
@@ -1507,6 +2038,7 @@
     <div class="container footer-inner">
       <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
       <div class="footer-links">
+        <a href="#download">Download App</a>
         <a href="#apps">Bin Web Server</a>
         <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
@@ -1657,6 +2189,47 @@
           closeLightbox();
         }
       });
+
+      // Copy Google Play link button feedback
+      const copyPlayBtn = document.getElementById("copyPlayLinkBtn");
+      const copyPlayText = document.getElementById("copyPlayLinkText");
+      if (copyPlayBtn && copyPlayText) {
+        let copyTimer = null;
+        function showCopied() {
+          copyPlayBtn.classList.add("copied");
+          copyPlayText.textContent = "Play Link Copied!";
+          if (copyTimer) clearTimeout(copyTimer);
+          copyTimer = setTimeout(function () {
+            copyPlayBtn.classList.remove("copied");
+            copyPlayText.textContent = "Copy Play Link";
+          }, 2200);
+        }
+
+        copyPlayBtn.addEventListener("click", function () {
+          const url = copyPlayBtn.getAttribute("data-url") || "https://play.google.com/store/apps/details?id=com.localserver.phpws";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(showCopied).catch(function () {
+              const ta = document.createElement("textarea");
+              ta.value = url;
+              ta.style.position = "fixed";
+              ta.style.opacity = "0";
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand("copy"); showCopied(); } catch (err) {}
+              document.body.removeChild(ta);
+            });
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = url;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); showCopied(); } catch (err) {}
+            document.body.removeChild(ta);
+          }
+        });
+      }
     })();
   </script>
 </body>
