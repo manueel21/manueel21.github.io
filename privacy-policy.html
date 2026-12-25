@@ -12,7 +12,7 @@
   <meta property="og:title" content="Privacy Policy - Bin Web Server" />
   <meta property="og:description" content="Official Privacy Policy for Bin Web Server on Android (com.localserver.phpws)." />
   <meta property="og:url" content="https://manueel21.github.io/privacy-policy.html" />
-  <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=3" />
+  <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=4" />
 
   <link rel="icon" type="image/png" href="./app-icon.png" />
 
@@ -290,13 +290,13 @@
     <article class="doc-container doc-card">
       <span class="eyebrow">Official Legal Notice</span>
       <h1>Privacy Policy for Bin Web Server</h1>
-      <p class="meta">Effective Date: December 22, 2026 &bull; Developer: Manuel Sintos &bull; Package: <code>com.localserver.phpws</code></p>
+      <p class="meta">Effective Date: December 22, 2026 &bull; Last Updated: December 26, 2026 &bull; Developer: Manuel Sintos &bull; Package: <code>com.localserver.phpws</code></p>
 
       <h2>1. Overview</h2>
-      <p>Bin Web Server is an all-in-one local server app for Android providing PHP 8.5.13, HTTP, WebSockets, and a built-in Web Browser in the Free version, with an optional one-time PRO upgrade unlocking MySQL (MariaDB), phpMyAdmin, Local HTTPS/FTPS, FTP + Web File Explorer, local mDNS (<code>.local</code>), and Cloudflare Tunnel access (Quick Tunnel &amp; Custom Named Tunnel). Your web files, databases, FTP folders, and local server traffic remain on your device and local network (Wi-Fi / Mobile Hotspot). We do not operate a developer backend server that collects or stores your website files, databases, or personal account data.</p>
+      <p>Bin Web Server is an all-in-one local server app for Android providing PHP 8.5.13, HTTP, WebSockets, Front-Controller / URL Rewrite Routing, Live Stack Dashboard telemetry, a built-in Native Code Editor, and a built-in Web Browser in the Free version, with an optional one-time PRO upgrade unlocking MySQL (MariaDB), phpMyAdmin, Local HTTPS/FTPS, FTP + Web File Explorer, Virtual Hosts &amp; Subdomains (including wildcard <code>.local</code> mDNS), a Local SMTP Catch-All Server, and Cloudflare Tunnel access (Quick Tunnel &amp; Custom Named Tunnel). Your web files, databases, FTP folders, captured test emails, and local server traffic remain on your device and local network (Wi-Fi / Mobile Hotspot). Test emails captured by the Local SMTP Catch-All Server remain strictly local on-device and are never sent to external mail servers or developer servers. We do not operate a developer backend server that collects or stores your website files, databases, captured emails, or personal account data.</p>
 
       <h2>2. Advertising (Google AdMob &mdash; Free Version Only)</h2>
-      <p>The Free version of Bin Web Server displays banner advertisements powered by Google AdMob. Google AdMob and its ad partners may collect device identifiers (including the Android Advertising ID / <code>AD_ID</code>), IP address, approximate location, and ad interaction data to deliver and measure ads in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and applicable consent laws (including Google User Messaging Platform / UMP consent for EEA, UK, and Switzerland users). Upgrading to Bin Web Server PRO permanently removes all advertisements.</p>
+      <p>The Free version of Bin Web Server displays banner and native advertisements powered by Google AdMob. Google AdMob and its ad partners may collect device identifiers (including the Android Advertising ID / <code>AD_ID</code>), IP address, approximate location, and ad interaction data to deliver and measure ads in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and applicable consent laws (including Google User Messaging Platform / UMP consent for EEA, UK, and Switzerland users). Upgrading to Bin Web Server PRO permanently removes all advertisements.</p>
 
       <h2>3. In-App Purchases (Google Play Billing)</h2>
       <p>The one-time PRO upgrade is processed securely through Google Play Billing. We do not receive, process, or store your payment card or billing details. Google Play supplies purchase status to unlock PRO features for your Google account.</p>
@@ -306,15 +306,15 @@
 
       <h2>5. Permissions Used</h2>
       <ul>
-        <li><strong>Internet, Network, Wi-Fi State &amp; Multicast:</strong> Required to bind local HTTP/HTTPS, WebSocket, MariaDB, and FTP/FTPS servers on Wi-Fi or Mobile Hotspot, display local IP addresses, display Google AdMob banners (Free version), process Google Play Billing purchases, advertise local <code>.local</code> mDNS names (PRO), and run optional user-initiated Cloudflare Tunnels (PRO).</li>
-        <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Used solely by the Google Mobile Ads SDK (AdMob) in the Free version to serve and measure footer banner ads.</li>
+        <li><strong>Internet, Network, Wi-Fi State &amp; Multicast:</strong> Required to bind local HTTP/HTTPS, WebSocket, MariaDB, and FTP/FTPS servers on Wi-Fi or Mobile Hotspot, bind the Local SMTP Catch-All Server (loopback <code>127.0.0.1</code> by default, optional LAN/Hotspot when enabled; PRO), display local IP addresses, display Google AdMob banner and native ads (Free version), process Google Play Billing purchases, advertise local <code>.local</code> mDNS names including wildcard virtual hosts (PRO), and run optional user-initiated Cloudflare Tunnels (PRO).</li>
+        <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Used solely by the Google Mobile Ads SDK (AdMob) in the Free version to serve and measure banner and native ads.</li>
         <li><strong>Foreground Service &amp; Notifications:</strong> Keeps active local servers running reliably in the background while displaying an ongoing notification with a quick Stop control.</li>
         <li><strong>Wake Lock &amp; Battery Optimization:</strong> Optionally keeps the CPU/Wi-Fi active and prevents Android Doze from stopping long-running local servers when enabled by you.</li>
         <li><strong>Storage / All Files Access:</strong> Used solely so the embedded PHP 8.5.13 web server, file manager, FTP/FTPS server, and Web File Explorer can read, execute, serve, and manage user-chosen files and folders (default <code>/storage/emulated/0/www</code> for htdocs and <code>/storage/emulated/0</code> for FTP). Your files are never uploaded to any developer-operated server.</li>
       </ul>
 
-      <h2>6. Local Files, Databases &amp; TLS Certificates</h2>
-      <p>Website files, MariaDB databases, FTP/Web Explorer credentials, and Local HTTPS Root CA certificates (<code>BinWebServer-RootCA.crt</code>) are stored locally on your device. TLS private keys are generated on-device in app-private storage and never leave your phone; only the public Root CA certificate is exported if you choose to install it on your PC or phone.</p>
+      <h2>6. Local Files, Databases, Captured Emails &amp; TLS Certificates</h2>
+      <p>Website files, MariaDB databases, FTP/Web Explorer credentials, and Local HTTPS Root CA certificates (<code>BinWebServer-RootCA.crt</code>) are stored locally on your device. Captured SMTP <code>.eml</code> emails and attachments stay locally in app-private storage until cleared by the user. TLS private keys are generated on-device in app-private storage and never leave your phone; only the public Root CA certificate is exported if you choose to install it on your PC or phone.</p>
 
       <h2>7. Children's Privacy</h2>
       <p>Bin Web Server is a developer tool not directed to children under 13, and we do not knowingly collect personal information from children.</p>
