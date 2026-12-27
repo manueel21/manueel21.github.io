@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Manuel Sintos - Independent Android Developer</title>
-  <meta name="description" content="Official developer website of Manuel Sintos - creator of Bin Web Server v1.2.0, an all-in-one local PHP 8.5, MariaDB, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, Live Stack Dashboard, HTTPS, FTP, Native Code Editor, In-App Browser with responsive viewports, and Cloudflare Tunnel stack for Android." />
+  <meta name="description" content="Official developer website of Manuel Sintos - creator of Bin Web Server v1.4.0, an all-in-one local PHP 8.5 (with version selector), HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB &amp; phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, Live Stack Dashboard, HTTPS, FTP, Native Code Editor, and Cloudflare Tunnel stack for Android." />
   <meta name="author" content="Manuel Sintos" />
   <meta name="google-site-verification" content="pnh2DeSYHgGUdhDvuQw-9AvTXUB5lN-eJJ4u0qz38u4" />
   <meta name="theme-color" content="#0e1116" />
@@ -12,7 +12,7 @@
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Manuel Sintos - Independent Android Developer" />
-  <meta property="og:description" content="Creator of Bin Web Server v1.2.0 - run PHP 8.5, MariaDB, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, URL Rewrite Routing, Live Stack Dashboard, HTTPS, WebSockets, FTP, a Native Code Editor, and an In-App Browser with responsive viewports on Android with no root required." />
+  <meta property="og:description" content="Creator of Bin Web Server v1.4.0 - run PHP 8.5 (with version selector), HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB &amp; phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, URL Rewrite Routing, Live Stack Dashboard, HTTPS, WebSockets, FTP, Native Code Editor, and Cloudflare Tunnel on Android with no root required." />
   <meta property="og:url" content="https://manueel21.github.io/" />
   <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=4" />
 
@@ -84,7 +84,158 @@
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      overflow-x: clip;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    main, .site-footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      z-index: 80;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent));
+      pointer-events: none;
+    }
+
+    /* Ambient Drifting Background Orbs */
+    .ambient-orbs {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(88px);
+      opacity: 0.16;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      top: -120px;
+      left: -100px;
+      background: var(--green);
+      animation: orbFloatA 18s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 390px;
+      height: 390px;
+      top: 22%;
+      right: -130px;
+      background: var(--teal);
+      opacity: 0.13;
+      animation: orbFloatB 22s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: 360px;
+      height: 360px;
+      bottom: 6%;
+      left: 28%;
+      background: var(--accent);
+      opacity: 0.10;
+      animation: orbFloatA 20s ease-in-out infinite alternate-reverse;
+    }
+
+    html[data-theme="light"] .orb {
+      opacity: 0.11;
+    }
+
+    html[data-theme="light"] .orb-3 {
+      opacity: 0.08;
+    }
+
+    @keyframes orbFloatA {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(42px, 30px, 0) scale(1.08); }
+      100% { transform: translate3d(-24px, 56px, 0) scale(0.95); }
+    }
+
+    @keyframes orbFloatB {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(-48px, 36px, 0) scale(1.06); }
+      100% { transform: translate3d(26px, -30px, 0) scale(0.94); }
+    }
+
+    @keyframes heroRise {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 22px, 0);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes statusPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(38, 194, 109, 0.52);
+      }
+      70% {
+        box-shadow: 0 0 0 8px rgba(38, 194, 109, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(38, 194, 109, 0);
+      }
+    }
+
+    @keyframes barFlow {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    @keyframes caretBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes panelFadeSlide {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 12px, 0);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    /* Progressive-Enhancement Scroll Reveal */
+    html.js-anim .reveal {
+      opacity: 0;
+      transform: translate3d(0, 24px, 0) scale(0.985);
+      transition:
+        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    html.js-anim .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
     }
 
     img {
@@ -117,6 +268,16 @@
       -webkit-backdrop-filter: blur(14px);
       background: var(--nav-bg);
       border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      border-bottom-color: var(--border-strong);
+    }
+
+    html[data-theme="light"] .site-header.scrolled {
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
     }
 
     .nav-inner {
@@ -159,18 +320,41 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.92rem;
+      gap: 18px;
+      font-size: 0.88rem;
       font-weight: 500;
       color: var(--text-secondary);
     }
 
     .nav-links a {
-      transition: color 0.15s ease;
+      position: relative;
+      padding: 4px 0;
+      white-space: nowrap;
+      transition: color 0.18s ease;
     }
 
-    .nav-links a:hover {
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--green), var(--teal));
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
       color: var(--green-text);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
     }
 
     .nav-actions {
@@ -217,9 +401,27 @@
     }
 
     .btn-primary {
+      position: relative;
+      overflow: hidden;
       background: var(--green-btn);
       color: #ffffff;
       box-shadow: 0 8px 24px rgba(22, 185, 120, 0.25);
+    }
+
+    .btn-primary::after,
+    .play-store-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.22) 48%, transparent 72%);
+      transform: translateX(-130%);
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .btn-primary:hover::after,
+    .play-store-btn:hover::after {
+      transform: translateX(130%);
     }
 
     .btn-primary:hover {
@@ -278,8 +480,10 @@
       position: absolute;
       inset: 0 0 auto 0;
       height: 3px;
-      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent));
-      opacity: 0.9;
+      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent), var(--green));
+      background-size: 200% 100%;
+      animation: barFlow 6s linear infinite;
+      opacity: 0.95;
     }
 
     .download-card::after {
@@ -389,6 +593,8 @@
     }
 
     .play-store-btn {
+      position: relative;
+      overflow: hidden;
       display: inline-flex;
       align-items: center;
       gap: 13px;
@@ -611,6 +817,7 @@
       font-size: 0.82rem;
       font-weight: 600;
       margin-bottom: 20px;
+      animation: heroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
     }
 
     .status-dot {
@@ -619,6 +826,8 @@
       border-radius: 50%;
       background: var(--green);
       box-shadow: 0 0 0 4px rgba(38, 194, 109, 0.2);
+      animation: statusPulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      flex-shrink: 0;
     }
 
     .hero h1 {
@@ -627,13 +836,16 @@
       line-height: 1.12;
       letter-spacing: -0.035em;
       font-weight: 800;
+      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
     }
 
     .hero h1 .accent {
-      background: linear-gradient(120deg, var(--green-text), var(--teal));
+      background: linear-gradient(110deg, var(--green-text), var(--teal), var(--accent), var(--green-text));
+      background-size: 220% auto;
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
+      animation: gradientFlow 7s ease infinite;
     }
 
     .hero-lead {
@@ -641,6 +853,7 @@
       font-size: 1.08rem;
       color: var(--text-secondary);
       max-width: 58ch;
+      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
     }
 
     .hero-cta {
@@ -648,12 +861,14 @@
       flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 30px;
+      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.27s both;
     }
 
     .skill-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
     }
 
     .pill {
@@ -664,6 +879,13 @@
       border: 1px solid var(--border);
       padding: 5px 11px;
       border-radius: 999px;
+      transition: border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+    }
+
+    .pill:hover {
+      border-color: var(--green-border);
+      color: var(--green-text);
+      transform: translateY(-1px);
     }
 
     /* Terminal Console Card */
@@ -673,6 +895,50 @@
       border-radius: 20px;
       box-shadow: var(--shadow);
       overflow: hidden;
+      animation: heroRise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .console-card:hover {
+      border-color: var(--green-border);
+      transform: translateY(-2px);
+    }
+
+    .console-ticker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--green-border);
+      font-size: 0.76rem;
+      color: var(--green-text);
+      min-height: 40px;
+      overflow: hidden;
+    }
+
+    .console-ticker-prompt {
+      font-weight: 700;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .console-ticker-text {
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .console-caret {
+      display: inline-block;
+      width: 7px;
+      height: 14px;
+      background: var(--green);
+      border-radius: 1px;
+      flex-shrink: 0;
+      animation: caretBlink 1s steps(1) infinite;
     }
 
     .console-bar {
@@ -876,6 +1142,241 @@
       color: var(--green-text);
     }
 
+    /* Interactive What's New Release Switcher */
+    .updates-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .updates-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--green), var(--teal), transparent);
+      opacity: 0.85;
+    }
+
+    .updates-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 14px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .updates-tab {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .updates-tab:hover {
+      color: var(--text);
+      background: var(--card-alt);
+    }
+
+    .updates-tab.active {
+      background: var(--green-btn);
+      color: #ffffff;
+      border-color: rgba(74, 222, 128, 0.35);
+      box-shadow: 0 6px 18px rgba(22, 185, 120, 0.25);
+    }
+
+    .updates-tab .tab-pill {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(38, 194, 109, 0.18);
+      color: var(--green-text);
+    }
+
+    .updates-tab.active .tab-pill {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .updates-panel {
+      display: none;
+    }
+
+    .updates-panel.active {
+      display: block;
+      animation: panelFadeSlide 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .updates-panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .updates-panel-head h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .updates-version-meta {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--green-text);
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .updates-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .update-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .update-item:hover {
+      border-color: var(--green-border);
+      transform: translateY(-2px);
+    }
+
+    .update-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .update-item h4 {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .update-item p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .tier-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--card-alt);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .tier-badge.pro {
+      border-color: var(--green-border);
+      background: var(--green-soft);
+      color: var(--green-text);
+    }
+
+    .tier-badge.free {
+      border-color: rgba(96, 165, 250, 0.38);
+      background: rgba(96, 165, 250, 0.14);
+      color: var(--accent);
+    }
+
+    /* Cursor-following radial spotlight */
+    .spotlight-card {
+      position: relative;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(
+        340px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+        rgba(38, 194, 109, 0.11),
+        transparent 62%
+      );
+      opacity: 0;
+      transition: opacity 0.28s ease;
+      pointer-events: none;
+    }
+
+    html[data-theme="light"] .spotlight-card::before {
+      background: radial-gradient(
+        340px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+        rgba(15, 142, 88, 0.08),
+        transparent 62%
+      );
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .feature-badge-new {
+      color: #60a5fa;
+      background: rgba(96, 165, 250, 0.14);
+      border-color: rgba(96, 165, 250, 0.36);
+    }
+
+    html[data-theme="light"] .feature-badge-new {
+      color: #1d4ed8;
+      background: #dbeafe;
+      border-color: #93c5fd;
+    }
+
+    .feature-card-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
     /* Feature Grid */
     .feature-grid {
       display: grid;
@@ -888,12 +1389,18 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 22px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      overflow: hidden;
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
     }
 
     .feature-card:hover {
       border-color: var(--green-border);
-      transform: translateY(-2px);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+    }
+
+    html[data-theme="light"] .feature-card:hover {
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
     }
 
     .feature-icon {
@@ -907,6 +1414,12 @@
       align-items: center;
       justify-content: center;
       margin-bottom: 14px;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+
+    .feature-card:hover .feature-icon {
+      transform: translateY(-2px) scale(1.06);
+      box-shadow: 0 6px 18px rgba(38, 194, 109, 0.22);
     }
 
     .feature-card h3 {
@@ -1102,6 +1615,11 @@
       width: 100%;
       height: auto;
       display: block;
+      transition: opacity 0.22s ease;
+    }
+
+    .editor-phone-frame img.fading {
+      opacity: 0.25;
     }
 
     .editor-preview-caption {
@@ -1137,14 +1655,20 @@
       background: rgba(8, 10, 14, 0.88);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
-      display: none;
+      display: flex;
       align-items: center;
       justify-content: center;
       padding: 24px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
     }
 
     .lightbox-backdrop.open {
-      display: flex;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
     }
 
     .lightbox-content {
@@ -1155,6 +1679,12 @@
       flex-direction: column;
       align-items: center;
       gap: 10px;
+      transform: scale(0.94) translateY(10px);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lightbox-backdrop.open .lightbox-content {
+      transform: scale(1) translateY(0);
     }
 
     .lightbox-content img {
@@ -1194,12 +1724,18 @@
       border: 1px solid var(--border);
       border-radius: 20px;
       padding: 12px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      overflow: hidden;
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
     }
 
     .screen-card:hover {
       border-color: var(--green-border);
-      transform: translateY(-3px);
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+    }
+
+    html[data-theme="light"] .screen-card:hover {
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
     }
 
     .screen-frame {
@@ -1213,6 +1749,11 @@
     .screen-frame img {
       width: 100%;
       height: auto;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .screen-card:hover .screen-frame img {
+      transform: scale(1.03);
     }
 
     .screen-caption {
@@ -1245,11 +1786,17 @@
       border-radius: 22px;
       padding: 12px;
       box-shadow: var(--shadow);
+      overflow: hidden;
     }
 
     .poster-frame img {
       border-radius: 14px;
       width: 100%;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .poster-frame:hover img {
+      transform: scale(1.025);
     }
 
     .principle-list {
@@ -1370,18 +1917,31 @@
     }
 
     /* Responsive */
+    @media (max-width: 1040px) {
+      .nav-links {
+        gap: 13px;
+        font-size: 0.83rem;
+      }
+    }
+
     @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
       .hero-grid,
       .download-card-grid,
       .split-grid,
       .support-grid,
       .feature-card-featured,
-      .editor-showcase-grid {
+      .editor-showcase-grid,
+      .updates-grid {
         grid-template-columns: 1fr;
       }
 
-      .download-card {
-        padding: 28px;
+      .download-card,
+      .updates-card {
+        padding: 26px;
       }
 
       .feature-grid,
@@ -1451,12 +2011,36 @@
         scroll-behavior: auto;
       }
       *, *::before, *::after {
+        animation: none !important;
         transition: none !important;
+      }
+      html.js-anim .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .scroll-progress,
+      .ambient-orbs,
+      .console-caret {
+        display: none;
       }
     }
   </style>
 </head>
 <body>
+  <script>
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduce && "IntersectionObserver" in window) {
+        document.documentElement.classList.add("js-anim");
+      }
+    })();
+  </script>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="ambient-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Manuel Sintos Home">
@@ -1466,6 +2050,7 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#download">Download</a>
+        <a href="#updates">What's New</a>
         <a href="#apps">Apps</a>
         <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
@@ -1505,7 +2090,7 @@
             I build full-stack server tools for Android.
           </h1>
           <p class="hero-lead">
-            I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP 8.5, MariaDB, Virtual Hosts, Local SMTP Catch-All, URL Rewrite Routing, trusted local HTTPS, WebSockets, FTP, a native syntax-highlighted Code Editor, a built-in Web Browser, and Cloudflare Tunnel to Android without requiring root access.
+            I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP 8.5, an HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, a PHP CLI Console with Composer, MariaDB, Virtual Hosts, Local SMTP Catch-All, URL Rewrite Routing, trusted local HTTPS, WebSockets, FTP, a native syntax-highlighted Code Editor, and Cloudflare Tunnel to Android without requiring root access.
           </p>
           <div class="hero-cta">
             <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -1514,19 +2099,20 @@
               </svg>
               Download on Google Play
             </a>
-            <a href="#apps" class="btn btn-secondary">Explore Bin Web Server</a>
+            <a href="#updates" class="btn btn-secondary">See What's New in v1.4.0</a>
           </div>
           <div class="skill-pills" aria-label="Core technologies">
             <span class="pill">Android &amp; Kotlin</span>
             <span class="pill">Jetpack Compose</span>
             <span class="pill">PHP 8.5</span>
+            <span class="pill">HTTP Inspector &amp; API Tester</span>
+            <span class="pill">Browser DevTools</span>
+            <span class="pill">PHP CLI &amp; Composer</span>
             <span class="pill">MariaDB &amp; phpMyAdmin</span>
             <span class="pill">Virtual Hosts</span>
             <span class="pill">Local SMTP</span>
-            <span class="pill">URL Rewrites</span>
             <span class="pill">TLS 1.3 / mDNS</span>
             <span class="pill">Native Code Editor</span>
-            <span class="pill">Built-in Web Browser</span>
           </div>
         </div>
 
@@ -1549,7 +2135,7 @@
             <div class="profile-row">
               <div class="profile-row-left">
                 <span class="profile-row-label">Flagship Project</span>
-                <span class="profile-row-val">Bin Web Server v1.2.0 (Free &amp; Pro)</span>
+                <span class="profile-row-val">Bin Web Server v1.4.0 (Free &amp; Pro)</span>
               </div>
               <span class="badge-online mono">API 26–36</span>
             </div>
@@ -1563,9 +2149,22 @@
 
             <div class="profile-row">
               <div class="profile-row-left">
+                <span class="profile-row-label">Dev &amp; Debug Suite</span>
+                <span class="profile-row-val mono">HTTP Inspector · API Tester · DevTools · PHP CLI</span>
+              </div>
+            </div>
+
+            <div class="profile-row">
+              <div class="profile-row-left">
                 <span class="profile-row-label">Design Focus</span>
                 <span class="profile-row-val">Local-first, No Root, Wi-Fi &amp; Hotspot Ready</span>
               </div>
+            </div>
+
+            <div class="console-ticker mono" aria-live="off">
+              <span class="console-ticker-prompt" aria-hidden="true">&gt;</span>
+              <span class="console-ticker-text" id="consoleTickerText">POST /api/webhook  200 OK · 14ms  [Inspector Captured]</span>
+              <span class="console-caret" aria-hidden="true"></span>
             </div>
           </div>
         </aside>
@@ -1575,7 +2174,7 @@
     <!-- Download the Android App Design Card -->
     <section id="download" class="section-divider download-section" aria-labelledby="download-card-heading">
       <div class="container">
-        <div class="download-card">
+        <div class="download-card spotlight-card reveal">
           <div class="download-card-grid">
             <div>
               <div class="download-eyebrow">
@@ -1595,13 +2194,13 @@
               </div>
 
               <p class="download-desc">
-                Install <strong>Bin Web Server v1.2.0</strong> directly from Google Play to run PHP 8.5, MariaDB, phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, trusted local HTTPS, FTP/FTPS, a Native Code Editor, and a Built-in Offline Web Browser with responsive viewports right on your Android device.
+                Install <strong>Bin Web Server v1.4.0</strong> directly from Google Play to run PHP 8.5, HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB, phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, trusted local HTTPS, FTP/FTPS, and a Native Code Editor right on your Android device.
               </p>
 
               <div class="download-specs" aria-label="App highlights">
                 <span class="download-spec-chip mono" style="border-color: var(--green-border); background: var(--green-soft); color: var(--green-text);">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
-                  v1.2.0 Release
+                  v1.4.0 Release
                 </span>
                 <span class="download-spec-chip">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -1710,10 +2309,189 @@
       </div>
     </section>
 
+    <!-- Interactive What's New Release Highlights -->
+    <section id="updates" class="section-divider" aria-labelledby="updates-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Release Highlights</span>
+          <h2 id="updates-heading">What's New in Bin Web Server</h2>
+          <p>
+            Track the latest features and engineering improvements shipped from <code>v1.2.0</code> through <code>v1.4.0</code> — from live HTTP debugging and on-device Browser DevTools to PHP CLI tooling and phpMyAdmin auto-mounting.
+          </p>
+        </div>
+
+        <div class="updates-card spotlight-card reveal">
+          <div class="updates-tabs" role="tablist" aria-label="Release versions">
+            <button id="tab-v140" class="updates-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-v140" data-release-tab="v140">
+              <span class="mono">v1.4.0</span>
+              <span class="tab-pill">Latest</span>
+            </button>
+            <button id="tab-v130" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v130" data-release-tab="v130" tabindex="-1">
+              <span class="mono">v1.3.0</span>
+            </button>
+            <button id="tab-v121" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v121" data-release-tab="v121" tabindex="-1">
+              <span class="mono">v1.2.1</span>
+            </button>
+            <button id="tab-v120" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v120" data-release-tab="v120" tabindex="-1">
+              <span class="mono">v1.2.0</span>
+            </button>
+          </div>
+
+          <div id="panel-v140" class="updates-panel active" role="tabpanel" aria-labelledby="tab-v140">
+            <div class="updates-panel-head">
+              <h3>HTTP &amp; Webhook Inspector, API Tester, DevTools &amp; Fullscreen</h3>
+              <span class="updates-version-meta mono">v1.4.0 &middot; versionCode 11</span>
+            </div>
+            <div class="updates-grid">
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>HTTP &amp; Webhook Inspector + API Tester</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>Live incoming HTTP/HTTPS &amp; webhook capture (200-exchange bounded ring buffer, 256 KB body tee) with origin tags (<code>Cloud Tunnel</code>, <code>Virtual Host</code>, <code>LAN</code>, <code>Localhost</code>, <code>API Tester</code>, <code>Replay</code>), filter chips (<code>All</code>, <code>Incoming</code>, <code>Outgoing</code>, <code>POST</code>, <code>Webhooks</code>, <code>4xx/5xx</code>), Pretty/Raw JSON, 1-tap <strong>Replay</strong>, <strong>Edit &amp; Resend</strong>, <strong>Copy cURL</strong>, and a Postman-style Outgoing API Tester (<code>GET</code>/<code>POST</code>/<code>PUT</code>/<code>PATCH</code>/<code>DELETE</code>/<code>HEAD</code>/<code>OPTIONS</code>) trusting your Local Root CA on local HTTPS.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>In-App Browser DevTools</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>Built-in DevTools overlay directly inside the In-App Web Browser featuring a <strong>Console</strong> tab (JS log capture + interactive REPL), live <strong>Network/XHR</strong> inspector, and <strong>Storage</strong> viewer (Cookies, <code>localStorage</code>, and <code>sessionStorage</code>) with strict Free-mode gating and clean lifecycle detach.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>In-App Browser Fullscreen Mode</h4>
+                  <span class="tier-badge free">Free</span>
+                </div>
+                <p>Immersive <code>Fullscreen</code> / <code>Exit fullscreen</code> toggle inside the browser overflow dropdown menu using Android immersive system bars and a floating exit pill for distraction-free site testing.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Dynamic PRO Upgrade &amp; Quality</h4>
+                  <span class="tier-badge">Stability</span>
+                </div>
+                <p>In-place Free &rarr; PRO activation (with automatic DevTools bridge reload), refreshed PRO upgrade modal, restore feedback toasts, thread-safe snapshot updates, and 128/128 passing automated unit &amp; integration tests.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-v130" class="updates-panel" role="tabpanel" aria-labelledby="tab-v130" hidden>
+            <div class="updates-panel-head">
+              <h3>PHP CLI Console, Composer &amp; PHP Version Selector</h3>
+              <span class="updates-version-meta mono">v1.3.0 &middot; versionCode 10</span>
+            </div>
+            <div class="updates-grid">
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>PHP CLI Console &amp; Composer</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>Run <code>php</code>, <code>php -l</code> single-file &amp; recursive syntax linting (tap error chips to open directly in the Native Code Editor), one-tap atomic HTTPS download of official <code>composer.phar</code>, Laravel <code>artisan</code>, and custom command presets directly on-device with Android CA bundle wiring.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>ANSI Streaming Terminal &amp; Shortcuts</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>Colorized ANSI streaming output with bounded buffers, non-blocking Stop/Cancel (including instant download abort), persistent 50-item command history, aligned CLI status pills, and quick-launch buttons in both the Web Server hero card and Files tab header.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>PHP Version Selector Dropdown</h4>
+                  <span class="tier-badge free">Free &amp; PRO</span>
+                </div>
+                <p>Compact <code>PHP 8.5 &#9662;</code> selector pill on the Web Server card (<code>PHP 8.6</code> coming soon) synced automatically across Web Server, Cloud, Dashboard, Settings, logs, and PHP CLI Console with multi-version binary detection.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Cleaner Headings &amp; Tile Polish</h4>
+                  <span class="tier-badge">UI Polish</span>
+                </div>
+                <p>Removed hardcoded patch versions from card headings for <code>PHP + WebSocket Server</code> and renamed the status tile to <code>PHP WS</code> so labels always match the active runtime.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-v121" class="updates-panel" role="tabpanel" aria-labelledby="tab-v121" hidden>
+            <div class="updates-panel-head">
+              <h3>phpMyAdmin Auto-Mount, Redirects &amp; Security Hardening</h3>
+              <span class="updates-version-meta mono">v1.2.1 &middot; versionCode 8</span>
+            </div>
+            <div class="updates-grid">
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>phpMyAdmin Auto-Mount &amp; PRO Promotion</h4>
+                  <span class="tier-badge">Bug Fix</span>
+                </div>
+                <p>Fixed <code>/phpmyadmin/</code> 404 errors after starting MySQL or unlocking PRO by automatically preparing and mounting phpMyAdmin on the running Web Server and cleanly promoting Free &rarr; PRO workers without dropping Cloud Tunnel.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Case-Insensitive /phpmyadmin Redirects</h4>
+                  <span class="tier-badge">Routing</span>
+                </div>
+                <p>Canonical redirects for bare <code>/phpmyadmin</code> and mixed-case variants like <code>/phpMyAdmin</code> or <code>/PHPMYADMIN/</code> while preserving subpath casing and query strings.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Accurate Live Status &amp; Restart Banner</h4>
+                  <span class="tier-badge">UX</span>
+                </div>
+                <p>Dashboard tiles and ongoing notifications display only live <code>phpMyAdminActive</code> and HTTPS URLs, paired with an actionable quick-restart banner whenever phpMyAdmin needs mounting.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>HTTPS Config &amp; Security Hardening</h4>
+                  <span class="tier-badge">Security</span>
+                </div>
+                <p>Dynamic HTTPS scheme detection in phpMyAdmin config, synchronized file writes, path-traversal and header-injection guards, prefix-bypass fixes, and Web/Storage port collision protection.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-v120" class="updates-panel" role="tabpanel" aria-labelledby="tab-v120" hidden>
+            <div class="updates-panel-head">
+              <h3>Virtual Hosts, Local SMTP Catch-All &amp; 5-Engine Dashboard</h3>
+              <span class="updates-version-meta mono">v1.2.0 &middot; versionCode 7</span>
+            </div>
+            <div class="updates-grid">
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Virtual Hosts &amp; Subdomains</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>Multi-site local hosting for exact hostnames (<code>blog.binwebserver.local</code>, <code>app.binwebserver.local</code>) and single-label wildcards (<code>*.binwebserver.local</code>) with wildcard TLS SANs, <code>.local</code> mDNS, per-host URL rewrite overrides, and offline loopback preview.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Local SMTP Catch-All (:1025)</h4>
+                  <span class="tier-badge pro">PRO</span>
+                </div>
+                <p>On-device RFC 5321/ESMTP test mail server with automatic PHP <code>mail()</code> relay, <code>STARTTLS</code> &amp; <code>AUTH</code>, searchable inbox, sandboxed HTML/Text/Headers/Raw preview, and <code>.eml</code>/attachment export.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>Responsive Browser Viewports &amp; Rotate</h4>
+                  <span class="tier-badge free">Free</span>
+                </div>
+                <p>Added <code>Mobile</code>, <code>Tablet 768 &times; 1024</code>, and <code>Desktop 1920 &times; 1080</code> viewport presets with <code>Exact</code>/<code>Fill</code> height scaling and quick orientation rotation.</p>
+              </div>
+              <div class="update-item">
+                <div class="update-item-top">
+                  <h4>5-Engine Dashboard &amp; SMTP Logs</h4>
+                  <span class="tier-badge">Telemetry</span>
+                </div>
+                <p>Upgraded Dashboard telemetry across PHP, MariaDB, FTP, Cloud Tunnel, and SMTP with wildcard SAN indicators, dedicated <code>SMTP</code> log filter chip, and a pinned PRO upgrade dialog.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Featured App Section -->
     <section id="apps" class="section-divider">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="section-tag">Featured Android Application</span>
           <h2>Bin Web Server</h2>
           <p>
@@ -1721,7 +2499,7 @@
           </p>
         </div>
 
-        <div class="app-showcase">
+        <div class="app-showcase reveal">
           <div class="app-banner-wrap">
             <img src="./bin-web-server-banner.jpg?v=4" alt="Bin Web Server promotional showcase showing the real Android app UI and Native Code Editor with PHP 8.5, MariaDB, Trusted Local HTTPS, FTP/FTPS, Web File Explorer, Cloudflare Tunnel, Native Code Editor, and Built-in In-App Web Browser" />
           </div>
@@ -1730,7 +2508,7 @@
               <img src="./app-icon.png" alt="Bin Web Server App Icon" />
               <div>
                 <h3>Bin Web Server - Android Server Stack</h3>
-                <p>Android 8.0+ (arm64-v8a &amp; x86_64) &bull; No Root Required &bull; Native Code Editor &bull; Built-in Web Browser &bull; Wi-Fi &amp; Hotspot Ready</p>
+                <p>Android 8.0+ (arm64-v8a &amp; x86_64) &bull; No Root Required &bull; Inspector &amp; DevTools &bull; PHP CLI &bull; Native Code Editor</p>
               </div>
             </div>
             <div class="edition-chips" aria-label="Available editions">
@@ -1743,57 +2521,70 @@
           </div>
         </div>
 
-        <!-- Capabilities Grid -->
+        <!-- Capabilities Grid (12 cards = 4x3 desktop, 6x2 tablet, 12x1 mobile + full-width featured card) -->
         <div id="features" class="feature-grid">
-          <article class="feature-card">
+          <article class="feature-card spotlight-card reveal">
             <div class="feature-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
             </div>
-            <h3>PHP 8.5.13 &amp; WebSockets</h3>
-            <p>Multi-worker embedded PHP 8.5 engine with <code>php.ini</code> presets, native Kotlin WebSocket hub (<code>/ws</code>), PHP CLI WebSocket proxying, plus Front-Controller &amp; <code>.htaccess</code> auto URL rewrite routing (<code>try_files</code>/<code>.htaccess</code> fallback for Laravel, WordPress, Symfony, and React/Vue SPAs) with <code>.htaccess</code>/<code>.htpasswd</code> 403 protection.</p>
+            <h3>PHP 8.5, Version Selector &amp; WebSockets</h3>
+            <p>Compact <code>PHP 8.5 &#9662;</code> selector pill (<code>PHP 8.6</code> coming soon), multi-worker PHP engine with <code>php.ini</code> presets, <code>PHP WS</code> (<code>/ws</code> &amp; <code>/php-ws</code>), and Front-Controller / <code>.htaccess</code> auto URL rewrite routing with 403 dotfile protection.</p>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg>
+              </div>
+              <div class="feature-card-badges">
+                <span class="feature-badge feature-badge-new">NEW</span>
+                <span class="feature-badge">PRO</span>
+              </div>
+            </div>
+            <h3>HTTP &amp; Webhook Inspector + API Tester</h3>
+            <p>Live incoming capture (200 exchanges, 256 KB body tee), origin tags, search &amp; filters, Pretty/Raw JSON, 1-tap <strong>Replay</strong>, <strong>Edit &amp; Resend</strong>, <strong>Copy cURL</strong>, and a Postman-style Outgoing API Tester trusting your Local Root CA.</p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              </div>
+              <div class="feature-card-badges">
+                <span class="feature-badge feature-badge-new mono">v1.3</span>
+                <span class="feature-badge">PRO</span>
+              </div>
+            </div>
+            <h3>PHP CLI Console &amp; Composer</h3>
+            <p>On-device <code>php</code>, <code>php -l</code> syntax linter with tap-to-jump into the Native Code Editor, 1-tap official <code>composer.phar</code> install, Laravel Artisan, custom presets, ANSI output, and 50-item command history.</p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <div class="feature-card-badges">
+                <span class="feature-badge feature-badge-new">NEW</span>
+                <span class="feature-badge">PRO</span>
+              </div>
+            </div>
+            <h3>In-App Browser DevTools</h3>
+            <p>Built-in Console (JS log capture + interactive REPL), live Network/XHR inspector, and Cookies / <code>localStorage</code> / <code>sessionStorage</code> viewer directly inside the built-in browser.</p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+              </div>
+              <span class="feature-badge">PRO</span>
             </div>
             <h3>MariaDB &amp; phpMyAdmin</h3>
-            <p>Built-in MariaDB SQL database with configurable InnoDB memory, optional LAN/Hotspot direct access, and ready-to-use phpMyAdmin 5.2.3 web administration.</p>
+            <p>Built-in MariaDB SQL database with phpMyAdmin auto-mounted on MySQL start or PRO unlock, case-insensitive <code>/phpmyadmin</code> redirects, and dynamic HTTPS config.</p>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-            </div>
-            <h3>Trusted Local HTTPS &amp; mDNS</h3>
-            <p>Generates an on-device Local Root CA with automatic IP, <code>.local</code>, and wildcard SAN certificates (<code>*.binwebserver.local</code>) for TLS 1.3/1.2 - paired with multi-host and wildcard <code>.local</code> mDNS for clean HTTPS across PC and mobile browsers.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
-            </div>
-            <h3>FTP / FTPS &amp; Web Explorer</h3>
-            <p>Manage device storage over FTP/FTPS or a real-time browser Web File Explorer featuring code editing, document viewing, and WebSocket live sync.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
-            </div>
-            <h3>Cloudflare Quick &amp; Custom Tunnel</h3>
-            <p>Launch an instant <code>cloudflared</code> Quick Tunnel or connect your own $0/month Cloudflare Custom Tunnel token for permanent HTTPS links with zero rate limits. <a href="./cloud-tunnel-guide/" style="color: var(--green-text); font-weight: 600;">Read 5-min setup guide &rarr;</a></p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-            </div>
-            <h3>Instant LAN &amp; QR Sharing</h3>
-            <p>Binds across Wi-Fi and Mobile Hotspot interfaces with built-in QR code generation and persistent foreground-service management for dependable sessions.</p>
-          </article>
-
-          <article class="feature-card">
+          <article class="feature-card spotlight-card reveal">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
               <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
@@ -1801,10 +2592,10 @@
               <span class="feature-badge">PRO</span>
             </div>
             <h3>Virtual Hosts &amp; Subdomains</h3>
-            <p>Host multiple local sites simultaneously (<code>blog.binwebserver.local</code>, <code>app.binwebserver.local</code>, <code>*.binwebserver.local</code>) with custom document roots, per-host URL rewrite and directory listing overrides, automatic wildcard TLS SANs, <code>.local</code> mDNS, and offline loopback preview.</p>
+            <p>Multi-site local hosting (<code>blog.binwebserver.local</code>, <code>*.binwebserver.local</code>) with custom document roots, per-host URL rewrite &amp; directory listing rules, automatic wildcard TLS SANs, <code>.local</code> mDNS, and offline loopback preview.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="feature-card spotlight-card reveal">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
               <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
@@ -1812,45 +2603,87 @@
               <span class="feature-badge">PRO</span>
             </div>
             <h3>Local SMTP Catch-All Server</h3>
-            <p>Pure-Kotlin RFC 5321/ESMTP server on port <code>1025</code> with automatic PHP <code>mail()</code> relay, <code>STARTTLS</code> &amp; <code>AUTH</code>, searchable local inbox, sandboxed HTML/Text/Headers/Raw preview, and <code>.eml</code>/attachment export.</p>
+            <p>RFC 5321/ESMTP on port <code>1025</code> with automatic PHP <code>mail()</code> relay, <code>STARTTLS</code> &amp; <code>AUTH</code>, searchable inbox, sandboxed HTML/Text/Headers/Raw preview, and <code>.eml</code>/attachment export.</p>
           </article>
 
-          <article class="feature-card">
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <span class="feature-badge">PRO</span>
+            </div>
+            <h3>Trusted Local HTTPS &amp; mDNS</h3>
+            <p>On-device Local Root CA with automatic IP, DNS, and wildcard SAN certificates (<code>*.binwebserver.local</code>) for TLS 1.3/1.2 - paired with multi-host <code>.local</code> mDNS for clean HTTPS across devices.</p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+              </div>
+              <span class="feature-badge">PRO</span>
+            </div>
+            <h3>FTP / FTPS &amp; Web Explorer</h3>
+            <p>Manage device storage over FTP/FTPS or a real-time browser Web File Explorer featuring code editing, document viewing, and WebSocket live sync.</p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+              </div>
+              <span class="feature-badge">PRO</span>
+            </div>
+            <h3>Cloudflare Quick &amp; Custom Tunnel</h3>
+            <p>Launch an instant <code>cloudflared</code> Quick Tunnel or connect your own $0/month Cloudflare Custom Tunnel token for permanent HTTPS links with zero rate limits. <a href="./cloud-tunnel-guide/" style="color: var(--green-text); font-weight: 600;">Read 5-min setup guide &rarr;</a></p>
+          </article>
+
+          <article class="feature-card spotlight-card reveal">
             <div class="feature-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
             </div>
             <h3>Live Stack Dashboard &amp; Telemetry</h3>
-            <p>Real-time 5-engine stack dashboard (<code>PHP</code>, <code>MariaDB</code>, <code>FTP</code>, <code>Cloud</code>, <code>SMTP</code>), HTTP/WS traffic counters, Wi-Fi/Hotspot/mDNS interface details, TLS/Root CA status, storage &amp; permissions health, and live filtered console logs (with <code>SMTP</code> filter).</p>
+            <p>Real-time 5-engine dashboard (<code>PHP</code>, <code>MariaDB</code>, <code>FTP</code>, <code>Cloud</code>, <code>SMTP</code>), live phpMyAdmin &amp; HTTPS readiness indicators, HTTP/WS counters, network/mDNS/TLS/storage health, and filtered console logs.</p>
           </article>
 
-          <article class="feature-card feature-card-featured">
+          <article class="feature-card spotlight-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </div>
+            <h3>Instant LAN &amp; QR Sharing</h3>
+            <p>Wi-Fi and Mobile Hotspot binding with one-tap copy, built-in QR code generation, and persistent foreground-service lifecycle management for dependable sessions.</p>
+          </article>
+
+          <article class="feature-card feature-card-featured spotlight-card reveal">
             <div>
               <div class="feature-head-row">
                 <div class="feature-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
                 </div>
                 <span class="feature-badge">In-App Browser</span>
+                <span class="feature-badge feature-badge-new">DevTools + Fullscreen</span>
               </div>
               <h3>Built-in In-App Web Browser</h3>
-              <p>Preview and test your local PHP sites, Virtual Host domains, phpMyAdmin, Web File Explorer, and Cloudflare Tunnel URLs directly inside Bin Web Server. Running in the same foreground process keeps <code>127.0.0.1</code>, <code>localhost</code>, and Virtual Host offline loopback previews responsive - even with Wi-Fi, Mobile Data, and Hotspot turned off.</p>
+              <p>Preview, inspect, and test your local PHP sites, Virtual Host domains, phpMyAdmin, Web File Explorer, and Cloudflare Tunnel URLs directly inside Bin Web Server. Running in the same foreground process keeps <code>127.0.0.1</code>, <code>localhost</code>, and Virtual Host offline loopback previews responsive - even with Wi-Fi, Mobile Data, and Hotspot turned off.</p>
             </div>
 
             <ul class="browser-highlights" aria-label="Built-in Web Browser capabilities">
               <li>
+                <strong>Free Fullscreen Mode &amp; Responsive Viewports</strong>
+                Immersive <code>Fullscreen</code> toggle in the browser dropdown (Free), plus <code>Mobile</code>, <code>Tablet 768 &times; 1024</code>, and <code>Desktop 1920 &times; 1080</code> presets with <code>Exact</code>/<code>Fill</code> height and screen rotation.
+              </li>
+              <li>
+                <strong>PRO Browser DevTools Overlay</strong>
+                Inspect JS Console logs with an interactive REPL, trace live Network/XHR calls, and inspect Cookies, <code>localStorage</code>, and <code>sessionStorage</code> directly on-device.
+              </li>
+              <li>
                 <strong>Offline &amp; Virtual Host Loopback</strong>
-                Keeps the server active in the foreground with automatic Virtual Host offline loopback preview so local sites work with radios off.
+                Runs in the same foreground process with automatic Virtual Host offline loopback preview so local sites work with all radios off.
               </li>
               <li>
-                <strong>Responsive Viewports</strong>
-                Switch between <code>Mobile</code>, <code>Tablet 768 &times; 1024</code>, and <code>Desktop 1920 &times; 1080</code> with <code>Exact</code>/<code>Fill</code> height modes and a screen rotation toggle.
-              </li>
-              <li>
-                <strong>Verified Local HTTPS &amp; Cert Info</strong>
-                Cryptographically validates your Local Root CA with a clickable padlock X.509 certificate inspector including wildcard SANs.
-              </li>
-              <li>
-                <strong>Controls, Uploads &amp; DNS Auto-Retry</strong>
-                Editable URL bar, uploads, native JS dialogs, local-TLS-aware downloads, one-tap start, and <code>trycloudflare.com</code> DNS auto-retry.
+                <strong>Verified Local HTTPS, Cert Info &amp; Controls</strong>
+                Clickable padlock X.509 certificate inspector (including wildcard SANs), uploads, native JS dialogs, local-TLS downloads, and <code>trycloudflare.com</code> DNS auto-retry.
               </li>
             </ul>
           </article>
@@ -1861,13 +2694,13 @@
     <!-- Native Code Editor with Syntax Highlighting -->
     <section id="editor" class="section-divider">
       <div class="container editor-showcase-grid">
-        <div>
+        <div class="reveal">
           <span class="section-tag">Native Code Editor</span>
           <h2 style="margin: 0 0 12px; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -0.025em; line-height: 1.2;">
             Native Code Editor with Syntax Highlighting
           </h2>
           <p class="editor-lead">
-            Write and edit your web project files right inside Bin Web Server's Files tab with a fast, full-screen native Android code editor. Powered by a viewport-virtualized <code>O(n)</code> syntax tokenizer, it highlights embedded PHP, HTML, CSS, JavaScript, and JSON smoothly at 60 FPS - even on large multi-hundred-KB files.
+            Write and edit your web project files right inside Bin Web Server's Files tab with a fast, full-screen native Android code editor. Powered by a viewport-virtualized <code>O(n)</code> syntax tokenizer, it highlights embedded PHP, HTML, CSS, JavaScript, and JSON smoothly at 60 FPS - even on large multi-hundred-KB files. Tap any <code>php -l</code> syntax error chip in the PHP CLI Console to jump directly to the affected file right inside the editor.
           </p>
 
           <div class="lang-chips" aria-label="Supported syntax highlighting languages">
@@ -1899,7 +2732,7 @@
           </ul>
         </div>
 
-        <figure class="editor-preview-card" style="margin: 0;">
+        <figure class="editor-preview-card reveal" style="margin: 0;">
           <div class="editor-preview-bar">
             <span class="editor-preview-meta mono">
               <span class="status-dot" aria-hidden="true"></span>
@@ -1932,26 +2765,26 @@
     <!-- Real App Interface Screenshots -->
     <section id="screenshots" class="section-divider">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="section-tag">Real App Interface</span>
           <h2>Core Server Tabs at Your Fingertips</h2>
           <p>
-            Clean Material 3 controls for PHP, MariaDB, FTP/Web Explorer, and Cloudflare Tunnel - captured directly from Bin Web Server on Android, alongside the new SMTP Catch-All and Live Stack Dashboard views in v1.2.0.
+            Clean Material 3 controls for PHP, MariaDB, FTP/Web Explorer, and Cloudflare Tunnel - captured directly from Bin Web Server on Android, alongside the SMTP Catch-All, Live Stack Dashboard, PHP CLI Console, HTTP &amp; Webhook Inspector + API Tester, and In-App Browser DevTools views in v1.4.0.
           </p>
         </div>
 
         <div class="screens-grid">
-          <figure class="screen-card" style="margin: 0;">
+          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
             <div class="screen-frame">
-              <img src="./screen-webserver.jpg" alt="Bin Web Server - Web Server tab showing PHP 8.5.13 + WebSocket Server controls and HTTP/HTTPS links" loading="lazy" />
+              <img src="./screen-webserver.jpg" alt="Bin Web Server - Web Server tab showing PHP 8.5 + WebSocket Server controls and HTTP/HTTPS links" loading="lazy" />
             </div>
             <figcaption class="screen-caption">
               <h3>Web Server</h3>
-              <p>PHP 8.5.13, WebSockets &amp; Local HTTPS</p>
+              <p>PHP 8.5, Version Selector, WebSockets &amp; Local HTTPS</p>
             </figcaption>
           </figure>
 
-          <figure class="screen-card" style="margin: 0;">
+          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
             <div class="screen-frame">
               <img src="./screen-mysql.jpg" alt="Bin Web Server - MySQL tab showing MariaDB 13.1 Server controls and phpMyAdmin links" loading="lazy" />
             </div>
@@ -1961,7 +2794,7 @@
             </figcaption>
           </figure>
 
-          <figure class="screen-card" style="margin: 0;">
+          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
             <div class="screen-frame">
               <img src="./screen-ftp.jpg" alt="Bin Web Server - FTP tab showing FTP/FTPS and Web Storage Explorer controls" loading="lazy" />
             </div>
@@ -1971,7 +2804,7 @@
             </figcaption>
           </figure>
 
-          <figure class="screen-card" style="margin: 0;">
+          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
             <div class="screen-frame">
               <img src="./screen-cloud.jpg" alt="Bin Web Server - Cloud tab showing Cloudflare Quick Tunnel public access controls" loading="lazy" />
             </div>
@@ -1987,11 +2820,11 @@
     <!-- About Me & Engineering Principles -->
     <section id="about" class="section-divider">
       <div class="container split-grid">
-        <div class="poster-frame">
+        <div class="poster-frame reveal">
           <img src="./bin-web-server-poster.jpg?v=4" alt="Bin Web Server mobile overview poster showing the real Android app UI, Native Code Editor, Built-in In-App Web Browser, and server stack: Code, Host, Share right from your phone" />
         </div>
 
-        <div>
+        <div class="reveal">
           <span class="section-tag">About the Developer</span>
           <h2 style="margin: 0 0 14px; font-size: clamp(1.6rem, 2.8vw, 2.15rem); letter-spacing: -0.025em; line-height: 1.2;">
             Focused on practical, local-first Android engineering
@@ -2001,17 +2834,17 @@
           </p>
 
           <div class="principle-list">
-            <div class="principle-item">
+            <div class="principle-item reveal">
               <h3>Local-First Data Ownership</h3>
-              <p>Your website files, MariaDB databases, FTP directories, locally captured SMTP test emails, and generated TLS private keys stay strictly on your Android device and local network.</p>
+              <p>Your website files, MariaDB databases, FTP directories, locally captured SMTP test emails, optional app-private Composer / CLI tools, and generated TLS private keys stay strictly on your Android device — while HTTP Inspector and Browser DevTools captures live only in local memory during your active session.</p>
             </div>
 
-            <div class="principle-item">
+            <div class="principle-item reveal">
               <h3>Modern Native Android Architecture</h3>
               <p>Crafted with Kotlin, Jetpack Compose Material 3, a native virtualized syntax-highlighted code editor, a built-in Chromium WebView browser, Ktor embedded servers, and carefully packaged native libraries compiled for modern Android versions.</p>
             </div>
 
-            <div class="principle-item">
+            <div class="principle-item reveal">
               <h3>Open-Source Transparency</h3>
               <p>All bundled open-source components - including PHP, MariaDB, phpMyAdmin, OpenSSL, and cloudflared - are clearly credited with accessible license notices inside the app.</p>
             </div>
@@ -2023,14 +2856,14 @@
     <!-- Support & Developer Verification Details -->
     <section id="support" class="section-divider">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="section-tag">Developer Information &amp; Support</span>
           <h2>Connect &amp; App Support</h2>
           <p>Official developer contact channels and verification details for applications published by Manuel Sintos.</p>
         </div>
 
         <div class="support-grid">
-          <div class="panel">
+          <div class="panel reveal">
             <h3>Get in Touch</h3>
             <p>
               For bug reports, technical questions, or feature requests regarding Bin Web Server, you can reach me via the developer contact details listed on the official Google Play Store app listing.
@@ -2045,7 +2878,7 @@
             </div>
           </div>
 
-          <div class="panel">
+          <div class="panel reveal">
             <h3>Developer Profile</h3>
             <ul class="kv-list">
               <li>
@@ -2076,6 +2909,7 @@
       <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
       <div class="footer-links">
         <a href="#download">Download App</a>
+        <a href="#updates">What's New</a>
         <a href="#apps">Bin Web Server</a>
         <a href="#editor">Code Editor</a>
         <a href="#screenshots">Screenshots</a>
@@ -2148,14 +2982,15 @@
       const editorLightboxImg = document.getElementById("editorLightboxImg");
       const editorLightboxClose = document.getElementById("editorLightboxClose");
 
+      let editorSwapTimer = null;
       function setEditorPreviewTheme(mode) {
         if (!editorImg) return;
         const isLight = mode === "light";
         const src = isLight ? "./screen-editor-light.png" : "./screen-editor.png";
-        editorImg.src = src;
-        editorImg.alt = isLight
+        const alt = isLight
           ? "Bin Web Server Native Code Editor in One Light theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar"
           : "Bin Web Server Native Code Editor in One Dark theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar";
+
         if (editorPhoneFrame) {
           editorPhoneFrame.style.background = isLight ? "#ffffff" : "#161618";
         }
@@ -2170,9 +3005,23 @@
           editorLightBtn.classList.toggle("active", isLight);
           editorLightBtn.setAttribute("aria-pressed", String(isLight));
         }
+
+        if (editorSwapTimer) clearTimeout(editorSwapTimer);
+        if (prefersReducedMotion) {
+          editorImg.src = src;
+          editorImg.alt = alt;
+        } else {
+          editorImg.classList.add("fading");
+          editorSwapTimer = setTimeout(function () {
+            editorImg.src = src;
+            editorImg.alt = alt;
+            editorImg.classList.remove("fading");
+          }, 140);
+        }
+
         if (editorLightboxImg) {
           editorLightboxImg.src = src;
-          editorLightboxImg.alt = editorImg.alt;
+          editorLightboxImg.alt = alt;
         }
       }
 
@@ -2227,6 +3076,10 @@
         }
       });
 
+      const prefersReducedMotion = Boolean(
+        window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      );
+
       // Copy Google Play link button feedback
       const copyPlayBtn = document.getElementById("copyPlayLinkBtn");
       const copyPlayText = document.getElementById("copyPlayLinkText");
@@ -2266,6 +3119,218 @@
             document.body.removeChild(ta);
           }
         });
+      }
+
+      // Interactive What's New release tabs with keyboard navigation
+      const releaseTabs = Array.from(document.querySelectorAll("[data-release-tab]"));
+      const releasePanels = Array.from(document.querySelectorAll(".updates-panel"));
+
+      function activateReleaseTab(tab, focusTab) {
+        const targetId = "panel-" + tab.getAttribute("data-release-tab");
+        releaseTabs.forEach(function (t) {
+          const isActive = t === tab;
+          t.classList.toggle("active", isActive);
+          t.setAttribute("aria-selected", String(isActive));
+          t.setAttribute("tabindex", isActive ? "0" : "-1");
+        });
+        releasePanels.forEach(function (p) {
+          const isMatch = p.id === targetId;
+          p.classList.toggle("active", isMatch);
+          if (isMatch) {
+            p.removeAttribute("hidden");
+          } else {
+            p.setAttribute("hidden", "");
+          }
+        });
+        if (focusTab) tab.focus();
+      }
+
+      releaseTabs.forEach(function (tab, idx) {
+        tab.addEventListener("click", function () {
+          activateReleaseTab(tab, false);
+        });
+        tab.addEventListener("keydown", function (e) {
+          let nextIdx = -1;
+          if (e.key === "ArrowRight") nextIdx = (idx + 1) % releaseTabs.length;
+          else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + releaseTabs.length) % releaseTabs.length;
+          else if (e.key === "Home") nextIdx = 0;
+          else if (e.key === "End") nextIdx = releaseTabs.length - 1;
+          if (nextIdx >= 0) {
+            e.preventDefault();
+            activateReleaseTab(releaseTabs[nextIdx], true);
+          }
+        });
+      });
+
+      // Scroll progress bar, sticky header state, and nav scroll spy
+      const scrollProgress = document.getElementById("scrollProgress");
+      const siteHeader = document.querySelector(".site-header");
+      const navSectionLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      const spySections = navSectionLinks
+        .map(function (link) {
+          const id = link.getAttribute("href").slice(1);
+          const el = document.getElementById(id);
+          return el ? { link: link, el: el } : null;
+        })
+        .filter(Boolean);
+
+      // Progressive-enhancement scroll reveal with sibling stagger + failsafe
+      const revealEls = Array.from(document.querySelectorAll(".reveal"));
+      const parentStaggerCount = new Map();
+      revealEls.forEach(function (el) {
+        const parent = el.parentElement;
+        if (!parent) return;
+        if (
+          parent.classList.contains("feature-grid") ||
+          parent.classList.contains("screens-grid") ||
+          parent.classList.contains("principle-list") ||
+          parent.classList.contains("support-grid")
+        ) {
+          const idx = parentStaggerCount.get(parent) || 0;
+          parentStaggerCount.set(parent, idx + 1);
+          const delay = Math.min(300, (idx % 3) * 85);
+          el.style.setProperty("--reveal-delay", delay + "ms");
+        }
+      });
+
+      function revealIfVisible() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        revealEls.forEach(function (el) {
+          if (el.classList.contains("is-visible")) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh + 48) {
+            el.classList.add("is-visible");
+          }
+        });
+      }
+
+      if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+        revealEls.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      } else {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+        );
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+        revealIfVisible();
+      }
+
+      let scrollTicking = false;
+      function onScrollFrame() {
+        const y = window.scrollY || document.documentElement.scrollTop || 0;
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (scrollProgress) {
+          scrollProgress.style.transform = "scaleX(" + Math.min(1, Math.max(0, y / max)) + ")";
+        }
+        if (siteHeader) {
+          siteHeader.classList.toggle("scrolled", y > 10);
+        }
+        if (spySections.length) {
+          let activeItem = null;
+          const probe = y + 140;
+          spySections.forEach(function (item) {
+            if (item.el.offsetTop <= probe) activeItem = item;
+          });
+          spySections.forEach(function (item) {
+            item.link.classList.toggle("active", item === activeItem);
+          });
+        }
+        if (!prefersReducedMotion) {
+          revealIfVisible();
+        }
+        scrollTicking = false;
+      }
+
+      window.addEventListener("scroll", function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(onScrollFrame);
+        }
+      }, { passive: true });
+      window.addEventListener("resize", function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(onScrollFrame);
+        }
+      }, { passive: true });
+      onScrollFrame();
+
+      // Cursor-following radial spotlight on cards (desktop hover pointers only)
+      if (!prefersReducedMotion && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
+        document.querySelectorAll(".spotlight-card").forEach(function (card) {
+          card.addEventListener("pointermove", function (e) {
+            const rect = card.getBoundingClientRect();
+            const x = ((e.clientX - rect.left) / rect.width) * 100;
+            const y = ((e.clientY - rect.top) / rect.height) * 100;
+            card.style.setProperty("--spot-x", x.toFixed(1) + "%");
+            card.style.setProperty("--spot-y", y.toFixed(1) + "%");
+          });
+        });
+      }
+
+      // Live animated console activity ticker
+      const tickerEl = document.getElementById("consoleTickerText");
+      const tickerLines = [
+        "POST /api/webhook  200 OK · 14ms  [Inspector Captured]",
+        "$ php -l app/index.php  ->  No syntax errors detected",
+        "DevTools > console.log(origin)  ->  https://app.binwebserver.local",
+        "SMTP :1025  <-  1 email captured · STARTTLS [0.4ms]",
+        "PHP 8.5 + WS · MariaDB · phpMyAdmin · Cloud Tunnel [ONLINE]"
+      ];
+
+      if (tickerEl && !prefersReducedMotion) {
+        let lineIdx = 0;
+        let charIdx = 0;
+        let deleting = false;
+        let tickerTimer = null;
+
+        function scheduleTicker(ms) {
+          tickerTimer = setTimeout(tickConsole, ms);
+        }
+
+        function tickConsole() {
+          if (document.hidden) {
+            scheduleTicker(600);
+            return;
+          }
+          const line = tickerLines[lineIdx];
+          if (!deleting) {
+            charIdx++;
+            tickerEl.textContent = line.slice(0, charIdx);
+            if (charIdx >= line.length) {
+              deleting = true;
+              scheduleTicker(2300);
+            } else {
+              scheduleTicker(28 + Math.floor(Math.random() * 18));
+            }
+          } else {
+            charIdx -= 2;
+            if (charIdx <= 0) {
+              charIdx = 0;
+              deleting = false;
+              lineIdx = (lineIdx + 1) % tickerLines.length;
+              tickerEl.textContent = "";
+              scheduleTicker(260);
+            } else {
+              tickerEl.textContent = line.slice(0, charIdx);
+              scheduleTicker(16);
+            }
+          }
+        }
+
+        tickerEl.textContent = "";
+        scheduleTicker(450);
       }
     })();
   </script>
