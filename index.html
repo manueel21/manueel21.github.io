@@ -3,68 +3,86 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manuel Sintos - Independent Android Developer</title>
-  <meta name="description" content="Official developer website of Manuel Sintos - creator of Bin Web Server v1.4.0, an all-in-one local PHP 8.5 (with version selector), HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB &amp; phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, Live Stack Dashboard, HTTPS, FTP, Native Code Editor, and Cloudflare Tunnel stack for Android." />
+  <title>Manuel Sintos - Android Developer Portfolio</title>
+  <meta name="description" content="Personal Android developer portfolio of Manuel Sintos (@manueel21). Showcasing native local-first Android applications built with Kotlin, Jetpack Compose, and embedded native engines: Bin Web Server and Chess Offline: WiFi &amp; Hotspot." />
   <meta name="author" content="Manuel Sintos" />
   <meta name="google-site-verification" content="pnh2DeSYHgGUdhDvuQw-9AvTXUB5lN-eJJ4u0qz38u4" />
-  <meta name="theme-color" content="#0e1116" />
+  <meta name="theme-color" content="#0b0f14" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Manuel Sintos - Independent Android Developer" />
-  <meta property="og:description" content="Creator of Bin Web Server v1.4.0 - run PHP 8.5 (with version selector), HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB &amp; phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, URL Rewrite Routing, Live Stack Dashboard, HTTPS, WebSockets, FTP, Native Code Editor, and Cloudflare Tunnel on Android with no root required." />
+  <meta property="og:title" content="Manuel Sintos - Android Developer Portfolio" />
+  <meta property="og:description" content="Independent Android developer building local-first applications with Kotlin, Jetpack Compose, and embedded native engines." />
   <meta property="og:url" content="https://manueel21.github.io/" />
-  <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=4" />
+  <meta property="og:image" content="https://manueel21.github.io/assets/bin-web-server-banner.jpg" />
 
-  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2316b978'/%3E%3Cstop offset='100%25' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,Segoe UI,Arial,sans-serif' font-weight='800' font-size='26' fill='%23ffffff' letter-spacing='-1'%3EMS%3C/text%3E%3C/svg%3E" />
 
   <style>
     :root {
-      --bg: #0e1116;
-      --bg-elevated: #12161c;
-      --card: #171c23;
-      --card-alt: #1f2630;
+      --bg: #0b0f14;
+      --bg-elevated: #11161d;
+      --card: #151b24;
+      --card-alt: #1b232e;
       --code-bg: #0a0d12;
-      --border: #2a313d;
-      --border-strong: #374151;
+      --border: #26303d;
+      --border-strong: #374558;
       --green: #26c26d;
       --green-btn: #16b978;
       --green-btn-hover: #13a268;
-      --green-soft: rgba(38, 194, 109, 0.14);
-      --green-border: rgba(38, 194, 109, 0.35);
+      --green-soft: rgba(38, 194, 109, 0.13);
+      --green-border: rgba(38, 194, 109, 0.34);
       --green-text: #4ade80;
       --teal: #2dd4bf;
+      --gold: #f2c96b;
+      --gold-soft: rgba(242, 201, 107, 0.12);
+      --gold-border: rgba(242, 201, 107, 0.36);
+      --gold-text: #f2c96b;
       --accent: #60a5fa;
-      --text: #eceff4;
-      --text-secondary: #c2cbd6;
-      --text-muted: #8c97a7;
-      --shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
-      --glow: radial-gradient(circle at 50% 0%, rgba(22, 185, 120, 0.16), transparent 62%);
-      --nav-bg: rgba(14, 17, 22, 0.82);
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --accent-border: rgba(96, 165, 250, 0.32);
+      --text: #edf1f7;
+      --text-secondary: #c1cbda;
+      --text-muted: #8b98ac;
+      --shadow: 0 22px 52px rgba(0, 0, 0, 0.44);
+      --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.28);
+      --glow:
+        radial-gradient(ellipse 80% 540px at 50% -100px, rgba(22, 185, 120, 0.16), transparent 64%),
+        radial-gradient(circle at 86% 22%, rgba(242, 201, 107, 0.06), transparent 36%);
+      --nav-bg: rgba(11, 15, 20, 0.84);
     }
 
     html[data-theme="light"] {
-      --bg: #f3f6fa;
+      --bg: #f4f7fb;
       --bg-elevated: #ffffff;
       --card: #ffffff;
       --card-alt: #eef2f7;
       --code-bg: #f6f8fb;
-      --border: #d8e0ea;
-      --border-strong: #bcc7d6;
+      --border: #d7e0eb;
+      --border-strong: #bac6d6;
       --green: #0b7d46;
       --green-btn: #0f8e58;
       --green-btn-hover: #0b7648;
-      --green-soft: #d9f7e6;
+      --green-soft: #dcf7e8;
       --green-border: #86dfae;
       --green-text: #0b6b3a;
       --teal: #0f766e;
+      --gold: #9a6700;
+      --gold-soft: #fef6df;
+      --gold-border: #e7cb83;
+      --gold-text: #8c5c00;
       --accent: #1d63d8;
+      --accent-soft: #e6f0ff;
+      --accent-border: #a5c4f7;
       --text: #0f172a;
       --text-secondary: #334155;
-      --text-muted: #5b677a;
-      --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
-      --glow: radial-gradient(circle at 50% 0%, rgba(15, 142, 88, 0.11), transparent 60%);
-      --nav-bg: rgba(243, 246, 250, 0.86);
+      --text-muted: #5a677c;
+      --shadow: 0 20px 44px rgba(15, 23, 42, 0.09);
+      --shadow-sm: 0 10px 24px rgba(15, 23, 42, 0.06);
+      --glow:
+        radial-gradient(ellipse 75% 460px at 50% -80px, rgba(15, 142, 88, 0.11), transparent 62%),
+        radial-gradient(circle at 86% 18%, rgba(176, 125, 27, 0.07), transparent 38%);
+      --nav-bg: rgba(244, 247, 251, 0.88);
     }
 
     *, *::before, *::after {
@@ -88,9 +106,39 @@
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    code, .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    code {
+      font-size: 0.84em;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
     main, .site-footer {
       position: relative;
       z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
     /* Scroll Progress Bar */
@@ -100,14 +148,14 @@
       left: 0;
       width: 100%;
       height: 3px;
-      z-index: 80;
+      z-index: 90;
       transform-origin: left center;
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent));
+      background: linear-gradient(90deg, var(--green), var(--teal), var(--gold));
       pointer-events: none;
     }
 
-    /* Ambient Drifting Background Orbs */
+    /* Ambient Orbs */
     .ambient-orbs {
       position: fixed;
       inset: 0;
@@ -119,8 +167,8 @@
     .orb {
       position: absolute;
       border-radius: 50%;
-      filter: blur(88px);
-      opacity: 0.16;
+      filter: blur(92px);
+      opacity: 0.14;
       will-change: transform;
     }
 
@@ -128,60 +176,49 @@
       width: 440px;
       height: 440px;
       top: -120px;
-      left: -100px;
+      left: -110px;
       background: var(--green);
-      animation: orbFloatA 18s ease-in-out infinite alternate;
+      animation: orbFloatA 19s ease-in-out infinite alternate;
     }
 
     .orb-2 {
       width: 390px;
       height: 390px;
-      top: 22%;
-      right: -130px;
+      top: 24%;
+      right: -140px;
       background: var(--teal);
-      opacity: 0.13;
+      opacity: 0.11;
       animation: orbFloatB 22s ease-in-out infinite alternate;
     }
 
     .orb-3 {
-      width: 360px;
-      height: 360px;
-      bottom: 6%;
-      left: 28%;
-      background: var(--accent);
-      opacity: 0.10;
-      animation: orbFloatA 20s ease-in-out infinite alternate-reverse;
+      width: 340px;
+      height: 340px;
+      bottom: 8%;
+      left: 24%;
+      background: var(--gold);
+      opacity: 0.07;
+      animation: orbFloatA 21s ease-in-out infinite alternate-reverse;
     }
 
     html[data-theme="light"] .orb {
-      opacity: 0.11;
-    }
-
-    html[data-theme="light"] .orb-3 {
-      opacity: 0.08;
+      opacity: 0.09;
     }
 
     @keyframes orbFloatA {
       0% { transform: translate3d(0, 0, 0) scale(1); }
-      50% { transform: translate3d(42px, 30px, 0) scale(1.08); }
-      100% { transform: translate3d(-24px, 56px, 0) scale(0.95); }
+      100% { transform: translate3d(38px, 46px, 0) scale(1.06); }
     }
 
     @keyframes orbFloatB {
       0% { transform: translate3d(0, 0, 0) scale(1); }
-      50% { transform: translate3d(-48px, 36px, 0) scale(1.06); }
-      100% { transform: translate3d(26px, -30px, 0) scale(0.94); }
+      100% { transform: translate3d(-44px, 34px, 0) scale(1.08); }
     }
 
-    @keyframes heroRise {
-      from {
-        opacity: 0;
-        transform: translate3d(0, 22px, 0);
-      }
-      to {
-        opacity: 1;
-        transform: translate3d(0, 0, 0);
-      }
+    @keyframes statusPulse {
+      0% { box-shadow: 0 0 0 0 rgba(38, 194, 109, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(38, 194, 109, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(38, 194, 109, 0); }
     }
 
     @keyframes gradientFlow {
@@ -190,47 +227,22 @@
       100% { background-position: 0% 50%; }
     }
 
-    @keyframes statusPulse {
-      0% {
-        box-shadow: 0 0 0 0 rgba(38, 194, 109, 0.52);
-      }
-      70% {
-        box-shadow: 0 0 0 8px rgba(38, 194, 109, 0);
-      }
-      100% {
-        box-shadow: 0 0 0 0 rgba(38, 194, 109, 0);
-      }
-    }
-
-    @keyframes barFlow {
-      0% { background-position: 0% 50%; }
-      100% { background-position: 200% 50%; }
-    }
-
     @keyframes caretBlink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
 
-    @keyframes panelFadeSlide {
-      from {
-        opacity: 0;
-        transform: translate3d(0, 12px, 0);
-      }
-      to {
-        opacity: 1;
-        transform: translate3d(0, 0, 0);
-      }
+    @keyframes cardFade {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
-    /* Progressive-Enhancement Scroll Reveal */
     html.js-anim .reveal {
       opacity: 0;
-      transform: translate3d(0, 24px, 0) scale(0.985);
+      transform: translate3d(0, 22px, 0) scale(0.988);
       transition:
-        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-      transition-delay: var(--reveal-delay, 0ms);
+        opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     html.js-anim .reveal.is-visible {
@@ -238,32 +250,11 @@
       transform: translate3d(0, 0, 0) scale(1);
     }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    code, .mono {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Navigation */
+    /* Header */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 60;
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       background: var(--nav-bg);
@@ -291,7 +282,7 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       font-weight: 700;
       font-size: 1rem;
       letter-spacing: -0.02em;
@@ -299,16 +290,17 @@
       flex-shrink: 0;
     }
 
-    .brand-icon {
+    .brand-mark {
       width: 34px;
       height: 34px;
-      border-radius: 9px;
-      border: 1px solid var(--border-strong);
-      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(22, 185, 120, 0.24);
     }
 
     .brand-handle {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 500;
       color: var(--text-muted);
       background: var(--card);
@@ -320,8 +312,8 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 18px;
-      font-size: 0.88rem;
+      gap: 22px;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--text-secondary);
     }
@@ -343,17 +335,14 @@
       border-radius: 999px;
       background: linear-gradient(90deg, var(--green), var(--teal));
       transform: scaleX(0);
-      transform-origin: center;
-      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.22s ease;
     }
 
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--green-text);
+    .nav-links a:hover {
+      color: var(--text);
     }
 
-    .nav-links a:hover::after,
-    .nav-links a.active::after {
+    .nav-links a:hover::after {
       transform: scaleX(1);
     }
 
@@ -361,992 +350,135 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-shrink: 0;
     }
 
     .icon-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
       width: 38px;
       height: 38px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--card);
-      color: var(--text-secondary);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       cursor: pointer;
-      transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
     }
 
     .icon-btn:hover {
-      border-color: var(--green-border);
+      border-color: var(--border-strong);
+      background: var(--card-alt);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      padding: 12px 24px 18px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--card-alt);
       color: var(--text);
     }
 
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 11px 20px;
-      border-radius: 12px;
-      font-weight: 600;
+      padding: 11px 19px;
+      border-radius: 10px;
       font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      white-space: nowrap;
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
     .btn:hover {
       transform: translateY(-1px);
     }
 
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      border-radius: 9px;
+    }
+
     .btn-primary {
-      position: relative;
-      overflow: hidden;
       background: var(--green-btn);
       color: #ffffff;
-      box-shadow: 0 8px 24px rgba(22, 185, 120, 0.25);
-    }
-
-    .btn-primary::after,
-    .play-store-btn::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.22) 48%, transparent 72%);
-      transform: translateX(-130%);
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-      pointer-events: none;
-    }
-
-    .btn-primary:hover::after,
-    .play-store-btn:hover::after {
-      transform: translateX(130%);
+      box-shadow: 0 8px 22px rgba(22, 185, 120, 0.24);
     }
 
     .btn-primary:hover {
       background: var(--green-btn-hover);
+      box-shadow: 0 12px 26px rgba(22, 185, 120, 0.32);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #d4a64a, #f2c96b);
+      color: #0b1b12;
+      box-shadow: 0 8px 22px rgba(212, 166, 74, 0.22);
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 12px 26px rgba(212, 166, 74, 0.3);
     }
 
     .btn-secondary {
       background: var(--card);
       color: var(--text);
-      border-color: var(--border);
+      border-color: var(--border-strong);
     }
 
     .btn-secondary:hover {
-      border-color: var(--green-border);
       background: var(--card-alt);
-    }
-
-    .btn-sm {
-      padding: 8px 14px;
-      font-size: 0.85rem;
-      border-radius: 10px;
-    }
-
-    .nav-play-btn {
-      white-space: nowrap;
-      box-shadow: 0 4px 14px rgba(22, 185, 120, 0.22);
-    }
-
-    /* Download Android App Design Card */
-    .download-section {
-      padding: 56px 0;
-    }
-
-    .download-card {
-      position: relative;
-      background:
-        radial-gradient(circle at 92% 12%, rgba(38, 194, 109, 0.16), transparent 46%),
-        radial-gradient(circle at 6% 96%, rgba(45, 212, 191, 0.11), transparent 44%),
-        var(--card);
-      border: 1px solid var(--green-border);
-      border-radius: 26px;
-      padding: 36px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    html[data-theme="light"] .download-card {
-      background:
-        radial-gradient(circle at 92% 12%, rgba(15, 142, 88, 0.11), transparent 48%),
-        radial-gradient(circle at 6% 96%, rgba(15, 118, 110, 0.07), transparent 44%),
-        var(--card);
-    }
-
-    .download-card::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--green), var(--teal), var(--accent), var(--green));
-      background-size: 200% 100%;
-      animation: barFlow 6s linear infinite;
-      opacity: 0.95;
-    }
-
-    .download-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
-      background-size: 24px 24px;
-      opacity: 0.16;
-      pointer-events: none;
-      mask-image: linear-gradient(135deg, transparent 15%, rgba(0, 0, 0, 0.9) 100%);
-      -webkit-mask-image: linear-gradient(135deg, transparent 15%, rgba(0, 0, 0, 0.9) 100%);
-    }
-
-    .download-card-grid {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1.24fr 0.76fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    .download-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--green-soft);
-      border: 1px solid var(--green-border);
-      color: var(--green-text);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .download-app-head {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 14px;
-    }
-
-    .download-app-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 16px;
-      border: 1px solid var(--green-border);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
-      flex-shrink: 0;
-    }
-
-    .download-app-head h2 {
-      margin: 0 0 3px;
-      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
-      line-height: 1.15;
-      letter-spacing: -0.025em;
-    }
-
-    .download-subtitle {
-      margin: 0;
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-
-    .download-desc {
-      margin: 0 0 20px;
-      font-size: 0.98rem;
-      color: var(--text-secondary);
-      max-width: 58ch;
-    }
-
-    .download-specs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-
-    .download-spec-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 10px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      font-size: 0.8rem;
-      font-weight: 600;
-    }
-
-    .download-spec-chip svg {
-      color: var(--green-text);
-      flex-shrink: 0;
-    }
-
-    .download-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .play-store-btn {
-      position: relative;
-      overflow: hidden;
-      display: inline-flex;
-      align-items: center;
-      gap: 13px;
-      padding: 11px 20px 11px 16px;
-      border-radius: 14px;
-      background: #0b0f14;
-      color: #ffffff;
-      border: 1px solid rgba(74, 222, 128, 0.45);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(22, 185, 120, 0.14);
-      cursor: pointer;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-    }
-
-    html[data-theme="light"] .play-store-btn {
-      background: #0f172a;
-      border-color: #0f172a;
-      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
-    }
-
-    .play-store-btn:hover {
-      transform: translateY(-2px);
-      border-color: var(--green);
-      background: #101822;
-      box-shadow: 0 16px 34px rgba(22, 185, 120, 0.28);
-    }
-
-    html[data-theme="light"] .play-store-btn:hover {
-      background: #1e293b;
-      border-color: var(--green-btn);
-      box-shadow: 0 16px 32px rgba(15, 142, 88, 0.22);
-    }
-
-    .play-store-btn-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
-      text-align: left;
-    }
-
-    .play-store-kicker {
-      font-size: 0.66rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.78);
-      margin-bottom: 2px;
-    }
-
-    .play-store-label {
-      font-size: 1.18rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-    }
-
-    .play-store-arrow {
-      margin-left: 4px;
-      color: #4ade80;
-      transition: transform 0.18s ease;
-    }
-
-    .play-store-btn:hover .play-store-arrow {
-      transform: translate(2px, -2px);
-    }
-
-    .copy-link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 13px 16px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
-    }
-
-    .copy-link-btn:hover {
-      transform: translateY(-1px);
       border-color: var(--green-border);
-      background: var(--card-alt);
     }
 
-    .copy-link-btn.copied {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
-    }
-
-    /* Right QR & Release Metadata Panel */
-    .download-qr-panel {
-      background: var(--code-bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 20px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 14px;
-    }
-
-    .download-qr-head {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.78rem;
-    }
-
-    .download-qr-verified {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
-      color: var(--green-text);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .download-pkg-tag {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .download-qr-link {
-      display: inline-flex;
-      padding: 10px;
-      border-radius: 16px;
-      background: #ffffff;
-      border: 1px solid rgba(15, 23, 42, 0.1);
-      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.24);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .download-qr-link:hover {
-      transform: scale(1.03);
-      box-shadow: 0 16px 32px rgba(22, 185, 120, 0.24);
-    }
-
-    .download-qr-svg {
-      width: 144px;
-      height: 144px;
-      display: block;
-      shape-rendering: crispEdges;
-    }
-
-    .download-qr-caption {
-      margin: 0;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      line-height: 1.4;
-      max-width: 26ch;
-    }
-
-    .download-stats {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .download-stat {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 6px;
-    }
-
-    .download-stat-label {
-      display: block;
-      font-size: 0.67rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-muted);
-    }
-
-    .download-stat-val {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-top: 2px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 76px 0 64px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 44px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      background: var(--green-soft);
-      border: 1px solid var(--green-border);
-      color: var(--green-text);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-      animation: heroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 0 4px rgba(38, 194, 109, 0.2);
-      animation: statusPulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-      flex-shrink: 0;
-    }
-
-    .hero h1 {
-      margin: 0 0 18px;
-      font-size: clamp(2.2rem, 4.4vw, 3.35rem);
-      line-height: 1.12;
-      letter-spacing: -0.035em;
-      font-weight: 800;
-      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
-    }
-
-    .hero h1 .accent {
-      background: linear-gradient(110deg, var(--green-text), var(--teal), var(--accent), var(--green-text));
-      background-size: 220% auto;
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      animation: gradientFlow 7s ease infinite;
-    }
-
-    .hero-lead {
-      margin: 0 0 28px;
-      font-size: 1.08rem;
-      color: var(--text-secondary);
-      max-width: 58ch;
-      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
-    }
-
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 30px;
-      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.27s both;
-    }
-
-    .skill-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
-    }
-
-    .pill {
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 5px 11px;
-      border-radius: 999px;
-      transition: border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
-    }
-
-    .pill:hover {
-      border-color: var(--green-border);
-      color: var(--green-text);
-      transform: translateY(-1px);
-    }
-
-    /* Terminal Console Card */
-    .console-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-      animation: heroRise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
-      transition: border-color 0.25s ease, transform 0.25s ease;
-    }
-
-    .console-card:hover {
-      border-color: var(--green-border);
-      transform: translateY(-2px);
-    }
-
-    .console-ticker {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 14px;
-      border-radius: 12px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--green-border);
-      font-size: 0.76rem;
-      color: var(--green-text);
-      min-height: 40px;
-      overflow: hidden;
-    }
-
-    .console-ticker-prompt {
-      font-weight: 700;
-      color: var(--teal);
-      flex-shrink: 0;
-    }
-
-    .console-ticker-text {
-      color: var(--text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .console-caret {
-      display: inline-block;
-      width: 7px;
-      height: 14px;
-      background: var(--green);
-      border-radius: 1px;
-      flex-shrink: 0;
-      animation: caretBlink 1s steps(1) infinite;
-    }
-
-    .console-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 13px 18px;
-      background: var(--card-alt);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .console-dots {
-      display: flex;
-      gap: 7px;
-    }
-
-    .console-dots span {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--border-strong);
-    }
-
-    .console-dots span:first-child { background: #f25c54; }
-    .console-dots span:nth-child(2) { background: #f2b94b; }
-    .console-dots span:nth-child(3) { background: #26c26d; }
-
-    .console-title {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .console-body {
-      padding: 20px;
-      background: var(--code-bg);
-      display: grid;
-      gap: 12px;
-    }
-
-    .profile-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--card);
-      border: 1px solid var(--border);
-    }
-
-    .profile-row-left {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .profile-row-label {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .profile-row-val {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .badge-online {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--green-text);
-      background: var(--green-soft);
-      border: 1px solid var(--green-border);
-      padding: 4px 10px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    /* Section chrome */
-    section {
-      padding: 68px 0;
-    }
-
-    section[id] {
-      scroll-margin-top: 76px;
-    }
-
-    .section-divider {
-      border-top: 1px solid var(--border);
-    }
-
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 36px;
-    }
-
-    .section-tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--green-text);
-      margin-bottom: 8px;
-    }
-
-    .section-head h2 {
-      margin: 0 0 12px;
-      font-size: clamp(1.65rem, 3vw, 2.25rem);
-      letter-spacing: -0.025em;
-      line-height: 1.2;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--text-secondary);
-      font-size: 1rem;
-    }
-
-    /* Featured App Card */
-    .app-showcase {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      margin-bottom: 28px;
-    }
-
-    .app-banner-wrap {
-      position: relative;
-      border-bottom: 1px solid var(--border);
-      background: #061014;
-    }
-
-    .app-banner-wrap img {
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-    }
-
-    .app-meta-bar {
-      padding: 26px 28px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .app-id-block {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .app-id-block img {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      border: 1px solid var(--border-strong);
-      flex-shrink: 0;
-    }
-
-    .app-id-block h3 {
-      margin: 0 0 4px;
-      font-size: 1.3rem;
-      letter-spacing: -0.02em;
-    }
-
-    .app-id-block p {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    .edition-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .edition-chip {
-      padding: 6px 12px;
-      border-radius: 10px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      background: var(--card-alt);
-      color: var(--text-secondary);
-    }
-
-    .edition-chip.pro {
-      background: var(--green-soft);
-      border-color: var(--green-border);
-      color: var(--green-text);
-    }
-
-    /* Interactive What's New Release Switcher */
-    .updates-card {
-      position: relative;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .updates-card::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--green), var(--teal), transparent);
-      opacity: 0.85;
-    }
-
-    .updates-tabs {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 5px;
-      border-radius: 14px;
-      background: var(--code-bg);
-      border: 1px solid var(--border);
-      margin-bottom: 24px;
-    }
-
-    .updates-tab {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
-      padding: 9px 15px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
-    }
-
-    .updates-tab:hover {
-      color: var(--text);
-      background: var(--card-alt);
-    }
-
-    .updates-tab.active {
-      background: var(--green-btn);
-      color: #ffffff;
-      border-color: rgba(74, 222, 128, 0.35);
-      box-shadow: 0 6px 18px rgba(22, 185, 120, 0.25);
-    }
-
-    .updates-tab .tab-pill {
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 2px 6px;
-      border-radius: 999px;
-      background: rgba(38, 194, 109, 0.18);
-      color: var(--green-text);
-    }
-
-    .updates-tab.active .tab-pill {
-      background: rgba(255, 255, 255, 0.22);
-      color: #ffffff;
-    }
-
-    .updates-panel {
-      display: none;
-    }
-
-    .updates-panel.active {
-      display: block;
-      animation: panelFadeSlide 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    .updates-panel-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .updates-panel-head h3 {
-      margin: 0;
-      font-size: 1.2rem;
-      letter-spacing: -0.02em;
-    }
-
-    .updates-version-meta {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--green-text);
-      background: var(--green-soft);
-      border: 1px solid var(--green-border);
-      padding: 4px 11px;
-      border-radius: 999px;
-    }
-
-    .updates-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    .update-item {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 20px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .update-item:hover {
-      border-color: var(--green-border);
-      transform: translateY(-2px);
-    }
-
-    .update-item-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-      flex-wrap: wrap;
-    }
-
-    .update-item h4 {
-      margin: 0;
-      font-size: 0.98rem;
-      color: var(--text);
-      letter-spacing: -0.01em;
-    }
-
-    .update-item p {
-      margin: 0;
-      font-size: 0.87rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    .tier-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--card-alt);
-      color: var(--text-secondary);
-      white-space: nowrap;
-    }
-
-    .tier-badge.pro {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
-    }
-
-    .tier-badge.free {
-      border-color: rgba(96, 165, 250, 0.38);
-      background: rgba(96, 165, 250, 0.14);
-      color: var(--accent);
-    }
-
-    /* Cursor-following radial spotlight */
+    /* Spotlight Hover Effect */
     .spotlight-card {
       position: relative;
+      overflow: hidden;
     }
 
     .spotlight-card::before {
       content: "";
       position: absolute;
       inset: 0;
-      border-radius: inherit;
-      background: radial-gradient(
-        340px circle at var(--spot-x, 50%) var(--spot-y, 50%),
-        rgba(38, 194, 109, 0.11),
-        transparent 62%
-      );
+      pointer-events: none;
       opacity: 0;
       transition: opacity 0.28s ease;
-      pointer-events: none;
-    }
-
-    html[data-theme="light"] .spotlight-card::before {
-      background: radial-gradient(
-        340px circle at var(--spot-x, 50%) var(--spot-y, 50%),
-        rgba(15, 142, 88, 0.08),
-        transparent 62%
-      );
+      background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), rgba(38, 194, 109, 0.1), transparent 62%);
+      z-index: 0;
     }
 
     .spotlight-card:hover::before {
@@ -1358,55 +490,578 @@
       z-index: 1;
     }
 
-    .feature-badge-new {
-      color: #60a5fa;
-      background: rgba(96, 165, 250, 0.14);
-      border-color: rgba(96, 165, 250, 0.36);
+    /* Hero */
+    .hero {
+      padding: 68px 0 48px;
     }
 
-    html[data-theme="light"] .feature-badge-new {
-      color: #1d4ed8;
-      background: #dbeafe;
-      border-color: #93c5fd;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 36px;
+      align-items: center;
     }
 
-    .feature-card-badges {
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin-bottom: 18px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      animation: statusPulse 2.4s ease-out infinite;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2.15rem, 4.4vw, 3.3rem);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+    }
+
+    .hero h1 .accent {
+      background: linear-gradient(120deg, var(--green-text), var(--teal), var(--green-text));
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradientFlow 7s ease infinite;
+    }
+
+    .hero-lead {
+      margin: 0 0 26px;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    /* Console Telemetry Card */
+    .console-card {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .console-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .console-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .console-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border-strong);
+    }
+
+    .console-dots span:nth-child(1) { background: #ef4444; }
+    .console-dots span:nth-child(2) { background: #f59e0b; }
+    .console-dots span:nth-child(3) { background: #22c55e; }
+
+    .console-title {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .console-body {
+      padding: 18px 20px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .profile-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-row:last-of-type {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .profile-row-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .profile-row-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .profile-row-val {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .badge-online {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      white-space: nowrap;
+    }
+
+    .console-ticker {
+      margin-top: 2px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      font-size: 0.77rem;
+      color: var(--green-text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      overflow: hidden;
+    }
+
+    .console-ticker-prompt {
+      color: var(--teal);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .console-ticker-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .console-caret {
+      width: 7px;
+      height: 14px;
+      background: var(--green-text);
+      border-radius: 1px;
+      flex-shrink: 0;
+      animation: caretBlink 1.1s steps(1) infinite;
+    }
+
+    /* Metrics Strip */
+    .metrics-strip {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .metric-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-align: center;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .metric-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .metric-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .metric-label {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Sections */
+    .section-divider {
+      border-top: 1px solid var(--border);
+      padding: 72px 0;
+    }
+
+    .section-head {
+      max-width: 700px;
+      margin-bottom: 34px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green-text);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+      line-height: 1.18;
+      letter-spacing: -0.028em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    /* Featured App Showcase Cards */
+    .apps-list {
+      display: grid;
+      gap: 28px;
+    }
+
+    .app-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+      animation: cardFade 0.35s ease;
+    }
+
+    .app-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .app-card.app-card-chess:hover {
+      border-color: var(--gold-border);
+    }
+
+    .app-card[hidden] {
+      display: none;
+    }
+
+    .app-media {
+      background: var(--bg-elevated);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      gap: 16px;
+    }
+
+    .app-banner-box {
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--code-bg);
+    }
+
+    .app-banner-box img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1024 / 500;
+      object-fit: cover;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .app-card:hover .app-banner-box img {
+      transform: scale(1.03);
+    }
+
+    .app-identity {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .app-id-meta {
+      min-width: 0;
+    }
+
+    .app-id-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+      line-height: 1.25;
+    }
+
+    .app-id-pkg {
+      margin-top: 4px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    .app-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .app-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .status-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      flex-wrap: wrap;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card-alt);
+      color: var(--text-secondary);
     }
 
-    /* Feature Grid */
-    .feature-grid {
+    .status-badge.green {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .status-badge.gold {
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+      color: var(--gold-text);
+    }
+
+    .status-badge.blue {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .app-body h3 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .app-desc {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .feature-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 16px;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .check-dot {
+      color: var(--green-text);
+      font-weight: 800;
+      flex-shrink: 0;
+      line-height: 1.5;
+    }
+
+    .app-card-chess .check-dot {
+      color: var(--gold-text);
+    }
+
+    .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    /* Overview Table */
+    .table-wrap {
+      margin-top: 34px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 15px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    th {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      font-weight: 700;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: var(--card-alt);
+    }
+
+    .table-link {
+      color: var(--green-text);
+      font-weight: 600;
+    }
+
+    .table-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Tech Stack & Principles Grids */
+    .cards-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 18px;
     }
 
-    .feature-card {
+    .info-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: 16px;
       padding: 22px;
-      overflow: hidden;
-      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .feature-card:hover {
-      border-color: var(--green-border);
-      transform: translateY(-3px);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+    .info-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
     }
 
-    html[data-theme="light"] .feature-card:hover {
-      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
-    }
-
-    .feature-icon {
+    .info-icon {
       width: 42px;
       height: 42px;
-      border-radius: 12px;
+      border-radius: 11px;
       background: var(--green-soft);
       border: 1px solid var(--green-border);
       color: var(--green-text);
@@ -1414,453 +1069,75 @@
       align-items: center;
       justify-content: center;
       margin-bottom: 14px;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
     }
 
-    .feature-card:hover .feature-icon {
-      transform: translateY(-2px) scale(1.06);
-      box-shadow: 0 6px 18px rgba(38, 194, 109, 0.22);
-    }
-
-    .feature-card h3 {
+    .info-card h3 {
       margin: 0 0 8px;
-      font-size: 1.04rem;
-      letter-spacing: -0.01em;
+      font-size: 1.05rem;
+      letter-spacing: -0.015em;
     }
 
-    .feature-card p {
+    .info-card p {
       margin: 0;
       font-size: 0.9rem;
       color: var(--text-secondary);
     }
 
-    .feature-card-featured {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 24px;
-      align-items: center;
-      border-color: var(--green-border);
-      background: linear-gradient(135deg, var(--card) 0%, var(--card-alt) 100%);
-    }
-
-    .feature-card-featured .feature-head-row {
+    .chip-group {
+      margin-top: 14px;
       display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
       flex-wrap: wrap;
-    }
-
-    .feature-card-featured .feature-icon {
-      margin-bottom: 0;
-    }
-
-    .feature-badge {
-      display: inline-flex;
-      align-items: center;
       gap: 6px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--green-text);
-      background: var(--green-soft);
-      border: 1px solid var(--green-border);
-      padding: 4px 10px;
+    }
+
+    .chip-sm {
+      font-size: 0.74rem;
+      font-weight: 500;
+      padding: 3px 9px;
       border-radius: 999px;
-    }
-
-    .browser-highlights {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .browser-highlights li {
       background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 11px 13px;
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      line-height: 1.45;
-    }
-
-    .browser-highlights strong {
-      display: block;
-      color: var(--text);
-      font-size: 0.85rem;
-      margin-bottom: 2px;
-    }
-
-    /* Native Code Editor Showcase */
-    .editor-showcase-grid {
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 38px;
-      align-items: center;
-    }
-
-    .editor-lead {
-      margin: 0 0 20px;
-      color: var(--text-secondary);
-      font-size: 1rem;
-    }
-
-    .lang-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-
-    .lang-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.79rem;
-      font-weight: 600;
-      color: var(--text);
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 5px 11px;
-      border-radius: 999px;
-    }
-
-    .lang-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .editor-preview-card {
-      background: var(--card);
-      border: 1px solid var(--green-border);
-      border-radius: 24px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-    }
-
-    .editor-preview-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
-
-    .editor-preview-meta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-
-    .editor-theme-switch {
-      display: inline-flex;
-      padding: 3px;
-      border-radius: 10px;
-      background: var(--card-alt);
-      border: 1px solid var(--border);
-      gap: 3px;
-    }
-
-    .editor-theme-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 0.76rem;
-      font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 7px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .editor-theme-btn:hover {
-      color: var(--text);
-    }
-
-    .editor-theme-btn.active {
-      background: var(--green-btn);
-      color: #ffffff;
-    }
-
-    .editor-phone-frame {
-      max-width: 370px;
-      margin: 0 auto;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      background: #161618;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
-      cursor: zoom-in;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .editor-phone-frame:hover {
-      transform: translateY(-2px);
-      border-color: var(--green-border);
-    }
-
-    .editor-phone-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: opacity 0.22s ease;
-    }
-
-    .editor-phone-frame img.fading {
-      opacity: 0.25;
-    }
-
-    .editor-preview-caption {
-      margin: 12px 2px 2px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      flex-wrap: wrap;
-    }
-
-    .editor-zoom-link {
-      color: var(--green-text);
-      font-weight: 600;
-      background: none;
-      border: none;
-      padding: 0;
-      font: inherit;
-      cursor: pointer;
-    }
-
-    .editor-zoom-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Lightbox Modal */
-    .lightbox-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background: rgba(8, 10, 14, 0.88);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity 0.24s ease, visibility 0.24s ease;
-    }
-
-    .lightbox-backdrop.open {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-    }
-
-    .lightbox-content {
-      position: relative;
-      max-width: min(520px, 92vw);
-      max-height: 90vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      transform: scale(0.94) translateY(10px);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .lightbox-backdrop.open .lightbox-content {
-      transform: scale(1) translateY(0);
-    }
-
-    .lightbox-content img {
-      max-height: 82vh;
-      width: auto;
-      border-radius: 16px;
-      border: 1px solid var(--border-strong);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-    }
-
-    .lightbox-close {
-      align-self: flex-end;
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border-strong);
-      border-radius: 10px;
-      padding: 6px 14px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .lightbox-close:hover {
-      border-color: var(--green-border);
-      color: var(--green-text);
-    }
-
-    /* Real App Screenshots Gallery */
-    .screens-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .screen-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 12px;
-      overflow: hidden;
-      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .screen-card:hover {
-      border-color: var(--green-border);
-      transform: translateY(-4px);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
-    }
-
-    html[data-theme="light"] .screen-card:hover {
-      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
-    }
-
-    .screen-frame {
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      background: #0e1116;
-      margin-bottom: 12px;
-    }
-
-    .screen-frame img {
-      width: 100%;
-      height: auto;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .screen-card:hover .screen-frame img {
-      transform: scale(1.03);
-    }
-
-    .screen-caption {
-      padding: 2px 4px 4px;
-    }
-
-    .screen-caption h3 {
-      margin: 0 0 3px;
-      font-size: 0.94rem;
-      letter-spacing: -0.01em;
-    }
-
-    .screen-caption p {
-      margin: 0;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    /* About & Architecture Split */
-    .split-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .poster-frame {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 12px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .poster-frame img {
-      border-radius: 14px;
-      width: 100%;
-      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .poster-frame:hover img {
-      transform: scale(1.025);
-    }
-
-    .principle-list {
-      display: grid;
-      gap: 14px;
-      margin-top: 22px;
-    }
-
-    .principle-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 20px;
-    }
-
-    .principle-item h3 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-      color: var(--text);
-    }
-
-    .principle-item p {
-      margin: 0;
-      font-size: 0.91rem;
       color: var(--text-secondary);
     }
 
-    /* Developer & Support Card */
-    .support-grid {
+    /* Contact Section */
+    .contact-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 20px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
     }
 
     .panel {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 18px;
       padding: 28px;
     }
 
     .panel h3 {
       margin: 0 0 10px;
-      font-size: 1.2rem;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
     }
 
     .panel p {
-      margin: 0 0 16px;
+      margin: 0 0 18px;
       color: var(--text-secondary);
       font-size: 0.95rem;
     }
 
     .kv-list {
-      display: grid;
-      gap: 12px;
+      list-style: none;
       margin: 0;
       padding: 0;
-      list-style: none;
+      display: grid;
+      gap: 12px;
     }
 
     .kv-list li {
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       gap: 12px;
       padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
@@ -1868,17 +1145,19 @@
     }
 
     .kv-list li:last-child {
-      padding-bottom: 0;
       border-bottom: none;
+      padding-bottom: 0;
     }
 
     .kv-key {
       color: var(--text-muted);
+      font-weight: 500;
+      flex-shrink: 0;
     }
 
     .kv-val {
-      font-weight: 600;
       color: var(--text);
+      font-weight: 600;
       text-align: right;
     }
 
@@ -1917,99 +1196,70 @@
     }
 
     /* Responsive */
-    @media (max-width: 1040px) {
-      .nav-links {
-        gap: 13px;
-        font-size: 0.83rem;
-      }
-    }
-
-    @media (max-width: 960px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero-grid,
-      .download-card-grid,
-      .split-grid,
-      .support-grid,
-      .feature-card-featured,
-      .editor-showcase-grid,
-      .updates-grid {
+    @media (max-width: 1024px) {
+      .hero-grid {
         grid-template-columns: 1fr;
       }
-
-      .download-card,
-      .updates-card {
-        padding: 26px;
+      .app-card {
+        grid-template-columns: 1fr;
       }
-
-      .feature-grid,
-      .screens-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .app-media {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
       }
-
-      .hero {
-        padding: 48px 0 44px;
+      .cards-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 768px) {
       .nav-links,
+      .nav-gh-btn,
       .brand-handle {
         display: none;
       }
-
-      .nav-play-btn {
-        padding: 7px 11px;
-        font-size: 0.8rem;
+      .mobile-menu-btn {
+        display: inline-flex;
       }
-
-      .download-qr-head {
-        flex-wrap: wrap;
-        justify-content: center;
+      .hero {
+        padding: 48px 0 36px;
       }
-
-      .download-card {
-        padding: 22px 18px;
-        border-radius: 22px;
+      .metrics-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-
-      .download-app-head {
-        align-items: flex-start;
-      }
-
-      .download-app-icon {
-        width: 54px;
-        height: 54px;
-        border-radius: 14px;
-      }
-
-      .play-store-btn,
-      .copy-link-btn {
-        width: 100%;
-        justify-content: center;
-      }
-
-      .feature-grid,
-      .screens-grid,
-      .browser-highlights {
+      .feature-list {
         grid-template-columns: 1fr;
       }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-divider {
+        padding: 56px 0;
+      }
+    }
 
-      .app-meta-bar {
+    @media (max-width: 520px) {
+      .cards-grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .app-body {
         padding: 20px;
       }
-
       .panel {
         padding: 22px;
+      }
+      .kv-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3px;
+      }
+      .kv-val {
+        text-align: left;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
       *, *::before, *::after {
         animation: none !important;
         transition: none !important;
@@ -2033,869 +1283,558 @@
       if (!reduce && "IntersectionObserver" in window) {
         document.documentElement.classList.add("js-anim");
       }
+      var saved = null;
+      try { saved = localStorage.getItem("ms-theme"); } catch (e) {}
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
     })();
   </script>
+
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="ambient-orbs" aria-hidden="true">
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
     <div class="orb orb-3"></div>
   </div>
+
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Manuel Sintos Home">
-        <img src="./app-icon.png" alt="Bin Web Server icon" class="brand-icon" />
+      <a href="#top" class="brand" aria-label="Manuel Sintos Portfolio Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="msBrandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#16b978" />
+              <stop offset="100%" stop-color="#0d9488" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#msBrandGrad)" />
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Inter, system-ui, Segoe UI, Arial, sans-serif" font-weight="800" font-size="26" fill="#ffffff" letter-spacing="-1">MS</text>
+        </svg>
         <span>Manuel Sintos</span>
+        <span class="brand-handle mono">@manueel21</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="#download">Download</a>
-        <a href="#updates">What's New</a>
         <a href="#apps">Apps</a>
-        <a href="#editor">Code Editor</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="./cloud-tunnel-guide/">Cloud Guide</a>
+        <a href="#stack">Tech Stack</a>
         <a href="#about">About</a>
-        <a href="#support">Support</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-play-btn" aria-label="Download Bin Web Server on Google Play">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.15c0-.517.224-.998.61-1.336zm1.584-.803l11.21 6.38-2.81 2.81L5.194 1.01zm12.46 7.092l2.987 1.7c1.08.615 1.08 2.18 0 2.794l-2.987 1.7-3.09-3.097 3.09-3.097zM13.594 13.8l2.81 2.81-11.21 6.38L13.594 13.8z"/>
+        <a href="https://github.com/manueel21" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm nav-gh-btn" aria-label="GitHub Profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.01c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
           </svg>
-          <span>Google Play</span>
+          <span>GitHub</span>
         </a>
+
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
           <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
         </button>
+
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="#apps">Apps</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/manueel21" target="_blank" rel="noopener noreferrer">GitHub (@manueel21)</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            Independent Android &amp; Server Tools Developer
-          </div>
-          <h1>
-            Hi, I'm <span class="accent">Manuel Sintos</span>.<br />
-            I build full-stack server tools for Android.
-          </h1>
-          <p class="hero-lead">
-            I design and engineer practical, self-contained developer software that runs directly on your device - bringing PHP 8.5, an HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, a PHP CLI Console with Composer, MariaDB, Virtual Hosts, Local SMTP Catch-All, URL Rewrite Routing, trusted local HTTPS, WebSockets, FTP, a native syntax-highlighted Code Editor, and Cloudflare Tunnel to Android without requiring root access.
-          </p>
-          <div class="hero-cta">
-            <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.15c0-.517.224-.998.61-1.336zm1.584-.803l11.21 6.38-2.81 2.81L5.194 1.01zm12.46 7.092l2.987 1.7c1.08.615 1.08 2.18 0 2.794l-2.987 1.7-3.09-3.097 3.09-3.097zM13.594 13.8l2.81 2.81-11.21 6.38L13.594 13.8z"/>
-              </svg>
-              Download on Google Play
-            </a>
-            <a href="#updates" class="btn btn-secondary">See What's New in v1.4.0</a>
-          </div>
-          <div class="skill-pills" aria-label="Core technologies">
-            <span class="pill">Android &amp; Kotlin</span>
-            <span class="pill">Jetpack Compose</span>
-            <span class="pill">PHP 8.5</span>
-            <span class="pill">HTTP Inspector &amp; API Tester</span>
-            <span class="pill">Browser DevTools</span>
-            <span class="pill">PHP CLI &amp; Composer</span>
-            <span class="pill">MariaDB &amp; phpMyAdmin</span>
-            <span class="pill">Virtual Hosts</span>
-            <span class="pill">Local SMTP</span>
-            <span class="pill">TLS 1.3 / mDNS</span>
-            <span class="pill">Native Code Editor</span>
-          </div>
-        </div>
-
-        <aside class="console-card" aria-label="Developer profile summary">
-          <div class="console-bar">
-            <div class="console-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="console-title mono">developer.profile - bin.web.server</span>
-          </div>
-          <div class="console-body">
-            <div class="profile-row">
-              <div class="profile-row-left">
-                <span class="profile-row-label">Developer</span>
-                <span class="profile-row-val">Manuel Sintos</span>
-              </div>
-              <span class="badge-online">Android Publisher</span>
-            </div>
-
-            <div class="profile-row">
-              <div class="profile-row-left">
-                <span class="profile-row-label">Flagship Project</span>
-                <span class="profile-row-val">Bin Web Server v1.4.0 (Free &amp; Pro)</span>
-              </div>
-              <span class="badge-online mono">API 26–36</span>
-            </div>
-
-            <div class="profile-row">
-              <div class="profile-row-left">
-                <span class="profile-row-label">Bundled Stack</span>
-                <span class="profile-row-val mono">PHP 8.5 · MariaDB · FTP · Cloud · SMTP</span>
-              </div>
-            </div>
-
-            <div class="profile-row">
-              <div class="profile-row-left">
-                <span class="profile-row-label">Dev &amp; Debug Suite</span>
-                <span class="profile-row-val mono">HTTP Inspector · API Tester · DevTools · PHP CLI</span>
-              </div>
-            </div>
-
-            <div class="profile-row">
-              <div class="profile-row-left">
-                <span class="profile-row-label">Design Focus</span>
-                <span class="profile-row-val">Local-first, No Root, Wi-Fi &amp; Hotspot Ready</span>
-              </div>
-            </div>
-
-            <div class="console-ticker mono" aria-live="off">
-              <span class="console-ticker-prompt" aria-hidden="true">&gt;</span>
-              <span class="console-ticker-text" id="consoleTickerText">POST /api/webhook  200 OK · 14ms  [Inspector Captured]</span>
-              <span class="console-caret" aria-hidden="true"></span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Download the Android App Design Card -->
-    <section id="download" class="section-divider download-section" aria-labelledby="download-card-heading">
       <div class="container">
-        <div class="download-card spotlight-card reveal">
-          <div class="download-card-grid">
-            <div>
-              <div class="download-eyebrow">
-                <span class="status-dot" aria-hidden="true"></span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M17.523 15.341a.97.97 0 0 1-.97-.97.97.97 0 0 1 .97-.97.97.97 0 0 1 .97.97.97.97 0 0 1-.97.97m-11.046 0a.97.97 0 0 1-.97-.97.97.97 0 0 1 .97-.97.97.97 0 0 1 .97.97.97.97 0 0 1-.97.97m11.39-5.825l1.94-3.36a.403.403 0 0 0-.148-.55.403.403 0 0 0-.55.148l-1.964 3.402A11.88 11.88 0 0 0 12 8.05c-1.886 0-3.658.404-5.145 1.106L4.89 5.754a.403.403 0 0 0-.55-.148.403.403 0 0 0-.148.55l1.94 3.36C2.852 11.298.665 14.636.33 18.6h23.34c-.335-3.964-2.522-7.302-5.803-9.084"/>
-                </svg>
-                Official Android App &middot; Google Play
-              </div>
-
-              <div class="download-app-head">
-                <img src="./app-icon.png" alt="Bin Web Server Android app icon" class="download-app-icon" />
-                <div>
-                  <h2 id="download-card-heading">Download the Android App</h2>
-                  <p class="download-subtitle">Bin Web Server &middot; Local Server Stack &amp; Code Editor</p>
-                </div>
-              </div>
-
-              <p class="download-desc">
-                Install <strong>Bin Web Server v1.4.0</strong> directly from Google Play to run PHP 8.5, HTTP &amp; Webhook Inspector + API Tester, In-App Browser DevTools &amp; Fullscreen mode, PHP CLI Console + Composer, MariaDB, phpMyAdmin, Virtual Hosts &amp; Subdomains, Local SMTP Catch-All, Front-Controller/URL Rewrite Routing, trusted local HTTPS, FTP/FTPS, and a Native Code Editor right on your Android device.
-              </p>
-
-              <div class="download-specs" aria-label="App highlights">
-                <span class="download-spec-chip mono" style="border-color: var(--green-border); background: var(--green-soft); color: var(--green-text);">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
-                  v1.4.0 Release
-                </span>
-                <span class="download-spec-chip">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  Android 8.0+ (API 26–36)
-                </span>
-                <span class="download-spec-chip">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  No Root Required
-                </span>
-                <span class="download-spec-chip">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  Free + One-Time Pro
-                </span>
-                <span class="download-spec-chip">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  Offline &amp; LAN Ready
-                </span>
-              </div>
-
-              <div class="download-actions">
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.localserver.phpws"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="play-store-btn"
-                  aria-label="Get Bin Web Server on Google Play"
-                >
-                  <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
-                    <path fill="#4285F4" d="M3.61 1.814A1.75 1.75 0 0 0 3 3.15v17.7c0 .518.224.999.61 1.336l.096.085L13.793 12 3.706 1.73l-.096.084z"/>
-                    <path fill="#34A853" d="M17.163 15.37L13.793 12l3.37-3.37.076.043 3.99 2.268c1.14.648 1.14 1.708 0 2.356l-3.99 2.268-.076.043z"/>
-                    <path fill="#FBBC04" d="M17.239 15.327L13.793 12 3.61 22.186c.377.4.998.45 1.703.05l11.926-6.909z"/>
-                    <path fill="#EA4335" d="M17.239 8.673L5.313 1.764c-.705-.4-1.326-.35-1.703.05L13.793 12l3.446-3.327z"/>
-                  </svg>
-                  <span class="play-store-btn-text">
-                    <span class="play-store-kicker">Get it on</span>
-                    <span class="play-store-label">Google Play</span>
-                  </span>
-                  <svg class="play-store-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </a>
-
-                <button
-                  id="copyPlayLinkBtn"
-                  type="button"
-                  class="copy-link-btn"
-                  data-url="https://play.google.com/store/apps/details?id=com.localserver.phpws"
-                >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                  </svg>
-                  <span id="copyPlayLinkText">Copy Play Link</span>
-                </button>
-              </div>
-            </div>
-
-            <div class="download-qr-panel">
-              <div class="download-qr-head">
-                <span class="download-qr-verified">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                    <polyline points="9 12 11 14 15 10"></polyline>
-                  </svg>
-                  Scan to Install
-                </span>
-                <span class="download-pkg-tag mono">com.localserver.phpws</span>
-              </div>
-
-              <a
-                href="https://play.google.com/store/apps/details?id=com.localserver.phpws"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="download-qr-link"
-                title="Open Bin Web Server on Google Play"
-                aria-label="QR code linking to Bin Web Server on Google Play"
-              >
-                <svg class="download-qr-svg" viewBox="-3 -3 43 43" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code for https://play.google.com/store/apps/details?id=com.localserver.phpws">
-                  <rect x="-3" y="-3" width="43" height="43" fill="#ffffff"/>
-                  <path fill="#0e1116" d="M0,0h7v1h-7zM8,0h4v1h-4zM13,0h3v1h-3zM18,0h2v1h-2zM24,0h1v1h-1zM27,0h2v1h-2zM30,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM14,1h2v1h-2zM17,1h2v1h-2zM20,1h2v1h-2zM30,1h1v1h-1zM36,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM15,2h7v1h-7zM26,2h1v1h-1zM28,2h1v1h-1zM30,2h1v1h-1zM32,2h3v1h-3zM36,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h2v1h-2zM14,3h1v1h-1zM19,3h2v1h-2zM23,3h6v1h-6zM30,3h1v1h-1zM32,3h3v1h-3zM36,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h1v1h-1zM16,4h1v1h-1zM18,4h1v1h-1zM21,4h3v1h-3zM25,4h4v1h-4zM30,4h1v1h-1zM32,4h3v1h-3zM36,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h5v1h-5zM15,5h1v1h-1zM18,5h5v1h-5zM28,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM30,6h7v1h-7zM8,7h2v1h-2zM12,7h7v1h-7zM22,7h1v1h-1zM24,7h1v1h-1zM0,8h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h4v1h-4zM15,8h1v1h-1zM18,8h2v1h-2zM22,8h2v1h-2zM27,8h7v1h-7zM36,8h1v1h-1zM1,9h2v1h-2zM4,9h2v1h-2zM8,9h2v1h-2zM11,9h4v1h-4zM16,9h2v1h-2zM19,9h2v1h-2zM23,9h1v1h-1zM25,9h4v1h-4zM32,9h2v1h-2zM35,9h1v1h-1zM0,10h1v1h-1zM2,10h1v1h-1zM6,10h2v1h-2zM10,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h2v1h-2zM23,10h5v1h-5zM29,10h1v1h-1zM33,10h2v1h-2zM0,11h1v1h-1zM2,11h1v1h-1zM5,11h1v1h-1zM7,11h2v1h-2zM11,11h1v1h-1zM17,11h2v1h-2zM21,11h2v1h-2zM24,11h1v1h-1zM26,11h2v1h-2zM29,11h1v1h-1zM31,11h5v1h-5zM0,12h2v1h-2zM3,12h2v1h-2zM6,12h1v1h-1zM10,12h2v1h-2zM15,12h3v1h-3zM19,12h1v1h-1zM21,12h2v1h-2zM24,12h1v1h-1zM29,12h2v1h-2zM33,12h4v1h-4zM0,13h1v1h-1zM2,13h2v1h-2zM5,13h1v1h-1zM7,13h3v1h-3zM12,13h7v1h-7zM23,13h6v1h-6zM32,13h2v1h-2zM0,14h2v1h-2zM3,14h2v1h-2zM6,14h1v1h-1zM8,14h1v1h-1zM10,14h3v1h-3zM15,14h2v1h-2zM18,14h1v1h-1zM21,14h4v1h-4zM26,14h2v1h-2zM30,14h5v1h-5zM3,15h2v1h-2zM8,15h1v1h-1zM11,15h1v1h-1zM15,15h1v1h-1zM21,15h1v1h-1zM23,15h2v1h-2zM26,15h1v1h-1zM30,15h3v1h-3zM34,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM9,16h3v1h-3zM13,16h1v1h-1zM15,16h2v1h-2zM19,16h2v1h-2zM23,16h1v1h-1zM29,16h3v1h-3zM33,16h2v1h-2zM0,17h1v1h-1zM3,17h2v1h-2zM7,17h8v1h-8zM18,17h2v1h-2zM21,17h3v1h-3zM27,17h2v1h-2zM32,17h4v1h-4zM0,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM13,18h3v1h-3zM17,18h3v1h-3zM23,18h1v1h-1zM26,18h2v1h-2zM30,18h1v1h-1zM32,18h1v1h-1zM34,18h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM9,19h1v1h-1zM11,19h2v1h-2zM14,19h4v1h-4zM19,19h3v1h-3zM23,19h1v1h-1zM28,19h2v1h-2zM31,19h2v1h-2zM34,19h2v1h-2zM1,20h3v1h-3zM6,20h1v1h-1zM9,20h5v1h-5zM17,20h1v1h-1zM21,20h2v1h-2zM24,20h1v1h-1zM29,20h3v1h-3zM34,20h1v1h-1zM0,21h1v1h-1zM3,21h1v1h-1zM7,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM14,21h3v1h-3zM18,21h1v1h-1zM21,21h3v1h-3zM25,21h4v1h-4zM31,21h2v1h-2zM0,22h1v1h-1zM2,22h5v1h-5zM10,22h1v1h-1zM14,22h2v1h-2zM17,22h1v1h-1zM20,22h1v1h-1zM23,22h3v1h-3zM27,22h3v1h-3zM31,22h4v1h-4zM0,23h2v1h-2zM3,23h1v1h-1zM5,23h1v1h-1zM7,23h2v1h-2zM10,23h1v1h-1zM12,23h7v1h-7zM22,23h1v1h-1zM24,23h1v1h-1zM30,23h3v1h-3zM34,23h1v1h-1zM36,23h1v1h-1zM1,24h3v1h-3zM5,24h4v1h-4zM11,24h1v1h-1zM14,24h2v1h-2zM18,24h2v1h-2zM22,24h2v1h-2zM26,24h6v1h-6zM33,24h3v1h-3zM0,25h2v1h-2zM7,25h1v1h-1zM10,25h1v1h-1zM12,25h3v1h-3zM16,25h1v1h-1zM19,25h2v1h-2zM23,25h1v1h-1zM25,25h4v1h-4zM31,25h2v1h-2zM3,26h2v1h-2zM6,26h3v1h-3zM10,26h5v1h-5zM16,26h3v1h-3zM20,26h1v1h-1zM22,26h2v1h-2zM26,26h4v1h-4zM31,26h1v1h-1zM3,27h1v1h-1zM7,27h1v1h-1zM10,27h1v1h-1zM12,27h2v1h-2zM17,27h2v1h-2zM21,27h3v1h-3zM26,27h2v1h-2zM31,27h2v1h-2zM34,27h1v1h-1zM36,27h1v1h-1zM0,28h3v1h-3zM4,28h5v1h-5zM10,28h2v1h-2zM13,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM19,28h6v1h-6zM26,28h7v1h-7zM34,28h1v1h-1zM36,28h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM13,29h5v1h-5zM23,29h1v1h-1zM26,29h1v1h-1zM28,29h1v1h-1zM32,29h1v1h-1zM35,29h1v1h-1zM0,30h7v1h-7zM8,30h1v1h-1zM12,30h1v1h-1zM15,30h1v1h-1zM18,30h1v1h-1zM20,30h7v1h-7zM28,30h1v1h-1zM30,30h1v1h-1zM32,30h1v1h-1zM35,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM9,31h2v1h-2zM12,31h1v1h-1zM15,31h2v1h-2zM19,31h3v1h-3zM27,31h2v1h-2zM32,31h3v1h-3zM36,31h1v1h-1zM0,32h1v1h-1zM2,32h3v1h-3zM6,32h1v1h-1zM8,32h1v1h-1zM10,32h3v1h-3zM16,32h1v1h-1zM20,32h1v1h-1zM24,32h1v1h-1zM28,32h7v1h-7zM36,32h1v1h-1zM0,33h1v1h-1zM2,33h3v1h-3zM6,33h1v1h-1zM10,33h2v1h-2zM14,33h1v1h-1zM18,33h2v1h-2zM22,33h2v1h-2zM27,33h1v1h-1zM29,33h3v1h-3zM33,33h2v1h-2zM36,33h1v1h-1zM0,34h1v1h-1zM2,34h3v1h-3zM6,34h1v1h-1zM9,34h1v1h-1zM13,34h3v1h-3zM17,34h3v1h-3zM21,34h1v1h-1zM23,34h1v1h-1zM25,34h3v1h-3zM30,34h1v1h-1zM0,35h1v1h-1zM6,35h1v1h-1zM9,35h1v1h-1zM12,35h1v1h-1zM15,35h3v1h-3zM19,35h3v1h-3zM23,35h1v1h-1zM27,35h1v1h-1zM29,35h1v1h-1zM32,35h1v1h-1zM34,35h2v1h-2zM0,36h7v1h-7zM8,36h1v1h-1zM10,36h2v1h-2zM13,36h2v1h-2zM17,36h1v1h-1zM20,36h2v1h-2zM24,36h1v1h-1zM27,36h1v1h-1zM29,36h3v1h-3zM34,36h3v1h-3z"/>
-                </svg>
-              </a>
-
-              <p class="download-qr-caption">
-                Point your Android camera at the QR code to open Google Play directly.
-              </p>
-
-              <div class="download-stats" aria-label="Release summary">
-                <div class="download-stat">
-                  <span class="download-stat-label">Min OS</span>
-                  <span class="download-stat-val">Android 8+</span>
-                </div>
-                <div class="download-stat">
-                  <span class="download-stat-label">Access</span>
-                  <span class="download-stat-val">No Root</span>
-                </div>
-                <div class="download-stat">
-                  <span class="download-stat-label">Edition</span>
-                  <span class="download-stat-val">Free &amp; Pro</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive What's New Release Highlights -->
-    <section id="updates" class="section-divider" aria-labelledby="updates-heading">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Release Highlights</span>
-          <h2 id="updates-heading">What's New in Bin Web Server</h2>
-          <p>
-            Track the latest features and engineering improvements shipped from <code>v1.2.0</code> through <code>v1.4.0</code> — from live HTTP debugging and on-device Browser DevTools to PHP CLI tooling and phpMyAdmin auto-mounting.
-          </p>
-        </div>
-
-        <div class="updates-card spotlight-card reveal">
-          <div class="updates-tabs" role="tablist" aria-label="Release versions">
-            <button id="tab-v140" class="updates-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-v140" data-release-tab="v140">
-              <span class="mono">v1.4.0</span>
-              <span class="tab-pill">Latest</span>
-            </button>
-            <button id="tab-v130" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v130" data-release-tab="v130" tabindex="-1">
-              <span class="mono">v1.3.0</span>
-            </button>
-            <button id="tab-v121" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v121" data-release-tab="v121" tabindex="-1">
-              <span class="mono">v1.2.1</span>
-            </button>
-            <button id="tab-v120" class="updates-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-v120" data-release-tab="v120" tabindex="-1">
-              <span class="mono">v1.2.0</span>
-            </button>
-          </div>
-
-          <div id="panel-v140" class="updates-panel active" role="tabpanel" aria-labelledby="tab-v140">
-            <div class="updates-panel-head">
-              <h3>HTTP &amp; Webhook Inspector, API Tester, DevTools &amp; Fullscreen</h3>
-              <span class="updates-version-meta mono">v1.4.0 &middot; versionCode 11</span>
-            </div>
-            <div class="updates-grid">
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>HTTP &amp; Webhook Inspector + API Tester</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>Live incoming HTTP/HTTPS &amp; webhook capture (200-exchange bounded ring buffer, 256 KB body tee) with origin tags (<code>Cloud Tunnel</code>, <code>Virtual Host</code>, <code>LAN</code>, <code>Localhost</code>, <code>API Tester</code>, <code>Replay</code>), filter chips (<code>All</code>, <code>Incoming</code>, <code>Outgoing</code>, <code>POST</code>, <code>Webhooks</code>, <code>4xx/5xx</code>), Pretty/Raw JSON, 1-tap <strong>Replay</strong>, <strong>Edit &amp; Resend</strong>, <strong>Copy cURL</strong>, and a Postman-style Outgoing API Tester (<code>GET</code>/<code>POST</code>/<code>PUT</code>/<code>PATCH</code>/<code>DELETE</code>/<code>HEAD</code>/<code>OPTIONS</code>) trusting your Local Root CA on local HTTPS.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>In-App Browser DevTools</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>Built-in DevTools overlay directly inside the In-App Web Browser featuring a <strong>Console</strong> tab (JS log capture + interactive REPL), live <strong>Network/XHR</strong> inspector, and <strong>Storage</strong> viewer (Cookies, <code>localStorage</code>, and <code>sessionStorage</code>) with strict Free-mode gating and clean lifecycle detach.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>In-App Browser Fullscreen Mode</h4>
-                  <span class="tier-badge free">Free</span>
-                </div>
-                <p>Immersive <code>Fullscreen</code> / <code>Exit fullscreen</code> toggle inside the browser overflow dropdown menu using Android immersive system bars and a floating exit pill for distraction-free site testing.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Dynamic PRO Upgrade &amp; Quality</h4>
-                  <span class="tier-badge">Stability</span>
-                </div>
-                <p>In-place Free &rarr; PRO activation (with automatic DevTools bridge reload), refreshed PRO upgrade modal, restore feedback toasts, thread-safe snapshot updates, and 128/128 passing automated unit &amp; integration tests.</p>
-              </div>
-            </div>
-          </div>
-
-          <div id="panel-v130" class="updates-panel" role="tabpanel" aria-labelledby="tab-v130" hidden>
-            <div class="updates-panel-head">
-              <h3>PHP CLI Console, Composer &amp; PHP Version Selector</h3>
-              <span class="updates-version-meta mono">v1.3.0 &middot; versionCode 10</span>
-            </div>
-            <div class="updates-grid">
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>PHP CLI Console &amp; Composer</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>Run <code>php</code>, <code>php -l</code> single-file &amp; recursive syntax linting (tap error chips to open directly in the Native Code Editor), one-tap atomic HTTPS download of official <code>composer.phar</code>, Laravel <code>artisan</code>, and custom command presets directly on-device with Android CA bundle wiring.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>ANSI Streaming Terminal &amp; Shortcuts</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>Colorized ANSI streaming output with bounded buffers, non-blocking Stop/Cancel (including instant download abort), persistent 50-item command history, aligned CLI status pills, and quick-launch buttons in both the Web Server hero card and Files tab header.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>PHP Version Selector Dropdown</h4>
-                  <span class="tier-badge free">Free &amp; PRO</span>
-                </div>
-                <p>Compact <code>PHP 8.5 &#9662;</code> selector pill on the Web Server card (<code>PHP 8.6</code> coming soon) synced automatically across Web Server, Cloud, Dashboard, Settings, logs, and PHP CLI Console with multi-version binary detection.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Cleaner Headings &amp; Tile Polish</h4>
-                  <span class="tier-badge">UI Polish</span>
-                </div>
-                <p>Removed hardcoded patch versions from card headings for <code>PHP + WebSocket Server</code> and renamed the status tile to <code>PHP WS</code> so labels always match the active runtime.</p>
-              </div>
-            </div>
-          </div>
-
-          <div id="panel-v121" class="updates-panel" role="tabpanel" aria-labelledby="tab-v121" hidden>
-            <div class="updates-panel-head">
-              <h3>phpMyAdmin Auto-Mount, Redirects &amp; Security Hardening</h3>
-              <span class="updates-version-meta mono">v1.2.1 &middot; versionCode 8</span>
-            </div>
-            <div class="updates-grid">
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>phpMyAdmin Auto-Mount &amp; PRO Promotion</h4>
-                  <span class="tier-badge">Bug Fix</span>
-                </div>
-                <p>Fixed <code>/phpmyadmin/</code> 404 errors after starting MySQL or unlocking PRO by automatically preparing and mounting phpMyAdmin on the running Web Server and cleanly promoting Free &rarr; PRO workers without dropping Cloud Tunnel.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Case-Insensitive /phpmyadmin Redirects</h4>
-                  <span class="tier-badge">Routing</span>
-                </div>
-                <p>Canonical redirects for bare <code>/phpmyadmin</code> and mixed-case variants like <code>/phpMyAdmin</code> or <code>/PHPMYADMIN/</code> while preserving subpath casing and query strings.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Accurate Live Status &amp; Restart Banner</h4>
-                  <span class="tier-badge">UX</span>
-                </div>
-                <p>Dashboard tiles and ongoing notifications display only live <code>phpMyAdminActive</code> and HTTPS URLs, paired with an actionable quick-restart banner whenever phpMyAdmin needs mounting.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>HTTPS Config &amp; Security Hardening</h4>
-                  <span class="tier-badge">Security</span>
-                </div>
-                <p>Dynamic HTTPS scheme detection in phpMyAdmin config, synchronized file writes, path-traversal and header-injection guards, prefix-bypass fixes, and Web/Storage port collision protection.</p>
-              </div>
-            </div>
-          </div>
-
-          <div id="panel-v120" class="updates-panel" role="tabpanel" aria-labelledby="tab-v120" hidden>
-            <div class="updates-panel-head">
-              <h3>Virtual Hosts, Local SMTP Catch-All &amp; 5-Engine Dashboard</h3>
-              <span class="updates-version-meta mono">v1.2.0 &middot; versionCode 7</span>
-            </div>
-            <div class="updates-grid">
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Virtual Hosts &amp; Subdomains</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>Multi-site local hosting for exact hostnames (<code>blog.binwebserver.local</code>, <code>app.binwebserver.local</code>) and single-label wildcards (<code>*.binwebserver.local</code>) with wildcard TLS SANs, <code>.local</code> mDNS, per-host URL rewrite overrides, and offline loopback preview.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Local SMTP Catch-All (:1025)</h4>
-                  <span class="tier-badge pro">PRO</span>
-                </div>
-                <p>On-device RFC 5321/ESMTP test mail server with automatic PHP <code>mail()</code> relay, <code>STARTTLS</code> &amp; <code>AUTH</code>, searchable inbox, sandboxed HTML/Text/Headers/Raw preview, and <code>.eml</code>/attachment export.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>Responsive Browser Viewports &amp; Rotate</h4>
-                  <span class="tier-badge free">Free</span>
-                </div>
-                <p>Added <code>Mobile</code>, <code>Tablet 768 &times; 1024</code>, and <code>Desktop 1920 &times; 1080</code> viewport presets with <code>Exact</code>/<code>Fill</code> height scaling and quick orientation rotation.</p>
-              </div>
-              <div class="update-item">
-                <div class="update-item-top">
-                  <h4>5-Engine Dashboard &amp; SMTP Logs</h4>
-                  <span class="tier-badge">Telemetry</span>
-                </div>
-                <p>Upgraded Dashboard telemetry across PHP, MariaDB, FTP, Cloud Tunnel, and SMTP with wildcard SAN indicators, dedicated <code>SMTP</code> log filter chip, and a pinned PRO upgrade dialog.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured App Section -->
-    <section id="apps" class="section-divider">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-tag">Featured Android Application</span>
-          <h2>Bin Web Server</h2>
-          <p>
-            Turn any Android phone or tablet into a reliable local development and file-sharing server. Built for web developers, students, and self-hosters who need real server infrastructure on the go.
-          </p>
-        </div>
-
-        <div class="app-showcase reveal">
-          <div class="app-banner-wrap">
-            <img src="./bin-web-server-banner.jpg?v=4" alt="Bin Web Server promotional showcase showing the real Android app UI and Native Code Editor with PHP 8.5, MariaDB, Trusted Local HTTPS, FTP/FTPS, Web File Explorer, Cloudflare Tunnel, Native Code Editor, and Built-in In-App Web Browser" />
-          </div>
-          <div class="app-meta-bar">
-            <div class="app-id-block">
-              <img src="./app-icon.png" alt="Bin Web Server App Icon" />
-              <div>
-                <h3>Bin Web Server - Android Server Stack</h3>
-                <p>Android 8.0+ (arm64-v8a &amp; x86_64) &bull; No Root Required &bull; Inspector &amp; DevTools &bull; PHP CLI &bull; Native Code Editor</p>
-              </div>
-            </div>
-            <div class="edition-chips" aria-label="Available editions">
-              <span class="edition-chip">Bin Web Server Free</span>
-              <span class="edition-chip pro">Bin Web Server Pro</span>
-              <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-                Get on Google Play &nearr;
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Capabilities Grid (12 cards = 4x3 desktop, 6x2 tablet, 12x1 mobile + full-width featured card) -->
-        <div id="features" class="feature-grid">
-          <article class="feature-card spotlight-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-            </div>
-            <h3>PHP 8.5, Version Selector &amp; WebSockets</h3>
-            <p>Compact <code>PHP 8.5 &#9662;</code> selector pill (<code>PHP 8.6</code> coming soon), multi-worker PHP engine with <code>php.ini</code> presets, <code>PHP WS</code> (<code>/ws</code> &amp; <code>/php-ws</code>), and Front-Controller / <code>.htaccess</code> auto URL rewrite routing with 403 dotfile protection.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg>
-              </div>
-              <div class="feature-card-badges">
-                <span class="feature-badge feature-badge-new">NEW</span>
-                <span class="feature-badge">PRO</span>
-              </div>
-            </div>
-            <h3>HTTP &amp; Webhook Inspector + API Tester</h3>
-            <p>Live incoming capture (200 exchanges, 256 KB body tee), origin tags, search &amp; filters, Pretty/Raw JSON, 1-tap <strong>Replay</strong>, <strong>Edit &amp; Resend</strong>, <strong>Copy cURL</strong>, and a Postman-style Outgoing API Tester trusting your Local Root CA.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-              </div>
-              <div class="feature-card-badges">
-                <span class="feature-badge feature-badge-new mono">v1.3</span>
-                <span class="feature-badge">PRO</span>
-              </div>
-            </div>
-            <h3>PHP CLI Console &amp; Composer</h3>
-            <p>On-device <code>php</code>, <code>php -l</code> syntax linter with tap-to-jump into the Native Code Editor, 1-tap official <code>composer.phar</code> install, Laravel Artisan, custom presets, ANSI output, and 50-item command history.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-              </div>
-              <div class="feature-card-badges">
-                <span class="feature-badge feature-badge-new">NEW</span>
-                <span class="feature-badge">PRO</span>
-              </div>
-            </div>
-            <h3>In-App Browser DevTools</h3>
-            <p>Built-in Console (JS log capture + interactive REPL), live Network/XHR inspector, and Cookies / <code>localStorage</code> / <code>sessionStorage</code> viewer directly inside the built-in browser.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>MariaDB &amp; phpMyAdmin</h3>
-            <p>Built-in MariaDB SQL database with phpMyAdmin auto-mounted on MySQL start or PRO unlock, case-insensitive <code>/phpmyadmin</code> redirects, and dynamic HTTPS config.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>Virtual Hosts &amp; Subdomains</h3>
-            <p>Multi-site local hosting (<code>blog.binwebserver.local</code>, <code>*.binwebserver.local</code>) with custom document roots, per-host URL rewrite &amp; directory listing rules, automatic wildcard TLS SANs, <code>.local</code> mDNS, and offline loopback preview.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>Local SMTP Catch-All Server</h3>
-            <p>RFC 5321/ESMTP on port <code>1025</code> with automatic PHP <code>mail()</code> relay, <code>STARTTLS</code> &amp; <code>AUTH</code>, searchable inbox, sandboxed HTML/Text/Headers/Raw preview, and <code>.eml</code>/attachment export.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>Trusted Local HTTPS &amp; mDNS</h3>
-            <p>On-device Local Root CA with automatic IP, DNS, and wildcard SAN certificates (<code>*.binwebserver.local</code>) for TLS 1.3/1.2 - paired with multi-host <code>.local</code> mDNS for clean HTTPS across devices.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>FTP / FTPS &amp; Web Explorer</h3>
-            <p>Manage device storage over FTP/FTPS or a real-time browser Web File Explorer featuring code editing, document viewing, and WebSocket live sync.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
-              <div class="feature-icon" style="margin-bottom: 0;" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
-              </div>
-              <span class="feature-badge">PRO</span>
-            </div>
-            <h3>Cloudflare Quick &amp; Custom Tunnel</h3>
-            <p>Launch an instant <code>cloudflared</code> Quick Tunnel or connect your own $0/month Cloudflare Custom Tunnel token for permanent HTTPS links with zero rate limits. <a href="./cloud-tunnel-guide/" style="color: var(--green-text); font-weight: 600;">Read 5-min setup guide &rarr;</a></p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-            </div>
-            <h3>Live Stack Dashboard &amp; Telemetry</h3>
-            <p>Real-time 5-engine dashboard (<code>PHP</code>, <code>MariaDB</code>, <code>FTP</code>, <code>Cloud</code>, <code>SMTP</code>), live phpMyAdmin &amp; HTTPS readiness indicators, HTTP/WS counters, network/mDNS/TLS/storage health, and filtered console logs.</p>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-            </div>
-            <h3>Instant LAN &amp; QR Sharing</h3>
-            <p>Wi-Fi and Mobile Hotspot binding with one-tap copy, built-in QR code generation, and persistent foreground-service lifecycle management for dependable sessions.</p>
-          </article>
-
-          <article class="feature-card feature-card-featured spotlight-card reveal">
-            <div>
-              <div class="feature-head-row">
-                <div class="feature-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                </div>
-                <span class="feature-badge">In-App Browser</span>
-                <span class="feature-badge feature-badge-new">DevTools + Fullscreen</span>
-              </div>
-              <h3>Built-in In-App Web Browser</h3>
-              <p>Preview, inspect, and test your local PHP sites, Virtual Host domains, phpMyAdmin, Web File Explorer, and Cloudflare Tunnel URLs directly inside Bin Web Server. Running in the same foreground process keeps <code>127.0.0.1</code>, <code>localhost</code>, and Virtual Host offline loopback previews responsive - even with Wi-Fi, Mobile Data, and Hotspot turned off.</p>
-            </div>
-
-            <ul class="browser-highlights" aria-label="Built-in Web Browser capabilities">
-              <li>
-                <strong>Free Fullscreen Mode &amp; Responsive Viewports</strong>
-                Immersive <code>Fullscreen</code> toggle in the browser dropdown (Free), plus <code>Mobile</code>, <code>Tablet 768 &times; 1024</code>, and <code>Desktop 1920 &times; 1080</code> presets with <code>Exact</code>/<code>Fill</code> height and screen rotation.
-              </li>
-              <li>
-                <strong>PRO Browser DevTools Overlay</strong>
-                Inspect JS Console logs with an interactive REPL, trace live Network/XHR calls, and inspect Cookies, <code>localStorage</code>, and <code>sessionStorage</code> directly on-device.
-              </li>
-              <li>
-                <strong>Offline &amp; Virtual Host Loopback</strong>
-                Runs in the same foreground process with automatic Virtual Host offline loopback preview so local sites work with all radios off.
-              </li>
-              <li>
-                <strong>Verified Local HTTPS, Cert Info &amp; Controls</strong>
-                Clickable padlock X.509 certificate inspector (including wildcard SANs), uploads, native JS dialogs, local-TLS downloads, and <code>trycloudflare.com</code> DNS auto-retry.
-              </li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Native Code Editor with Syntax Highlighting -->
-    <section id="editor" class="section-divider">
-      <div class="container editor-showcase-grid">
-        <div class="reveal">
-          <span class="section-tag">Native Code Editor</span>
-          <h2 style="margin: 0 0 12px; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -0.025em; line-height: 1.2;">
-            Native Code Editor with Syntax Highlighting
-          </h2>
-          <p class="editor-lead">
-            Write and edit your web project files right inside Bin Web Server's Files tab with a fast, full-screen native Android code editor. Powered by a viewport-virtualized <code>O(n)</code> syntax tokenizer, it highlights embedded PHP, HTML, CSS, JavaScript, and JSON smoothly at 60 FPS - even on large multi-hundred-KB files. Tap any <code>php -l</code> syntax error chip in the PHP CLI Console to jump directly to the affected file right inside the editor.
-          </p>
-
-          <div class="lang-chips" aria-label="Supported syntax highlighting languages">
-            <span class="lang-chip"><span class="lang-dot" style="background: #e06c75;"></span>PHP (Embedded HTML/CSS/JS)</span>
-            <span class="lang-chip"><span class="lang-dot" style="background: #d19a66;"></span>HTML</span>
-            <span class="lang-chip"><span class="lang-dot" style="background: #61afef;"></span>CSS</span>
-            <span class="lang-chip"><span class="lang-dot" style="background: #e5c07b;"></span>JavaScript</span>
-            <span class="lang-chip"><span class="lang-dot" style="background: #98c379;"></span>JSON</span>
-            <span class="lang-chip"><span class="lang-dot" style="background: #8c97a7;"></span>Plain Text</span>
-          </div>
-
-          <ul class="browser-highlights" aria-label="Native Code Editor capabilities">
-            <li>
-              <strong>One Dark Pro &amp; One Light Themes</strong>
-              Crisp IDE color palettes with instant Dark/Light switching directly from the editor overflow menu.
-            </li>
-            <li>
-              <strong>Line Numbers &amp; Indent Guides</strong>
-              Pinned left line-number gutter, active line highlight, vertical indent guides, and smart Enter auto-indent.
-            </li>
-            <li>
-              <strong>Find &amp; Replace + Go to Line</strong>
-              Case-sensitive search (<code>Aa</code>) with live match counter, single or Replace All, and instant line jump.
-            </li>
-            <li>
-              <strong>Mobile Coding Toolbar &amp; Undo/Redo</strong>
-              Bounded Undo/Redo history, quick-symbol keyboard bar (<code>Tab</code>, <code>$</code>, <code>{}</code>, <code>-&gt;</code>, <code>=&gt;</code>), Word Wrap, and <code>10sp–24sp</code> font sizing.
-            </li>
-          </ul>
-        </div>
-
-        <figure class="editor-preview-card reveal" style="margin: 0;">
-          <div class="editor-preview-bar">
-            <span class="editor-preview-meta mono">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
               <span class="status-dot" aria-hidden="true"></span>
-              index.php &middot; Real App UI
-            </span>
-            <div class="editor-theme-switch" role="group" aria-label="Preview editor color theme">
-              <button id="editorDarkBtn" class="editor-theme-btn active" type="button" aria-pressed="true">One Dark</button>
-              <button id="editorLightBtn" class="editor-theme-btn" type="button" aria-pressed="false">One Light</button>
+              Independent Android Developer
+            </div>
+            <h1>
+              Hi, I'm <span class="accent">Manuel Sintos</span>.<br />
+              I build local-first Android applications.
+            </h1>
+            <p class="hero-lead">
+              Welcome to my personal developer portfolio. I design and ship self-contained Android apps engineered with Kotlin, Jetpack Compose, and bundled native engines so powerful developer tools and offline games run directly on your device with no required accounts or cloud lock-in.
+            </p>
+            <div class="hero-cta">
+              <a href="#apps" class="btn btn-primary">
+                Explore Android Apps
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="https://github.com/manueel21" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                GitHub Profile
+              </a>
+            </div>
+            <div class="tech-pills" aria-label="Core technologies">
+              <span class="pill">Kotlin</span>
+              <span class="pill">Jetpack Compose</span>
+              <span class="pill">Android NDK</span>
+              <span class="pill">PHP 8.5 &amp; MariaDB</span>
+              <span class="pill">Stockfish 16</span>
+              <span class="pill">Ktor HTTP/WS</span>
+              <span class="pill">Offline-First Architecture</span>
             </div>
           </div>
 
-          <div id="editorPhoneFrame" class="editor-phone-frame" role="button" tabindex="0" aria-label="Open full-size Native Code Editor screenshot">
-            <img
-              id="editorPreviewImg"
-              src="./screen-editor.png"
-              alt="Bin Web Server Native Code Editor in One Dark theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar"
-              width="1080"
-              height="2065"
-            />
-          </div>
+          <aside class="console-card" aria-label="Developer profile and build telemetry">
+            <div class="console-bar">
+              <div class="console-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="console-title mono">portfolio.status - @manueel21</span>
+            </div>
+            <div class="console-body">
+              <div class="profile-row">
+                <div class="profile-row-left">
+                  <span class="profile-row-label">Developer</span>
+                  <span class="profile-row-val">Manuel Sintos</span>
+                </div>
+                <span class="badge-online">Android Publisher</span>
+              </div>
 
-          <figcaption class="editor-preview-caption">
-            <span id="editorPreviewCaption">One Dark Pro theme &bull; PHP + HTML + CSS highlighting</span>
-            <button id="editorZoomBtn" class="editor-zoom-link" type="button">View full size &nearr;</button>
-          </figcaption>
-        </figure>
+              <div class="profile-row">
+                <div class="profile-row-left">
+                  <span class="profile-row-label">GitHub Handle</span>
+                  <span class="profile-row-val mono">@manueel21</span>
+                </div>
+                <span class="badge-online mono">API 24-36</span>
+              </div>
+
+              <div class="profile-row">
+                <div class="profile-row-left">
+                  <span class="profile-row-label">Built Android Apps</span>
+                  <span class="profile-row-val">2 Applications</span>
+                </div>
+              </div>
+
+              <div class="profile-row">
+                <div class="profile-row-left">
+                  <span class="profile-row-label">Primary Stack</span>
+                  <span class="profile-row-val mono">Kotlin, Compose, NDK, C/C++, PHP, Ktor</span>
+                </div>
+              </div>
+
+              <div class="profile-row">
+                <div class="profile-row-left">
+                  <span class="profile-row-label">Architecture</span>
+                  <span class="profile-row-val">Local-First, Offline-Ready, No Root</span>
+                </div>
+              </div>
+
+              <div class="console-ticker mono" aria-live="off">
+                <span class="console-ticker-prompt" aria-hidden="true">&gt;</span>
+                <span class="console-ticker-text" id="consoleTickerText">com.localserver.phpws v1.4.0 [PHP 8.5 + Inspector + DevTools]</span>
+                <span class="console-caret" aria-hidden="true"></span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="metrics-strip reveal" aria-label="Portfolio highlights">
+          <div class="metric-card">
+            <div class="metric-value">2</div>
+            <div class="metric-label">Android Apps Built</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">API 24-36</div>
+            <div class="metric-label">Android Coverage</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">100%</div>
+            <div class="metric-label">Local-First &amp; Offline-Ready</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">0</div>
+            <div class="metric-label">Required Accounts</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Real App Interface Screenshots -->
-    <section id="screenshots" class="section-divider">
+    <!-- Built Android Applications -->
+    <section id="apps" class="section-divider" aria-labelledby="apps-heading">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Real App Interface</span>
-          <h2>Core Server Tabs at Your Fingertips</h2>
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 id="apps-heading">Built Android Applications</h2>
           <p>
-            Clean Material 3 controls for PHP, MariaDB, FTP/Web Explorer, and Cloudflare Tunnel - captured directly from Bin Web Server on Android, alongside the SMTP Catch-All, Live Stack Dashboard, PHP CLI Console, HTTP &amp; Webhook Inspector + API Tester, and In-App Browser DevTools views in v1.4.0.
+            Every app below is designed to run smoothly on-device without mandatory cloud accounts. Each project has its own dedicated website, documentation, and Google Play compliant Privacy Policy repository.
           </p>
         </div>
 
-        <div class="screens-grid">
-          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
-            <div class="screen-frame">
-              <img src="./screen-webserver.jpg" alt="Bin Web Server - Web Server tab showing PHP 8.5 + WebSocket Server controls and HTTP/HTTPS links" loading="lazy" />
-            </div>
-            <figcaption class="screen-caption">
-              <h3>Web Server</h3>
-              <p>PHP 8.5, Version Selector, WebSockets &amp; Local HTTPS</p>
-            </figcaption>
-          </figure>
+        <div class="filter-bar" role="tablist" aria-label="Filter applications by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Apps (2)</button>
+          <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Developer Tools</button>
+          <button class="filter-btn" type="button" data-filter="games" aria-pressed="false">Games &amp; AI</button>
+        </div>
 
-          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
-            <div class="screen-frame">
-              <img src="./screen-mysql.jpg" alt="Bin Web Server - MySQL tab showing MariaDB 13.1 Server controls and phpMyAdmin links" loading="lazy" />
+        <div class="apps-list">
+          <!-- App 1: Bin Web Server -->
+          <article class="app-card spotlight-card reveal" data-category="tools">
+            <div class="app-media">
+              <div class="app-banner-box">
+                <img src="./assets/bin-web-server-banner.jpg" alt="Bin Web Server showcase banner showing the real Android app UI, PHP 8.5, MariaDB, HTTPS, FTP, and Native Code Editor" loading="lazy" />
+              </div>
+              <div class="app-identity">
+                <img src="./assets/bin-web-server-icon.png" alt="Bin Web Server app icon" class="app-icon" />
+                <div class="app-id-meta">
+                  <div class="app-id-name">Bin Web Server</div>
+                  <div class="app-id-pkg mono">com.localserver.phpws</div>
+                </div>
+              </div>
             </div>
-            <figcaption class="screen-caption">
-              <h3>MySQL (MariaDB 13.1)</h3>
-              <p>Port 3306 database &amp; phpMyAdmin</p>
-            </figcaption>
-          </figure>
 
-          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
-            <div class="screen-frame">
-              <img src="./screen-ftp.jpg" alt="Bin Web Server - FTP tab showing FTP/FTPS and Web Storage Explorer controls" loading="lazy" />
-            </div>
-            <figcaption class="screen-caption">
-              <h3>FTP &amp; Web Storage</h3>
-              <p>FTP/FTPS &amp; Browser File Explorer</p>
-            </figcaption>
-          </figure>
+            <div class="app-body">
+              <div class="app-badges">
+                <span class="status-badge green">Live on Google Play</span>
+                <span class="status-badge mono">v1.4.0</span>
+                <span class="status-badge blue">Developer Tools</span>
+              </div>
 
-          <figure class="screen-card spotlight-card reveal" style="margin: 0;">
-            <div class="screen-frame">
-              <img src="./screen-cloud.jpg" alt="Bin Web Server - Cloud tab showing Cloudflare Quick Tunnel public access controls" loading="lazy" />
+              <h3>Bin Web Server</h3>
+              <p class="app-desc">
+                An all-in-one local web server stack and development environment for Android with no root required. Build, debug, and share PHP sites, databases, and APIs over localhost, Wi-Fi, Mobile Hotspot, or optional Cloudflare Tunnel.
+              </p>
+
+              <ul class="feature-list">
+                <li><span class="check-dot">&#10003;</span><span>PHP 8.5 (version selector) &amp; WebSockets</span></li>
+                <li><span class="check-dot">&#10003;</span><span>HTTP &amp; Webhook Inspector + API Tester</span></li>
+                <li><span class="check-dot">&#10003;</span><span>In-App Browser DevTools &amp; Fullscreen mode</span></li>
+                <li><span class="check-dot">&#10003;</span><span>PHP CLI Console &amp; 1-tap Composer</span></li>
+                <li><span class="check-dot">&#10003;</span><span>MariaDB &amp; auto-mounted phpMyAdmin</span></li>
+                <li><span class="check-dot">&#10003;</span><span>Virtual Hosts, <code>.local</code> mDNS &amp; Local SMTP</span></li>
+                <li><span class="check-dot">&#10003;</span><span>Trusted Local HTTPS/FTPS &amp; Web Explorer</span></li>
+                <li><span class="check-dot">&#10003;</span><span>Native Syntax-Highlighted Code Editor</span></li>
+              </ul>
+
+              <div class="tech-pills" aria-label="Bin Web Server tech stack">
+                <span class="pill">Kotlin</span>
+                <span class="pill">Jetpack Compose</span>
+                <span class="pill">Ktor</span>
+                <span class="pill">PHP 8.5</span>
+                <span class="pill">MariaDB</span>
+                <span class="pill">TLS 1.3</span>
+                <span class="pill">Cloudflared</span>
+                <span class="pill">Android 8.0+</span>
+              </div>
+
+              <div class="app-actions">
+                <a href="https://manueel21.github.io/bin-web-server/" class="btn btn-primary btn-sm">Open Official Website &rarr;</a>
+                <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Play</a>
+                <a href="https://manueel21.github.io/bin-web-server/cloud-tunnel-guide/" class="btn btn-secondary btn-sm">Cloud Tunnel Guide</a>
+                <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html" class="btn btn-secondary btn-sm">Privacy Policy</a>
+                <a href="https://github.com/manueel21/bin-web-server" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+              </div>
             </div>
-            <figcaption class="screen-caption">
-              <h3>Cloud Tunnel</h3>
-              <p>Opt-in Cloudflare public HTTPS URL</p>
-            </figcaption>
-          </figure>
+          </article>
+
+          <!-- App 2: Chess Offline -->
+          <article class="app-card app-card-chess spotlight-card reveal" data-category="games">
+            <div class="app-media">
+              <div class="app-banner-box">
+                <img src="./assets/chess-offline-banner.png" alt="Chess Offline: WiFi &amp; Hotspot banner showcasing the sculpted 3D Staunton chess board" loading="lazy" />
+              </div>
+              <div class="app-identity">
+                <img src="./assets/chess-offline-icon.png" alt="Chess Offline: WiFi &amp; Hotspot app icon" class="app-icon" />
+                <div class="app-id-meta">
+                  <div class="app-id-name">Chess Offline: WiFi &amp; Hotspot</div>
+                  <div class="app-id-pkg mono">com.chessoffline.app</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-body">
+              <div class="app-badges">
+                <span class="status-badge gold">100% Offline Play</span>
+                <span class="status-badge mono">v1.0.0</span>
+                <span class="status-badge blue">Games &amp; AI</span>
+              </div>
+
+              <h3>Chess Offline: WiFi &amp; Hotspot</h3>
+              <p class="app-desc">
+                A sculpted 3D Staunton chess game built for zero-internet matches anywhere. Challenge friends over local Wi-Fi LAN, temporary P2P hotspot, or Pass &amp; Play, or train locally against an embedded Stockfish 16 engine.
+              </p>
+
+              <ul class="feature-list">
+                <li><span class="check-dot">&#9733;</span><span>Sculpted 3D Staunton board &amp; sound effects</span></li>
+                <li><span class="check-dot">&#9733;</span><span>Offline Wi-Fi LAN, Direct P2P &amp; Hotspot play</span></li>
+                <li><span class="check-dot">&#9733;</span><span>Pass &amp; Play with timers &amp; auto board flip</span></li>
+                <li><span class="check-dot">&#9733;</span><span>Embedded Stockfish 16 AI (600-3150+ ELO)</span></li>
+                <li><span class="check-dot">&#9733;</span><span>200 offline tactical puzzles (4 tiers)</span></li>
+                <li><span class="check-dot">&#9733;</span><span>Stockfish post-game analysis &amp; badges</span></li>
+                <li><span class="check-dot">&#9733;</span><span>PGN import/export &amp; Classic GM archive</span></li>
+                <li><span class="check-dot">&#9733;</span><span>Free + optional one-time Lifetime PRO</span></li>
+              </ul>
+
+              <div class="tech-pills" aria-label="Chess Offline tech stack">
+                <span class="pill">Kotlin</span>
+                <span class="pill">Jetpack Compose</span>
+                <span class="pill">Stockfish 16 (NDK)</span>
+                <span class="pill">Nearby Connections</span>
+                <span class="pill">LAN Sockets</span>
+                <span class="pill">3D Board Engine</span>
+                <span class="pill">Android 7.0+</span>
+              </div>
+
+              <div class="app-actions">
+                <a href="https://manueel21.github.io/chess-offline/" class="btn btn-gold btn-sm">Open Official Website &rarr;</a>
+                <a href="https://manueel21.github.io/chess-offline/privacy-policy.html" class="btn btn-secondary btn-sm">Privacy Policy</a>
+                <a href="https://github.com/manueel21/chess-offline" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quick Overview Table -->
+        <div class="table-wrap reveal" aria-label="Android applications summary table">
+          <table>
+            <thead>
+              <tr>
+                <th>Application</th>
+                <th>Package ID</th>
+                <th>Version</th>
+                <th>SDK Range</th>
+                <th>Edition Model</th>
+                <th>Links</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bin Web Server</strong></td>
+                <td><code>com.localserver.phpws</code></td>
+                <td class="mono">v1.4.0</td>
+                <td class="mono">API 26-36</td>
+                <td>Free + One-Time PRO</td>
+                <td>
+                  <a href="https://manueel21.github.io/bin-web-server/" class="table-link">Site</a> &middot;
+                  <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html" class="table-link">Privacy</a> &middot;
+                  <a href="https://github.com/manueel21/bin-web-server" target="_blank" rel="noopener noreferrer" class="table-link">Repo</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Chess Offline: WiFi &amp; Hotspot</strong></td>
+                <td><code>com.chessoffline.app</code></td>
+                <td class="mono">v1.0.0</td>
+                <td class="mono">API 24-36</td>
+                <td>Free + One-Time PRO</td>
+                <td>
+                  <a href="https://manueel21.github.io/chess-offline/" class="table-link">Site</a> &middot;
+                  <a href="https://manueel21.github.io/chess-offline/privacy-policy.html" class="table-link">Privacy</a> &middot;
+                  <a href="https://github.com/manueel21/chess-offline" target="_blank" rel="noopener noreferrer" class="table-link">Repo</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- About Me & Engineering Principles -->
-    <section id="about" class="section-divider">
-      <div class="container split-grid">
-        <div class="poster-frame reveal">
-          <img src="./bin-web-server-poster.jpg?v=4" alt="Bin Web Server mobile overview poster showing the real Android app UI, Native Code Editor, Built-in In-App Web Browser, and server stack: Code, Host, Share right from your phone" />
-        </div>
-
-        <div class="reveal">
-          <span class="section-tag">About the Developer</span>
-          <h2 style="margin: 0 0 14px; font-size: clamp(1.6rem, 2.8vw, 2.15rem); letter-spacing: -0.025em; line-height: 1.2;">
-            Focused on practical, local-first Android engineering
-          </h2>
-          <p style="margin: 0; color: var(--text-secondary);">
-            I'm Manuel Sintos, an independent software developer creating modern Android developer tools. My goal is to make complex server environments simple, fast, and accessible directly from mobile hardware - without lock-in or unnecessary cloud dependencies.
-          </p>
-
-          <div class="principle-list">
-            <div class="principle-item reveal">
-              <h3>Local-First Data Ownership</h3>
-              <p>Your website files, MariaDB databases, FTP directories, locally captured SMTP test emails, optional app-private Composer / CLI tools, and generated TLS private keys stay strictly on your Android device — while HTTP Inspector and Browser DevTools captures live only in local memory during your active session.</p>
-            </div>
-
-            <div class="principle-item reveal">
-              <h3>Modern Native Android Architecture</h3>
-              <p>Crafted with Kotlin, Jetpack Compose Material 3, a native virtualized syntax-highlighted code editor, a built-in Chromium WebView browser, Ktor embedded servers, and carefully packaged native libraries compiled for modern Android versions.</p>
-            </div>
-
-            <div class="principle-item reveal">
-              <h3>Open-Source Transparency</h3>
-              <p>All bundled open-source components - including PHP, MariaDB, phpMyAdmin, OpenSSL, and cloudflared - are clearly credited with accessible license notices inside the app.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Support & Developer Verification Details -->
-    <section id="support" class="section-divider">
+    <!-- Core Technical Stack -->
+    <section id="stack" class="section-divider" aria-labelledby="stack-heading">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Developer Information &amp; Support</span>
-          <h2>Connect &amp; App Support</h2>
-          <p>Official developer contact channels and verification details for applications published by Manuel Sintos.</p>
+          <span class="section-tag">Capabilities</span>
+          <h2 id="stack-heading">Core Technical Stack</h2>
+          <p>
+            The languages, native toolchains, networking protocols, and Google Play release practices powering my Android applications.
+          </p>
         </div>
 
-        <div class="support-grid">
+        <div class="cards-grid-4">
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            </div>
+            <h3>Android &amp; UI</h3>
+            <p>Modern declarative Android interfaces with smooth animations, responsive layouts, and lifecycle-safe state management.</p>
+            <div class="chip-group">
+              <span class="chip-sm">Kotlin</span>
+              <span class="chip-sm">Jetpack Compose</span>
+              <span class="chip-sm">Material 3</span>
+              <span class="chip-sm">Coroutines</span>
+              <span class="chip-sm">API 36</span>
+            </div>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg>
+            </div>
+            <h3>Native Engines &amp; NDK</h3>
+            <p>Packaged and aligned native binaries executing directly on device hardware for server stacks and high-strength game AI.</p>
+            <div class="chip-group">
+              <span class="chip-sm">NDK r28</span>
+              <span class="chip-sm">16 KB ELF</span>
+              <span class="chip-sm">arm64-v8a</span>
+              <span class="chip-sm">PHP 8.5</span>
+              <span class="chip-sm">MariaDB</span>
+              <span class="chip-sm">Stockfish 16</span>
+            </div>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3>Local Networking &amp; Security</h3>
+            <p>On-device servers, trusted local certificates, zero-internet multiplayer discovery, and optional encrypted tunneling.</p>
+            <div class="chip-group">
+              <span class="chip-sm">Ktor HTTP/WS</span>
+              <span class="chip-sm">TLS 1.3</span>
+              <span class="chip-sm">mDNS</span>
+              <span class="chip-sm">FTP/FTPS</span>
+              <span class="chip-sm">SMTP</span>
+              <span class="chip-sm">Nearby P2P</span>
+            </div>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            </div>
+            <h3>Publishing &amp; Quality</h3>
+            <p>Clean production releases built for Google Play compliance, transparent privacy policies, and sustainable monetization.</p>
+            <div class="chip-group">
+              <span class="chip-sm">Play Billing</span>
+              <span class="chip-sm">AdMob + UMP</span>
+              <span class="chip-sm">R8 / ProGuard</span>
+              <span class="chip-sm">Debug Symbols</span>
+              <span class="chip-sm">app-ads.txt</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles -->
+    <section id="about" class="section-divider" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">About &amp; Principles</span>
+          <h2 id="about-heading">How I Build Android Software</h2>
+          <p>
+            Every app in this portfolio follows four straightforward engineering principles designed around reliability, transparency, and respect for user hardware.
+          </p>
+        </div>
+
+        <div class="cards-grid-4">
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3>Local-First Ownership</h3>
+            <p>Your projects, databases, saved matches, PGN archives, test emails, and certificates remain on your device with no developer account required.</p>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </div>
+            <h3>Native On-Device Power</h3>
+            <p>Real server runtimes and world-class engines run directly inside the app so features stay fast and usable even completely offline.</p>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            </div>
+            <h3>Fair One-Time Upgrades</h3>
+            <p>Core experiences are free to use, with optional one-time Lifetime PRO upgrades processed securely through Google Play Billing and no subscriptions.</p>
+          </article>
+
+          <article class="info-card spotlight-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+            </div>
+            <h3>Open-Source Transparency</h3>
+            <p>Bundled open-source components such as PHP, MariaDB, phpMyAdmin, OpenSSL, cloudflared, and Stockfish 16 are credited with clear license notices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Official Directory -->
+    <section id="contact" class="section-divider" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Contact &amp; Verification</span>
+          <h2 id="contact-heading">Connect &amp; Official Links</h2>
+          <p>Reach out for bug reports, feature feedback, or publishing inquiries, and verify official app URLs and legal documents below.</p>
+        </div>
+
+        <div class="contact-grid">
           <div class="panel reveal">
             <h3>Get in Touch</h3>
             <p>
-              For bug reports, technical questions, or feature requests regarding Bin Web Server, you can reach me via the developer contact details listed on the official Google Play Store app listing.
+              Questions about <strong>Bin Web Server</strong> or <strong>Chess Offline: WiFi &amp; Hotspot</strong>? Send me an email directly or browse my repositories on GitHub.
             </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px;">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer">
-                Open Google Play Listing &nearr;
+            <div class="app-actions" style="margin-top: 8px;">
+              <a href="mailto:manuelsintos21@gmail.com" class="btn btn-primary btn-sm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                Send Email
               </a>
-              <a class="btn btn-secondary" href="#screenshots">
-                View App Screenshots
+              <button id="copyEmailBtn" type="button" class="btn btn-secondary btn-sm" data-email="manuelsintos21@gmail.com">
+                <span id="copyEmailText">Copy Email</span>
+              </button>
+              <a href="https://github.com/manueel21" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub (@manueel21)
               </a>
             </div>
           </div>
 
           <div class="panel reveal">
-            <h3>Developer Profile</h3>
+            <h3>Official Publisher Directory</h3>
             <ul class="kv-list">
               <li>
-                <span class="kv-key">Developer Name</span>
+                <span class="kv-key">Developer</span>
                 <span class="kv-val">Manuel Sintos</span>
               </li>
               <li>
-                <span class="kv-key">Official Website</span>
+                <span class="kv-key">Portfolio</span>
                 <span class="kv-val mono"><a href="https://manueel21.github.io/">manueel21.github.io</a></span>
               </li>
               <li>
-                <span class="kv-key">Google Play</span>
-                <span class="kv-val"><a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer">Bin Web Server (Android)</a></span>
+                <span class="kv-key">AdMob Verification</span>
+                <span class="kv-val mono"><a href="./app-ads.txt">app-ads.txt</a></span>
               </li>
               <li>
-                <span class="kv-key">Privacy Policy</span>
-                <span class="kv-val"><a href="./privacy-policy.html">privacy-policy.html</a></span>
+                <span class="kv-key">Bin Web Server</span>
+                <span class="kv-val">
+                  <a href="https://manueel21.github.io/bin-web-server/">Site</a> &middot;
+                  <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html">Privacy</a> &middot;
+                  <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer">Google Play</a>
+                </span>
+              </li>
+              <li>
+                <span class="kv-key">Chess Offline</span>
+                <span class="kv-val">
+                  <a href="https://manueel21.github.io/chess-offline/">Site</a> &middot;
+                  <a href="https://manueel21.github.io/chess-offline/privacy-policy.html">Privacy</a>
+                </span>
+              </li>
+              <li>
+                <span class="kv-key">Email</span>
+                <span class="kv-val"><a href="mailto:manuelsintos21@gmail.com">manuelsintos21@gmail.com</a></span>
               </li>
             </ul>
           </div>
@@ -2908,26 +1847,14 @@
     <div class="container footer-inner">
       <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
       <div class="footer-links">
-        <a href="#download">Download App</a>
-        <a href="#updates">What's New</a>
-        <a href="#apps">Bin Web Server</a>
-        <a href="#editor">Code Editor</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="./cloud-tunnel-guide/">Cloud Tunnel Guide</a>
-        <a href="./privacy-policy.html">Privacy Policy</a>
-        <a href="#about">About</a>
-        <a href="#support">Support</a>
+        <a href="https://manueel21.github.io/bin-web-server/">Bin Web Server</a>
+        <a href="https://manueel21.github.io/chess-offline/">Chess Offline</a>
+        <a href="https://github.com/manueel21" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="./app-ads.txt">app-ads.txt</a>
+        <a href="mailto:manuelsintos21@gmail.com">Contact</a>
       </div>
     </div>
   </footer>
-
-  <!-- Full-size Screenshot Lightbox -->
-  <div id="editorLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full-size Native Code Editor preview">
-    <div class="lightbox-content">
-      <button id="editorLightboxClose" class="lightbox-close" type="button">Close &times;</button>
-      <img id="editorLightboxImg" src="./screen-editor.png" alt="Full-size Bin Web Server Native Code Editor screenshot" />
-    </div>
-  </div>
 
   <script>
     (function () {
@@ -2935,7 +1862,6 @@
       const toggle = document.getElementById("themeToggle");
       const icon = document.getElementById("themeIcon");
       const yearEl = document.getElementById("year");
-
       if (yearEl) {
         yearEl.textContent = String(Math.max(2026, new Date().getFullYear()));
       }
@@ -2945,392 +1871,152 @@
 
       function applyTheme(theme) {
         root.setAttribute("data-theme", theme);
-        if (icon) {
-          icon.innerHTML = theme === "dark" ? sunSvg : moonSvg;
-        }
-        try {
-          localStorage.setItem("ms-theme", theme);
-        } catch (e) {}
+        if (icon) icon.innerHTML = theme === "dark" ? sunSvg : moonSvg;
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#0b0f14" : "#f4f7fb");
+        try { localStorage.setItem("ms-theme", theme); } catch (e) {}
       }
 
       let saved = null;
-      try {
-        saved = localStorage.getItem("ms-theme");
-      } catch (e) {}
-
-      if (saved === "light" || saved === "dark") {
-        applyTheme(saved);
-      } else {
-        applyTheme("dark");
-      }
+      try { saved = localStorage.getItem("ms-theme"); } catch (e) {}
+      applyTheme(saved === "light" || saved === "dark" ? saved : "dark");
 
       if (toggle) {
         toggle.addEventListener("click", function () {
-          const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-          applyTheme(next);
+          applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
         });
       }
 
-      // Native Code Editor theme preview switcher (One Dark / One Light) + lightbox
-      const editorImg = document.getElementById("editorPreviewImg");
-      const editorCaption = document.getElementById("editorPreviewCaption");
-      const editorDarkBtn = document.getElementById("editorDarkBtn");
-      const editorLightBtn = document.getElementById("editorLightBtn");
-      const editorPhoneFrame = document.getElementById("editorPhoneFrame");
-      const editorZoomBtn = document.getElementById("editorZoomBtn");
-      const editorLightbox = document.getElementById("editorLightbox");
-      const editorLightboxImg = document.getElementById("editorLightboxImg");
-      const editorLightboxClose = document.getElementById("editorLightboxClose");
-
-      let editorSwapTimer = null;
-      function setEditorPreviewTheme(mode) {
-        if (!editorImg) return;
-        const isLight = mode === "light";
-        const src = isLight ? "./screen-editor-light.png" : "./screen-editor.png";
-        const alt = isLight
-          ? "Bin Web Server Native Code Editor in One Light theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar"
-          : "Bin Web Server Native Code Editor in One Dark theme showing PHP, HTML, and CSS syntax highlighting, pinned line numbers, indentation guides, and editing toolbar";
-
-        if (editorPhoneFrame) {
-          editorPhoneFrame.style.background = isLight ? "#ffffff" : "#161618";
-        }
-        if (editorCaption) {
-          editorCaption.textContent = isLight
-            ? "One Light theme \u2022 PHP + HTML + CSS highlighting"
-            : "One Dark Pro theme \u2022 PHP + HTML + CSS highlighting";
-        }
-        if (editorDarkBtn && editorLightBtn) {
-          editorDarkBtn.classList.toggle("active", !isLight);
-          editorDarkBtn.setAttribute("aria-pressed", String(!isLight));
-          editorLightBtn.classList.toggle("active", isLight);
-          editorLightBtn.setAttribute("aria-pressed", String(isLight));
-        }
-
-        if (editorSwapTimer) clearTimeout(editorSwapTimer);
-        if (prefersReducedMotion) {
-          editorImg.src = src;
-          editorImg.alt = alt;
-        } else {
-          editorImg.classList.add("fading");
-          editorSwapTimer = setTimeout(function () {
-            editorImg.src = src;
-            editorImg.alt = alt;
-            editorImg.classList.remove("fading");
-          }, 140);
-        }
-
-        if (editorLightboxImg) {
-          editorLightboxImg.src = src;
-          editorLightboxImg.alt = alt;
-        }
-      }
-
-      if (editorDarkBtn) {
-        editorDarkBtn.addEventListener("click", function () {
-          setEditorPreviewTheme("dark");
+      // Mobile drawer toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener("click", function () {
+          const isOpen = mobileDrawer.classList.toggle("open");
+          mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
         });
-      }
-      if (editorLightBtn) {
-        editorLightBtn.addEventListener("click", function () {
-          setEditorPreviewTheme("light");
+        mobileDrawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileDrawer.classList.remove("open");
+            mobileMenuBtn.setAttribute("aria-expanded", "false");
+          });
         });
       }
 
-      function openLightbox() {
-        if (!editorLightbox || !editorLightboxImg || !editorImg) return;
-        editorLightboxImg.src = editorImg.src;
-        editorLightboxImg.alt = editorImg.alt;
-        editorLightbox.classList.add("open");
-      }
-
-      function closeLightbox() {
-        if (!editorLightbox) return;
-        editorLightbox.classList.remove("open");
-      }
-
-      if (editorPhoneFrame) {
-        editorPhoneFrame.addEventListener("click", openLightbox);
-        editorPhoneFrame.addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            openLightbox();
-          }
+      // Category filter tabs
+      const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
+      const appCards = Array.from(document.querySelectorAll(".app-card[data-category]"));
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const filter = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle("active", active);
+            b.setAttribute("aria-pressed", String(active));
+          });
+          appCards.forEach(function (card) {
+            const matches = filter === "all" || card.getAttribute("data-category") === filter;
+            card.hidden = !matches;
+            if (matches) {
+              card.classList.add("is-visible");
+            }
+          });
         });
-      }
-      if (editorZoomBtn) {
-        editorZoomBtn.addEventListener("click", openLightbox);
-      }
-      if (editorLightboxClose) {
-        editorLightboxClose.addEventListener("click", closeLightbox);
-      }
-      if (editorLightbox) {
-        editorLightbox.addEventListener("click", function (e) {
-          if (e.target === editorLightbox) {
-            closeLightbox();
-          }
-        });
-      }
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
-          closeLightbox();
-        }
       });
 
-      const prefersReducedMotion = Boolean(
-        window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
-      );
+      // Console ticker cycling highlights of both apps
+      const tickerEl = document.getElementById("consoleTickerText");
+      const tickerLines = [
+        "com.localserver.phpws v1.4.0 [PHP 8.5 + Inspector + DevTools]",
+        "com.chessoffline.app v1.0.0 [3D Board + Stockfish 16 AI]",
+        "Wi-Fi LAN / Hotspot P2P / 200 Offline Puzzles Ready",
+        "MariaDB + phpMyAdmin + Virtual Hosts + Local HTTPS/mDNS"
+      ];
+      const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (tickerEl && !prefersReduced) {
+        let idx = 0;
+        setInterval(function () {
+          idx = (idx + 1) % tickerLines.length;
+          tickerEl.textContent = tickerLines[idx];
+        }, 3600);
+      }
 
-      // Copy Google Play link button feedback
-      const copyPlayBtn = document.getElementById("copyPlayLinkBtn");
-      const copyPlayText = document.getElementById("copyPlayLinkText");
-      if (copyPlayBtn && copyPlayText) {
-        let copyTimer = null;
-        function showCopied() {
-          copyPlayBtn.classList.add("copied");
-          copyPlayText.textContent = "Play Link Copied!";
-          if (copyTimer) clearTimeout(copyTimer);
-          copyTimer = setTimeout(function () {
-            copyPlayBtn.classList.remove("copied");
-            copyPlayText.textContent = "Copy Play Link";
-          }, 2200);
-        }
-
-        copyPlayBtn.addEventListener("click", function () {
-          const url = copyPlayBtn.getAttribute("data-url") || "https://play.google.com/store/apps/details?id=com.localserver.phpws";
+      // Copy email button
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      const copyEmailText = document.getElementById("copyEmailText");
+      if (copyEmailBtn && copyEmailText) {
+        copyEmailBtn.addEventListener("click", function () {
+          const email = copyEmailBtn.getAttribute("data-email") || "manuelsintos21@gmail.com";
+          function flashCopied() {
+            copyEmailText.textContent = "Copied!";
+            setTimeout(function () {
+              copyEmailText.textContent = "Copy Email";
+            }, 2200);
+          }
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(url).then(showCopied).catch(function () {
-              const ta = document.createElement("textarea");
-              ta.value = url;
-              ta.style.position = "fixed";
-              ta.style.opacity = "0";
-              document.body.appendChild(ta);
-              ta.select();
-              try { document.execCommand("copy"); showCopied(); } catch (err) {}
-              document.body.removeChild(ta);
+            navigator.clipboard.writeText(email).then(flashCopied).catch(function () {
+              flashCopied();
             });
           } else {
             const ta = document.createElement("textarea");
-            ta.value = url;
-            ta.style.position = "fixed";
-            ta.style.opacity = "0";
+            ta.value = email;
             document.body.appendChild(ta);
             ta.select();
-            try { document.execCommand("copy"); showCopied(); } catch (err) {}
+            try { document.execCommand("copy"); } catch (e) {}
             document.body.removeChild(ta);
+            flashCopied();
           }
         });
       }
 
-      // Interactive What's New release tabs with keyboard navigation
-      const releaseTabs = Array.from(document.querySelectorAll("[data-release-tab]"));
-      const releasePanels = Array.from(document.querySelectorAll(".updates-panel"));
-
-      function activateReleaseTab(tab, focusTab) {
-        const targetId = "panel-" + tab.getAttribute("data-release-tab");
-        releaseTabs.forEach(function (t) {
-          const isActive = t === tab;
-          t.classList.toggle("active", isActive);
-          t.setAttribute("aria-selected", String(isActive));
-          t.setAttribute("tabindex", isActive ? "0" : "-1");
-        });
-        releasePanels.forEach(function (p) {
-          const isMatch = p.id === targetId;
-          p.classList.toggle("active", isMatch);
-          if (isMatch) {
-            p.removeAttribute("hidden");
-          } else {
-            p.setAttribute("hidden", "");
-          }
-        });
-        if (focusTab) tab.focus();
-      }
-
-      releaseTabs.forEach(function (tab, idx) {
-        tab.addEventListener("click", function () {
-          activateReleaseTab(tab, false);
-        });
-        tab.addEventListener("keydown", function (e) {
-          let nextIdx = -1;
-          if (e.key === "ArrowRight") nextIdx = (idx + 1) % releaseTabs.length;
-          else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + releaseTabs.length) % releaseTabs.length;
-          else if (e.key === "Home") nextIdx = 0;
-          else if (e.key === "End") nextIdx = releaseTabs.length - 1;
-          if (nextIdx >= 0) {
-            e.preventDefault();
-            activateReleaseTab(releaseTabs[nextIdx], true);
-          }
-        });
-      });
-
-      // Scroll progress bar, sticky header state, and nav scroll spy
-      const scrollProgress = document.getElementById("scrollProgress");
-      const siteHeader = document.querySelector(".site-header");
-      const navSectionLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
-      const spySections = navSectionLinks
-        .map(function (link) {
-          const id = link.getAttribute("href").slice(1);
-          const el = document.getElementById(id);
-          return el ? { link: link, el: el } : null;
-        })
-        .filter(Boolean);
-
-      // Progressive-enhancement scroll reveal with sibling stagger + failsafe
-      const revealEls = Array.from(document.querySelectorAll(".reveal"));
-      const parentStaggerCount = new Map();
-      revealEls.forEach(function (el) {
-        const parent = el.parentElement;
-        if (!parent) return;
-        if (
-          parent.classList.contains("feature-grid") ||
-          parent.classList.contains("screens-grid") ||
-          parent.classList.contains("principle-list") ||
-          parent.classList.contains("support-grid")
-        ) {
-          const idx = parentStaggerCount.get(parent) || 0;
-          parentStaggerCount.set(parent, idx + 1);
-          const delay = Math.min(300, (idx % 3) * 85);
-          el.style.setProperty("--reveal-delay", delay + "ms");
-        }
-      });
-
-      function revealIfVisible() {
-        const vh = window.innerHeight || document.documentElement.clientHeight;
-        revealEls.forEach(function (el) {
-          if (el.classList.contains("is-visible")) return;
-          const rect = el.getBoundingClientRect();
-          if (rect.top < vh + 48) {
-            el.classList.add("is-visible");
-          }
+      // Spotlight hover coordinates
+      if (!prefersReduced) {
+        document.querySelectorAll(".spotlight-card").forEach(function (card) {
+          card.addEventListener("mousemove", function (e) {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty("--mx", (e.clientX - rect.left) + "px");
+            card.style.setProperty("--my", (e.clientY - rect.top) + "px");
+          }, { passive: true });
         });
       }
 
-      if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-        revealEls.forEach(function (el) {
-          el.classList.add("is-visible");
-        });
-      } else {
-        const observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
-        );
-        revealEls.forEach(function (el) {
-          observer.observe(el);
-        });
-        revealIfVisible();
-      }
-
-      let scrollTicking = false;
-      function onScrollFrame() {
+      // Scroll progress & header elevation
+      const progressBar = document.getElementById("scrollProgress");
+      const header = document.querySelector(".site-header");
+      let ticking = false;
+      function updateScroll() {
         const y = window.scrollY || document.documentElement.scrollTop || 0;
         const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-        if (scrollProgress) {
-          scrollProgress.style.transform = "scaleX(" + Math.min(1, Math.max(0, y / max)) + ")";
+        if (progressBar) {
+          progressBar.style.transform = "scaleX(" + Math.min(1, Math.max(0, y / max)) + ")";
         }
-        if (siteHeader) {
-          siteHeader.classList.toggle("scrolled", y > 10);
+        if (header) {
+          header.classList.toggle("scrolled", y > 8);
         }
-        if (spySections.length) {
-          let activeItem = null;
-          const probe = y + 140;
-          spySections.forEach(function (item) {
-            if (item.el.offsetTop <= probe) activeItem = item;
-          });
-          spySections.forEach(function (item) {
-            item.link.classList.toggle("active", item === activeItem);
-          });
-        }
-        if (!prefersReducedMotion) {
-          revealIfVisible();
-        }
-        scrollTicking = false;
+        ticking = false;
       }
-
       window.addEventListener("scroll", function () {
-        if (!scrollTicking) {
-          scrollTicking = true;
-          requestAnimationFrame(onScrollFrame);
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateScroll);
         }
       }, { passive: true });
-      window.addEventListener("resize", function () {
-        if (!scrollTicking) {
-          scrollTicking = true;
-          requestAnimationFrame(onScrollFrame);
-        }
-      }, { passive: true });
-      onScrollFrame();
+      updateScroll();
 
-      // Cursor-following radial spotlight on cards (desktop hover pointers only)
-      if (!prefersReducedMotion && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
-        document.querySelectorAll(".spotlight-card").forEach(function (card) {
-          card.addEventListener("pointermove", function (e) {
-            const rect = card.getBoundingClientRect();
-            const x = ((e.clientX - rect.left) / rect.width) * 100;
-            const y = ((e.clientY - rect.top) / rect.height) * 100;
-            card.style.setProperty("--spot-x", x.toFixed(1) + "%");
-            card.style.setProperty("--spot-y", y.toFixed(1) + "%");
+      // Scroll reveal observer
+      const revealEls = Array.from(document.querySelectorAll(".reveal"));
+      if (prefersReduced || !("IntersectionObserver" in window)) {
+        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+      } else {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
           });
-        });
-      }
-
-      // Live animated console activity ticker
-      const tickerEl = document.getElementById("consoleTickerText");
-      const tickerLines = [
-        "POST /api/webhook  200 OK · 14ms  [Inspector Captured]",
-        "$ php -l app/index.php  ->  No syntax errors detected",
-        "DevTools > console.log(origin)  ->  https://app.binwebserver.local",
-        "SMTP :1025  <-  1 email captured · STARTTLS [0.4ms]",
-        "PHP 8.5 + WS · MariaDB · phpMyAdmin · Cloud Tunnel [ONLINE]"
-      ];
-
-      if (tickerEl && !prefersReducedMotion) {
-        let lineIdx = 0;
-        let charIdx = 0;
-        let deleting = false;
-        let tickerTimer = null;
-
-        function scheduleTicker(ms) {
-          tickerTimer = setTimeout(tickConsole, ms);
-        }
-
-        function tickConsole() {
-          if (document.hidden) {
-            scheduleTicker(600);
-            return;
-          }
-          const line = tickerLines[lineIdx];
-          if (!deleting) {
-            charIdx++;
-            tickerEl.textContent = line.slice(0, charIdx);
-            if (charIdx >= line.length) {
-              deleting = true;
-              scheduleTicker(2300);
-            } else {
-              scheduleTicker(28 + Math.floor(Math.random() * 18));
-            }
-          } else {
-            charIdx -= 2;
-            if (charIdx <= 0) {
-              charIdx = 0;
-              deleting = false;
-              lineIdx = (lineIdx + 1) % tickerLines.length;
-              tickerEl.textContent = "";
-              scheduleTicker(260);
-            } else {
-              tickerEl.textContent = line.slice(0, charIdx);
-              scheduleTicker(16);
-            }
-          }
-        }
-
-        tickerEl.textContent = "";
-        scheduleTicker(450);
+        }, { threshold: 0.08, rootMargin: "0px 0px -20px 0px" });
+        revealEls.forEach(function (el) { io.observe(el); });
       }
     })();
   </script>

@@ -12,9 +12,10 @@
   <meta property="og:title" content="Privacy Policy - Bin Web Server" />
   <meta property="og:description" content="Official Privacy Policy for Bin Web Server on Android (com.localserver.phpws)." />
   <meta property="og:url" content="https://manueel21.github.io/privacy-policy.html" />
-  <meta property="og:image" content="https://manueel21.github.io/bin-web-server-banner.jpg?v=4" />
+  <meta property="og:image" content="https://manueel21.github.io/assets/bin-web-server-banner.jpg" />
 
-  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="canonical" href="https://manueel21.github.io/bin-web-server/privacy-policy.html" />
+  <link rel="icon" type="image/png" href="./assets/bin-web-server-icon.png" />
 
   <style>
     :root {
@@ -328,16 +329,16 @@
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="./" class="brand" aria-label="Manuel Sintos Home">
-        <img src="./app-icon.png" alt="Bin Web Server icon" class="brand-icon" />
+      <a href="./" class="brand" aria-label="Manuel Sintos Portfolio">
+        <img src="./assets/bin-web-server-icon.png" alt="Bin Web Server icon" class="brand-icon" />
         <span>Manuel Sintos</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="./">Home</a>
-        <a href="./#apps">Bin Web Server</a>
-        <a href="./cloud-tunnel-guide/">Cloud Guide</a>
-        <a href="./#support">Support</a>
+        <a href="./">Portfolio</a>
+        <a href="https://manueel21.github.io/bin-web-server/">Bin Web Server</a>
+        <a href="https://manueel21.github.io/chess-offline/">Chess Offline</a>
+        <a href="https://manueel21.github.io/bin-web-server/cloud-tunnel-guide/">Cloud Guide</a>
       </nav>
 
       <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
@@ -351,6 +352,9 @@
 
   <main class="container doc-wrap">
     <article class="doc-container doc-card">
+      <div style="margin-bottom: 18px; padding: 12px 16px; border-radius: 12px; background: var(--green-soft); border: 1px solid var(--green-border); color: var(--text-secondary); font-size: 0.9rem;">
+        <strong style="color: var(--text);">Dedicated App URL:</strong> This policy is also hosted at <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html">manueel21.github.io/bin-web-server/privacy-policy.html</a>. Looking for Chess Offline: WiFi &amp; Hotspot? View the <a href="https://manueel21.github.io/chess-offline/privacy-policy.html">Chess Offline Privacy Policy</a>.
+      </div>
       <span class="eyebrow">Official Legal Notice</span>
       <h1>Privacy Policy for Bin Web Server</h1>
       <p class="meta">Effective Date: December 22, 2026 &bull; Last Updated: December 27, 2026 &bull; Developer: Manuel Sintos &bull; Package: <code>com.localserver.phpws</code></p>
@@ -358,13 +362,13 @@
       <h2>1. Overview</h2>
       <p>Bin Web Server is an all-in-one local server app for Android providing PHP 8.5 (with a PHP version selector), HTTP, WebSockets, Front-Controller / URL Rewrite Routing, Live Stack Dashboard telemetry, a built-in Native Code Editor, and a built-in Web Browser (with responsive viewports and fullscreen mode) in the Free version, with an optional one-time PRO upgrade unlocking the HTTP &amp; Webhook Inspector + Outgoing API Tester, In-App Browser DevTools (Console/REPL, Network/XHR, and Storage), PHP CLI Console (with optional Composer support), MySQL (MariaDB), phpMyAdmin, Local HTTPS/FTPS, FTP + Web File Explorer, Virtual Hosts &amp; Subdomains (including wildcard <code>.local</code> mDNS), a Local SMTP Catch-All Server, and Cloudflare Tunnel access (Quick Tunnel &amp; Custom Named Tunnel). Your web files, databases, FTP folders, captured test emails, and local server traffic remain on your device and local network (Wi-Fi / Mobile Hotspot). Test emails captured by the Local SMTP Catch-All Server remain strictly local on-device and are never sent to external mail servers or developer servers. HTTP &amp; Webhook Inspector captures and In-App Browser DevTools console, network, and storage inspection data are kept strictly in-memory on your device during the active session and are never sent to developer servers. Outgoing API Tester requests and optional one-tap Composer (<code>composer.phar</code> from <code>getcomposer.org</code>) downloads or package installs are strictly user-initiated and connect directly from your device to the target host you choose. We do not operate a developer backend server that collects or stores your website files, databases, captured emails, inspection logs, or personal account data.</p>
 
-      <h2>2. Advertising (Google AdMob &mdash; Free Version Only)</h2>
+      <h2>2. Advertising (Google AdMob - Free Version Only)</h2>
       <p>The Free version of Bin Web Server displays banner and native advertisements powered by Google AdMob. Google AdMob and its ad partners may collect device identifiers (including the Android Advertising ID / <code>AD_ID</code>), IP address, approximate location, and ad interaction data to deliver and measure ads in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and applicable consent laws (including Google User Messaging Platform / UMP consent for EEA, UK, and Switzerland users). Upgrading to Bin Web Server PRO permanently removes all advertisements.</p>
 
       <h2>3. In-App Purchases (Google Play Billing)</h2>
       <p>The one-time PRO upgrade is processed securely through Google Play Billing. We do not receive, process, or store your payment card or billing details. Google Play supplies purchase status to unlock PRO features for your Google account.</p>
 
-      <h2>4. Optional Cloudflare Tunnel (Quick &amp; Custom Token &mdash; PRO)</h2>
+      <h2>4. Optional Cloudflare Tunnel (Quick &amp; Custom Token - PRO)</h2>
       <p>If you explicitly start a Cloudflare Quick Tunnel or connect your own Cloudflare Zero Trust Tunnel token from the Cloud tab, the app runs the bundled <code>cloudflared</code> binary to establish an encrypted outbound tunnel to Cloudflare's edge network so your selected local server can be accessed remotely. This feature is strictly opt-in (off by default) and stops whenever you stop the tunnel. Any personal Cloudflare Tunnel token you enter is stored strictly in local app preferences on your device, passed via environment variable, redacted from app logs, and never sent to the developer. While active, tunneled requests pass through Cloudflare's network subject to <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare's Privacy Policy</a>.</p>
 
       <h2>5. Permissions Used</h2>
@@ -383,7 +387,7 @@
       <p>Bin Web Server is a developer tool not directed to children under 13, and we do not knowingly collect personal information from children.</p>
 
       <h2>8. Contact</h2>
-      <p>If you have questions about this Privacy Policy, please contact the developer via the email address listed on the official Google Play Store listing for Bin Web Server or visit <a href="https://manueel21.github.io/">manueel21.github.io</a>.</p>
+      <p>If you have questions about this Privacy Policy, please contact the developer at <a href="mailto:manuelsintos21@gmail.com">manuelsintos21@gmail.com</a>, visit the <a href="https://manueel21.github.io/bin-web-server/">Bin Web Server official website</a>, or browse the <a href="https://manueel21.github.io/">Manuel Sintos Developer Portfolio</a>.</p>
     </article>
   </main>
 
@@ -391,10 +395,11 @@
     <div class="container footer-inner">
       <div>&copy; <span id="year">2026</span> Manuel Sintos. Independent Android Developer.</div>
       <div class="footer-links">
-        <a href="./">Home</a>
-        <a href="./#apps">Bin Web Server</a>
-        <a href="./cloud-tunnel-guide/">Cloud Tunnel Guide</a>
-        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./">Portfolio</a>
+        <a href="https://manueel21.github.io/bin-web-server/">Bin Web Server</a>
+        <a href="https://manueel21.github.io/chess-offline/">Chess Offline</a>
+        <a href="https://manueel21.github.io/bin-web-server/cloud-tunnel-guide/">Cloud Tunnel Guide</a>
+        <a href="mailto:manuelsintos21@gmail.com">Contact</a>
       </div>
     </div>
   </footer>
