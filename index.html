@@ -1272,6 +1272,38 @@
         display: none;
       }
     }
+
+    .closed-testing-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin: 0 0 24px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .closed-testing-banner strong {
+      color: var(--gold-text);
+    }
+
+    .closed-testing-banner a {
+      color: var(--gold-text);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .closed-testing-banner-icon {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      color: var(--gold-text);
+    }
   </style>
 </head>
 <body>
@@ -1471,6 +1503,17 @@
           </p>
         </div>
 
+        <div class="closed-testing-banner reveal" role="note" aria-label="Google Play Closed Testing notice">
+          <svg class="closed-testing-banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <div>
+            <strong>Google Play Closed Testing Notice:</strong> All Android apps listed below (<strong>Bin Web Server</strong> and <strong>Chess Offline: WiFi &amp; Hotspot</strong>) are currently under <strong>closed testing on the Google Play Store</strong> and are not yet publicly released. Clicking any <strong>Google Play</strong> button will result in nothing / an unavailable page unless your Google account is enrolled as an invited closed tester. Email <a href="mailto:manuelsintos21@gmail.com">manuelsintos21@gmail.com</a> to request tester access.
+          </div>
+        </div>
+
         <div class="filter-bar" role="tablist" aria-label="Filter applications by category">
           <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Apps (2)</button>
           <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Developer Tools</button>
@@ -1495,7 +1538,7 @@
 
             <div class="app-body">
               <div class="app-badges">
-                <span class="status-badge green">Live on Google Play</span>
+                <span class="status-badge gold">Google Play Closed Testing</span>
                 <span class="status-badge blue">Developer Tools</span>
               </div>
 
@@ -1528,7 +1571,7 @@
 
               <div class="app-actions">
                 <a href="https://manueel21.github.io/bin-web-server/" class="btn btn-primary btn-sm">Open Official Website &rarr;</a>
-                <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Play</a>
+                <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="Under Google Play Closed Testing — clicking results in nothing unless you are an invited tester.">Google Play (Closed Test)</a>
                 <a href="https://manueel21.github.io/bin-web-server/cloud-tunnel-guide/" class="btn btn-secondary btn-sm">Cloud Tunnel Guide</a>
                 <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html" class="btn btn-secondary btn-sm">Privacy Policy</a>
               </div>
@@ -1552,6 +1595,7 @@
 
             <div class="app-body">
               <div class="app-badges">
+                <span class="status-badge gold">Google Play Closed Testing</span>
                 <span class="status-badge gold">100% Offline Play</span>
                 <span class="status-badge blue">Games &amp; AI</span>
               </div>
@@ -1568,7 +1612,7 @@
                 <li><span class="check-dot">&#9733;</span><span>Stockfish 19 AI (600-3600+ ELO)</span></li>
                 <li><span class="check-dot">&#9733;</span><span>400 offline tactical puzzles (6 tiers)</span></li>
                 <li><span class="check-dot">&#9733;</span><span>Depth-14 Stockfish 19 analysis &amp; 3,865+ ECO openings</span></li>
-                <li><span class="check-dot">&#9733;</span><span>PGN import/export &amp; Classic GM archive</span></li>
+                <li><span class="check-dot">&#9733;</span><span>3D Custom Setup board editor, PGN &amp; GM archive</span></li>
                 <li><span class="check-dot">&#9733;</span><span>Free + optional one-time Lifetime PRO</span></li>
               </ul>
 
@@ -1584,7 +1628,7 @@
 
               <div class="app-actions">
                 <a href="https://manueel21.github.io/chess-offline/" class="btn btn-gold btn-sm">Open Official Website &rarr;</a>
-                <a href="https://play.google.com/store/apps/details?id=com.chessoffline.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Play</a>
+                <a href="https://play.google.com/store/apps/details?id=com.chessoffline.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="Under Google Play Closed Testing — clicking results in nothing unless you are an invited tester.">Google Play (Closed Test)</a>
                 <a href="https://manueel21.github.io/chess-offline/privacy-policy.html" class="btn btn-secondary btn-sm">Privacy Policy</a>
               </div>
             </div>
@@ -1612,7 +1656,7 @@
                 <td>
                   <a href="https://manueel21.github.io/bin-web-server/" class="table-link">Site</a> &middot;
                   <a href="https://manueel21.github.io/bin-web-server/privacy-policy.html" class="table-link">Privacy</a> &middot;
-                  <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="table-link">Google Play</a>
+                  <a href="https://play.google.com/store/apps/details?id=com.localserver.phpws" target="_blank" rel="noopener noreferrer" class="table-link" title="Under Google Play Closed Testing — invited testers only">Google Play (Closed Test)</a>
                 </td>
               </tr>
               <tr>
@@ -1623,7 +1667,7 @@
                 <td>
                   <a href="https://manueel21.github.io/chess-offline/" class="table-link">Site</a> &middot;
                   <a href="https://manueel21.github.io/chess-offline/privacy-policy.html" class="table-link">Privacy</a> &middot;
-                  <a href="https://play.google.com/store/apps/details?id=com.chessoffline.app" target="_blank" rel="noopener noreferrer" class="table-link">Google Play</a>
+                  <a href="https://play.google.com/store/apps/details?id=com.chessoffline.app" target="_blank" rel="noopener noreferrer" class="table-link" title="Under Google Play Closed Testing — invited testers only">Google Play (Closed Test)</a>
                 </td>
               </tr>
             </tbody>
